@@ -948,3 +948,4 @@ User: "try idea 3". Design (src/agreprf/ceprf.py, tests/test_ceprf.py 6/6 pass):
 - Open: teammate names / IDs on the title page (macros \teammembers, \repourl at the top of report.tex); repo
   visibility (earlier decision: no public code release for the SIGIR paper) — waiting for the user before pushing.
 - 2026-12-03: pushed to https://github.com/DevrG03/IT550-AgreRank-Study (private; the GitHub login is DevrG03, not Devrajsinh-Gohil). Report URL corrected and rebuilt.
+- 2026-12-03: repo made public at the user's request (overrides the earlier no-public-release decision for the course).

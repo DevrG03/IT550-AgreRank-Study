@@ -2,7 +2,7 @@
 
 Scope: PROJECT_SCOPE_AgreementPRF.md · Proposal: PROPOSAL_AgreementPRF.md · Evidence: RESEARCH_LOG.md
 
-- [ ] **Course submission (deadline 3 Dec 2026)**: pushed to https://github.com/DevrG03/IT550-AgreRank-Study (PRIVATE, 2026-12-03); still open: team names/IDs on the title page, make public or add the professor as collaborator, submit link + PDF
+- [ ] **Course submission (deadline 3 Dec 2026)**: pushed to https://github.com/DevrG03/IT550-AgreRank-Study (PUBLIC since 2026-12-03); still open: team names/IDs on the title page, submit link + PDF
 - [x] Pivot after faculty feedback (classical IR, evaluable, must innovate) — SIGIR 2026 funnel (233 → 16 → 3),
       AgreRank gap analysis, novelty checks for ideas A and B
 - [x] Write proposal + scope
