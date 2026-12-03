@@ -1,6 +1,6 @@
 # Does Agreement Between Search Engines Help?
 
-IT550 Information Retrieval course project (DAU, instructor Prof. Sandip Modha).
+IT550 Information Retrieval course project (DAU, instructor Prof. Sandip Modha), by Devrajsinh Gohil and Kathan Shah.
 
 **Report:** [`report/report.pdf`](report/report.pdf)
 
