@@ -1,0 +1,14 @@
+{
+  "id": "devrajsinhgohil/agreprf-phase3b2b-llm",
+  "title": "agreprf-phase3b2b-llm",
+  "code_file": "phase3b_llm_b.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["devrajsinhgohil/agreprf-phase3b2"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

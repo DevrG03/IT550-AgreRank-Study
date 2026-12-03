@@ -1,0 +1,14 @@
+{
+  "id": "devrajsinhgohil/agreprf-phase2d-ceprf",
+  "title": "agreprf-phase2d-ceprf",
+  "code_file": "phase2d_ceprf.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["devrajsinhgohil/agreprf-phase2d"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

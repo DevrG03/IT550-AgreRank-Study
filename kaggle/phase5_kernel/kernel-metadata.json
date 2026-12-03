@@ -1,0 +1,14 @@
+{
+  "id": "devrajsinhgohil/agreprf-phase5-calib",
+  "title": "agreprf-phase5-calib",
+  "code_file": "phase5_calib.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["devrajsinhgohil/agreprf-phase2d", "devrajsinhgohil/agreprf-phase5"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

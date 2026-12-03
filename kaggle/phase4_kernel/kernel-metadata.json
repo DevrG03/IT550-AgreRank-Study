@@ -1,0 +1,14 @@
+{
+  "id": "devrajsinhgohil/agreprf-phase4-ann",
+  "title": "agreprf-phase4-ann",
+  "code_file": "phase4_ann.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["devrajsinhgohil/agreprf-phase2d", "devrajsinhgohil/agreprf-phase4"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

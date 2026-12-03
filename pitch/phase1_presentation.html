@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Two Search Engines Agree — Phase 1</title>
+<style>
+  :root {
+    --dark: #14213D; --light: #F7F6F2; --alt: #ECEAE3; --paper: #FBFBF8;
+    --text: #3C4558; --muted: #4A5568; --blue: #2B59C3; --warm: #B4501A; --amber: #E8A33D;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #0E1628; height: 100%; overflow: hidden; }
+  body { font-family: "Inter", "Avenir Next", "Helvetica Neue", Arial, sans-serif; color: var(--text); }
+
+  /* ---- deck mechanics: 1920x1080 slides scaled to the window ---- */
+  #deck { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; }
+  section { position: absolute; inset: 0; width: 1920px; height: 1080px; padding: 112px 128px 128px;
+            display: none; flex-direction: column; gap: 40px; background: var(--light); overflow: hidden; }
+  section.active { display: flex; }
+  .pn { position: absolute; right: 128px; bottom: 56px; font-size: 22px; color: #8A93A6; }
+  .dark .pn { color: #7C8AA8; }
+  #hint { position: fixed; left: 16px; bottom: 12px; color: #6B7894; font: 13px Arial, sans-serif; }
+
+  @media print {
+    @page { size: 1920px 1080px; margin: 0; }
+    html, body { overflow: visible; height: auto; background: none; }
+    #deck { position: static; transform: none !important; width: 1920px; height: auto; }
+    section { position: relative; display: flex !important; page-break-after: always; break-after: page; }
+    #hint { display: none; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+
+  /* ---- look ---- */
+  section.alt { background: var(--alt); }
+  section.dark { background: var(--dark); color: #C9D3E6; justify-content: center; }
+  section.accent { background: var(--amber); justify-content: center; }
+
+  h1 { font-family: "Space Grotesk", "Avenir Next", Arial, sans-serif; font-size: 120px; font-weight: 700; line-height: 1.05; color: var(--light); }
+  h2 { font-family: "Space Grotesk", "Avenir Next", Arial, sans-serif; font-size: 66px; font-weight: 700; line-height: 1.1; color: var(--dark); letter-spacing: -0.5px; }
+  h3 { font-family: "Space Grotesk", "Avenir Next", Arial, sans-serif; font-size: 32px; font-weight: 700; line-height: 1.2; color: var(--dark); }
+  .head { display: flex; flex-direction: column; gap: 14px; }
+  .eyebrow { font-size: 24px; font-weight: 700; letter-spacing: 2px; color: var(--warm); text-transform: uppercase; }
+  .dark .eyebrow { color: var(--amber); }
+  .lead { font-size: 38px; line-height: 1.35; color: var(--dark); }
+  .body { font-size: 30px; line-height: 1.5; }
+  .note { font-size: 24px; line-height: 1.45; color: var(--muted); }
+  b.hl { color: var(--blue); }
+  b.wr { color: var(--warm); }
+
+  .cover-sub { font-size: 44px; line-height: 1.3; color: #C9D3E6; }
+  .cover-meta { font-size: 26px; color: #AEBBD3; }
+  .rule { width: 160px; height: 8px; background: var(--amber); }
+
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+  .cards { display: grid; gap: 32px; }
+  .c2 { grid-template-columns: 1fr 1fr; } .c3 { grid-template-columns: repeat(3, 1fr); } .c4 { grid-template-columns: repeat(4, 1fr); }
+  .card { background: var(--paper); padding: 36px 40px; border-top: 6px solid var(--blue); display: flex; flex-direction: column; gap: 14px; }
+  .card.warm { border-top-color: var(--warm); }
+  .card .tag { font-size: 22px; font-weight: 700; letter-spacing: 1px; color: var(--blue); text-transform: uppercase; }
+  .card.warm .tag { color: var(--warm); }
+  .card .text { font-size: 27px; line-height: 1.42; }
+  .card .num { font-family: "Space Grotesk", "Avenir Next", Arial, sans-serif; font-size: 88px; font-weight: 700; line-height: 1; color: var(--blue); }
+  .card.warm .num { color: var(--warm); }
+
+  .flow { display: flex; align-items: stretch; gap: 14px; }
+  .step { flex: 1; background: var(--paper); padding: 28px 26px; border-top: 6px solid var(--blue); display: flex; flex-direction: column; gap: 12px; }
+  .step .tag { font-size: 22px; font-weight: 700; color: var(--blue); }
+  .step .title { font-family: "Space Grotesk", "Avenir Next", Arial, sans-serif; font-size: 30px; font-weight: 700; color: var(--dark); }
+  .step .text { font-size: 24px; line-height: 1.4; }
+  .arr { align-self: center; color: var(--warm); font-size: 44px; font-weight: 700; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 28px; color: var(--dark); }
+  th { background: #DCD8CC; text-align: left; font-weight: 700; padding: 16px 22px; }
+  td { padding: 14px 22px; border-bottom: 1px solid #D6D2C6; }
+  td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.ours td { background: #FBE7CF; font-weight: 600; }
+  .alt td { border-bottom-color: #CFCABD; }
+
+  .statement { font-family: "Space Grotesk", "Avenir Next", Arial, sans-serif; font-size: 92px; font-weight: 700; line-height: 1.1; color: var(--dark); }
+  .statement-sub { font-size: 40px; line-height: 1.35; color: var(--dark); max-width: 1500px; }
+
+  section.active .anim { animation: rise 550ms ease-out both; animation-delay: calc(var(--i, 0) * 110ms); }
+  @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { section.active .anim { animation: none; } }
+</style>
+</head>
+<body>
+<div id="deck">
+
+<!-- 1 COVER -->
+<section class="dark">
+  <p class="eyebrow">IT550 Information Retrieval · Course project · Phase 1 report</p>
+  <h1>When Two Search Engines Agree</h1>
+  <p class="cover-sub">Agreement-aware hybrid pseudo-relevance feedback</p>
+  <div class="rule"></div>
+  <p class="cover-meta">Devrajsinh Gohil · Kathan Shah · Instructor: Prof. Sandip Modha · November 2026</p>
+</section>
+
+<!-- 2 TOPIC -->
+<section>
+  <div class="head"><p class="eyebrow">The topic</p><h2>Pseudo-relevance feedback: search, read, search again</h2></div>
+  <div class="cols">
+    <div style="display:flex;flex-direction:column;gap:28px;">
+      <p class="body"><b>Pseudo-relevance feedback (PRF)</b> takes the top-ranked documents, <i>assumes</i> they are relevant, and uses them to rewrite the query.</p>
+      <p class="body">It helps on average, but <b class="wr">when the top documents are wrong, the query drifts off-topic</b> and many individual queries get worse.</p>
+      <p class="body">The key question: <b>which documents can we trust as feedback?</b></p>
+    </div>
+    <div class="card anim" style="--i:1">
+      <p class="tag">Our idea</p>
+      <h3>Trust what two different retrievers agree on</h3>
+      <p class="text"><b>BM25</b> matches exact words. A <b>dense model</b> (BGE) matches meaning. They make different mistakes.</p>
+      <p class="text">A document that <b>both</b> rank highly is more likely relevant. Use that agreement to <b>choose the feedback documents</b> and to decide <b>how strongly to apply feedback</b> for each query.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3 BASE PAPER -->
+<section class="alt">
+  <div class="head"><p class="eyebrow">The base paper</p><h2>AgreRank (Subedi &amp; Shen, SIGIR 2026)</h2></div>
+  <p class="lead">Uses BM25–dense agreement to pick “seed” documents, expands the dense query with them, then reranks.</p>
+  <div class="flow">
+    <div class="step anim" style="--i:0"><p class="tag">1</p><p class="title">Two rankings</p><p class="text">BM25 and dense (BGE) each rank the candidates; ranks become percentiles.</p></div>
+    <div class="arr">→</div>
+    <div class="step anim" style="--i:1"><p class="tag">2</p><p class="title">Consensus seeds</p><p class="text">Documents in the top 20% of <b>both</b> lists; up to 15, weighted by agreement.</p></div>
+    <div class="arr">→</div>
+    <div class="step anim" style="--i:2"><p class="tag">3</p><p class="title">Expand query</p><p class="text">New query = 65% original + 35% weighted average of the seeds.</p></div>
+    <div class="arr">→</div>
+    <div class="step anim" style="--i:3"><p class="tag">4</p><p class="title">Gate</p><p class="text">Down-weight documents far from the original query.</p></div>
+    <div class="arr">→</div>
+    <div class="step anim" style="--i:4"><p class="tag">5</p><p class="title">Rerank</p><p class="text">Final score = 50% cross-encoder + 50% stage-4 score.</p></div>
+  </div>
+  <p class="note">Training-free: no model is trained; only fixed thresholds (τ = 0.8, α = 0.65, β = 0.5, γ = 0.5).</p>
+</section>
+
+<!-- 4 CLAIMS -->
+<section>
+  <div class="head"><p class="eyebrow">What the paper claims</p><h2>Five claims we set out to check</h2></div>
+  <div class="cards c3">
+    <div class="card anim" style="--i:0"><p class="tag">Effectiveness</p><p class="text"><b>+3–6% nDCG@10</b> over strong baselines that also use a cross-encoder (RRF+CE, Dense+CE).</p></div>
+    <div class="card anim" style="--i:1"><p class="tag">Mechanism</p><p class="text"><b>97% of relevant documents</b> fall in the “both agree” consensus region.</p></div>
+    <div class="card anim" style="--i:2"><p class="tag">Ablation</p><p class="text"><b>Every component matters</b>: consensus seeds, weighting, gating and reranking each add to the score.</p></div>
+    <div class="card anim" style="--i:3"><p class="tag">Robustness</p><p class="text">Results are <b>stable across settings</b> of τ, α and β.</p></div>
+    <div class="card anim" style="--i:4"><p class="tag">Fallback</p><p class="text">Too few consensus seeds is <b>rare</b> (~10% of queries).</p></div>
+    <div class="card warm anim" style="--i:5"><p class="tag">What we also noticed</p><p class="text">A <b>much weaker BM25 baseline</b> than the standard one, and released code that <b>differs from the paper</b>.</p></div>
+  </div>
+</section>
+
+<!-- 5 HOW WE CHECKED -->
+<section class="alt">
+  <div class="head"><p class="eyebrow">Phase 1 · what we did</p><h2>Re-implemented AgreRank and tested it carefully</h2></div>
+  <div class="cards c4">
+    <div class="card anim" style="--i:0"><p class="num">9</p><p class="text">test collections: TREC DL 2019, 2020 and 7 BEIR sets</p></div>
+    <div class="card anim" style="--i:1"><p class="num">2</p><p class="text">versions built: the paper’s equations and the released code</p></div>
+    <div class="card anim" style="--i:2"><p class="num">8.8M</p><p class="text">passages re-searched in full-corpus mode (Kaggle GPU)</p></div>
+    <div class="card anim" style="--i:3"><p class="num">1.47M</p><p class="text">cross-encoder scores computed for the large BEIR sets</p></div>
+  </div>
+  <div class="body" style="display:flex;flex-direction:column;gap:10px;">
+    <p>✔&nbsp; Our BM25, RM3 and dense baselines <b>match the official Pyserini numbers exactly</b>.</p>
+    <p>✔&nbsp; Every system gets the <b>same cross-encoder</b>; sensitivity sweeps and ablations on DL19/DL20.</p>
+    <p>✔&nbsp; Every comparison uses a <b>paired t-test with Holm correction</b> (p &lt; .05).</p>
+  </div>
+</section>
+
+<!-- 6 FINDING 1 -->
+<section>
+  <div class="head"><p class="eyebrow">Finding 1</p><h2>No headline gain on TREC Deep Learning</h2></div>
+  <table class="anim">
+    <tr><th style="width:40%">nDCG@10</th><th class="r">DL19 pool</th><th class="r">DL20 pool</th><th class="r">DL19 full corpus</th><th class="r">DL20 full corpus</th></tr>
+    <tr><td>Dense + cross-encoder</td><td class="r">.755</td><td class="r">.737</td><td class="r">.752</td><td class="r">.742</td></tr>
+    <tr><td>RRF + cross-encoder</td><td class="r">.756</td><td class="r">.738</td><td class="r">.755</td><td class="r">.743</td></tr>
+    <tr class="ours"><td>AgreRank (paper version)</td><td class="r">.731</td><td class="r">.717</td><td class="r">.748</td><td class="r">.723</td></tr>
+    <tr class="ours"><td>AgreRank (released code)</td><td class="r">.755</td><td class="r">.749</td><td class="r">—</td><td class="r">—</td></tr>
+  </table>
+  <p class="lead">The paper reports <b>+3–6%</b>. We find <b>no significant difference</b> in any column: AgreRank ranges from −3% to +2%.</p>
+  <p class="note">Pool = re-score the BM25 top 1,000. Full corpus = search all 8.8M MS MARCO passages again with the expanded query.</p>
+</section>
+
+<!-- 7 FINDING 2 -->
+<section>
+  <div class="head"><p class="eyebrow">Finding 2</p><h2>The gain comes from score blending, not agreement</h2></div>
+  <p class="body">AgreRank’s final score is <b>50% cross-encoder + 50% first-stage score</b>. The baselines use the cross-encoder alone. Give Dense+CE the <b>same 50/50 blend</b> and the gap disappears:</p>
+  <table class="anim">
+    <tr><th style="width:28%">BEIR, nDCG@10</th><th class="r">Dense + CE</th><th class="r">Dense + CE, same blend</th><th class="r">AgreRank + CE</th><th class="r">AgreRank vs blend</th></tr>
+    <tr><td>TREC-COVID</td><td class="r">.754</td><td class="r">.816</td><td class="r">.831</td><td class="r">not significant</td></tr>
+    <tr><td>Touché-2020</td><td class="r">.260</td><td class="r">.272</td><td class="r">.276</td><td class="r">not significant</td></tr>
+    <tr><td>SciFact</td><td class="r">.688</td><td class="r">.713</td><td class="r">.711</td><td class="r">not significant</td></tr>
+    <tr><td>NFCorpus</td><td class="r">.329</td><td class="r">.350</td><td class="r">.352</td><td class="r">not significant</td></tr>
+    <tr><td>FiQA</td><td class="r">.368</td><td class="r">.384</td><td class="r">.385</td><td class="r">not significant</td></tr>
+    <tr><td>SciDocs</td><td class="r">.169</td><td class="r">.184</td><td class="r">.184</td><td class="r">not significant</td></tr>
+    <tr><td>ArguAna</td><td class="r">.303</td><td class="r">.434</td><td class="r">.435</td><td class="r">not significant</td></tr>
+  </table>
+</section>
+
+<!-- 8 SCORECARD -->
+<section class="alt">
+  <div class="head"><p class="eyebrow">Summary</p><h2>Paper claims vs. our results</h2></div>
+  <table class="anim">
+    <tr><th style="width:38%">Claim</th><th style="width:20%">Verdict</th><th>Evidence</th></tr>
+    <tr><td>+3–6% over CE baselines</td><td><b class="wr">Not reproduced</b></td><td>Ties when baselines get the same blend</td></tr>
+    <tr><td>97% of relevant docs in consensus</td><td><b class="wr">Mostly not</b></td><td>True on 2 of 9 sets; 27–76% elsewhere</td></tr>
+    <tr><td>Every component matters</td><td><b class="wr">Not reproduced</b></td><td>Removing any one part: no significant change</td></tr>
+    <tr><td>Robust to τ, α, β</td><td><b class="hl">Reproduced</b></td><td>τ has no effect; others move nDCG ≤ .013</td></tr>
+    <tr><td>Fallback is rare</td><td><b class="hl">Reproduced</b></td><td>Almost never used (except NFCorpus, 30%)</td></tr>
+    <tr><td>Reported BM25 baseline</td><td><b class="wr">Artefact</b></td><td>rank_bm25 library: −29% vs standard BM25 on DL19</td></tr>
+    <tr><td>Paper = released code</td><td><b class="wr">No</b></td><td>6 differences; similar scores</td></tr>
+  </table>
+</section>
+
+<!-- 9 WHERE IT HELPS -->
+<section>
+  <div class="head"><p class="eyebrow">Finding 3</p><h2>Where agreement does help</h2></div>
+  <div class="cards c3">
+    <div class="card anim" style="--i:0"><p class="num">.81</p><p class="text">precision of the feedback documents on <b>TREC-COVID</b>, the only set where AgreRank alone beats dense retrieval significantly (+4%).</p></div>
+    <div class="card warm anim" style="--i:1"><p class="num">.06–.50</p><p class="text">feedback precision on the other sets, where AgreRank <b>ties</b> plain dense retrieval.</p></div>
+    <div class="card anim" style="--i:2"><p class="num">3 &gt; 15</p><p class="text">Fewer, more trusted feedback documents score <b>better</b> than the paper’s 15 on DL19 and DL20.</p></div>
+  </div>
+  <p class="lead">Agreement pays off <b>when it picks truly relevant feedback</b>. AgreRank applies it the same way to every query, whether or not the seeds are good.</p>
+</section>
+
+<!-- 10 STATEMENT -->
+<section class="accent">
+  <p class="statement">AgreRank works — but not for the reason the paper gives.</p>
+  <p class="statement-sub">Our project builds on what does work: using agreement to decide <b>which</b> feedback to trust and <b>how much</b> to trust it, query by query.</p>
+</section>
+
+<!-- 11 OUR METHOD -->
+<section>
+  <div class="head"><p class="eyebrow">Our improvement · what</p><h2>Agreement controls the feedback</h2></div>
+  <div class="cards c4">
+    <div class="card anim" style="--i:0"><p class="tag">M1 · Sparse</p><h3>Agreement-selected RM3</h3><p class="text">Classic BM25 query expansion, but learning new words only from documents both retrievers agree on, weighted by agreement.</p></div>
+    <div class="card anim" style="--i:1"><p class="tag">M2 · Dense</p><h3>Agreement-selected Rocchio</h3><p class="text">Move the dense query vector toward the same agreed documents, then search the full index again.</p></div>
+    <div class="card anim" style="--i:2"><p class="tag">M3 · Hybrid</p><h3>Fuse both</h3><p class="text">Combine the M1 and M2 rankings (RRF or tuned weights).</p></div>
+    <div class="card warm anim" style="--i:3"><p class="tag">M4 · Key idea</p><h3>Per-query strength</h3><p class="text">Measure how much the two retrievers agree for this query and set the feedback strength from it. The direction is learned, not assumed.</p></div>
+  </div>
+  <p class="note"><b>M5 (optional):</b> cross-encoder reranking where <b>every</b> system gets the same blend, the fair comparison Phase 1 showed was missing.</p>
+</section>
+
+<!-- 12 HOW WE TEST -->
+<section class="alt">
+  <div class="head"><p class="eyebrow">Our improvement · how we test it</p><h2>Fair baselines, three research questions</h2></div>
+  <div class="cols">
+    <div class="card">
+      <p class="tag">Baselines</p>
+      <p class="text">BM25 · BGE dense · RRF fusion<br>BM25 + RM3 · dense Rocchio<br>Cross-retriever PRF (dense docs → RM3)<br>Fused-list PRF (RRF docs → RM3)<br>AgreRank (our re-implementation)</p>
+      <p class="tag" style="margin-top:12px;">Setup</p>
+      <p class="text">Tune only on DL19; test on DL20 + 7 BEIR sets. nDCG@10 primary; paired t-tests with Holm correction; per-query wins and losses.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:24px;">
+      <div class="card anim" style="--i:0"><p class="tag">RQ1 · Selection</p><p class="text">Does agreement pick <b>more relevant feedback</b> than plain top-k or fused top-k? (measured directly: feedback precision)</p></div>
+      <div class="card anim" style="--i:1"><p class="tag">RQ2 · Strength</p><p class="text">Does agreement-controlled strength beat a fixed strength? How much of the <b>oracle gap</b> does it close?</p></div>
+      <div class="card anim" style="--i:2"><p class="tag">RQ3 · When</p><p class="text">On which collections and query types does agreement help or hurt, and why?</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 PLAN -->
+<section>
+  <div class="head"><p class="eyebrow">Plan</p><h2>Where we are</h2></div>
+  <table class="anim">
+    <tr><th style="width:14%">Phase</th><th>Work</th><th style="width:18%">Status</th></tr>
+    <tr class="ours"><td>1</td><td>Re-implement and validate AgreRank (V1–V8)</td><td><b>Done</b></td></tr>
+    <tr><td>2</td><td>All baselines, tuned on DL19</td><td><b class="hl">Next</b></td></tr>
+    <tr><td>3</td><td>M1–M3: agreement-selected feedback (RQ1)</td><td>Planned</td></tr>
+    <tr><td>4</td><td>M4: agreement-controlled strength, oracle comparison (RQ2)</td><td>Planned</td></tr>
+    <tr><td>5</td><td>Cross-collection analysis and significance (RQ3)</td><td>Planned</td></tr>
+    <tr><td>6</td><td>Optional M5 reranking; report and final slides</td><td>Planned</td></tr>
+  </table>
+  <p class="note">All code, logs and per-query results are kept for reproducibility (LAB_NOTEBOOK.md, research/PHASE1_VALIDATION.md).</p>
+</section>
+
+</div>
+<div id="hint">← → or click to move · F fullscreen · P print / save as PDF</div>
+<script>
+  const slides = [...document.querySelectorAll('#deck section')];
+  slides.forEach((s, i) => { if (i) { const p = document.createElement('div'); p.className = 'pn'; p.textContent = (i + 1) + ' / ' + slides.length; s.appendChild(p); } });
+  let cur = Math.min(Math.max(parseInt(location.hash.slice(1)) - 1 || 0, 0), slides.length - 1);
+  function show(i) {
+    cur = Math.min(Math.max(i, 0), slides.length - 1);
+    slides.forEach((s, j) => s.classList.toggle('active', j === cur));
+    history.replaceState(null, '', '#' + (cur + 1));
+  }
+  function fit() {
+    const k = Math.min(innerWidth / 1920, innerHeight / 1080);
+    document.getElementById('deck').style.transform = `translate(-50%, -50%) scale(${k})`;
+  }
+  addEventListener('resize', fit);
+  addEventListener('keydown', e => {
+    if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) show(cur + 1);
+    else if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) show(cur - 1);
+    else if (e.key === 'Home') show(0);
+    else if (e.key === 'End') show(slides.length - 1);
+    else if (e.key === 'f' || e.key === 'F') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+    else if (e.key === 'p' || e.key === 'P') print();
+  });
+  addEventListener('click', e => show(e.clientX < innerWidth / 3 ? cur - 1 : cur + 1));
+  fit(); show(cur);
+</script>
+</body>
+</html>

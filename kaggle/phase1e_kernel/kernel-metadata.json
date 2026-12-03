@@ -1,0 +1,14 @@
+{
+  "id": "devrajsinhgohil/agreprf-phase1e-encoders",
+  "title": "agreprf-phase1e-encoders",
+  "code_file": "phase1e_encoders.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["devrajsinhgohil/agreprf-phase1e"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

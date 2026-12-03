@@ -1,0 +1,3337 @@
+[
+{
+"track": "fp",
+"title": "Unsupervised 2D Image-Based 3D Model Retrieval via Decision Boundary Alignment and Graph Semantic Propagation",
+"authors": "Nian Hu, Yibo Zhao, Xinhui Li, Chen Li, Cong Liu, Zan Gao"
+},
+{
+"track": "fp",
+"title": "Post-hoc Provider Fairness Adaptation via Hierarchical Exposure Alignment",
+"authors": "Jingzhi Li, Zhiyong Cheng, Richang Hong, Meng Wang"
+},
+{
+"track": "fp",
+"title": "A Comparative Study of Users' Information-Seeking Practices Across Search Engines and Generative AI Chatbots",
+"authors": "Elsa Lichtenegger, Aleksandra Urman, Ancsa Hannak"
+},
+{
+"track": "fp",
+"title": "Understanding and Modeling Heterogeneous Search Behavior",
+"authors": "Nuha Abu Onq, Chenglong Ma, Mark Sanderson, Falk Scholer"
+},
+{
+"track": "fp",
+"title": "Revisiting Collaborative Filtering by Unleashing the Power of Similarity",
+"authors": "Mingyang Li, Xinlang Yue, Chen Chen, Muyang Li, Yongqi Liu, Kaiqiao Zhan"
+},
+{
+"track": "fp",
+"title": "FLAME: Condensing Ensemble Diversity into a Single Network for Efficient Sequential Recommendation",
+"authors": "WooJoo Kim, Junyoung Kim, Jaehyung Lim, Seong Jin Choi, SeongKu Kang, Hwanjo Yu"
+},
+{
+"track": "fp",
+"title": "R$^3$Check: Reinforcement Learning for Iterative Retrieval and Structured Reasoning in Complex Claim Verification",
+"authors": "Peng Qi, Yuyang Zhao, Wynne Hsu, Mong-Li Lee"
+},
+{
+"track": "fp",
+"title": "Verifiable Reasoning for LLM-based Generative Recommendation",
+"authors": "Xinyu Lin, Hanqing Zeng, Hanchao Yu, Yinglong Xia, Jiang Zhang, Aashu Singh, Fei Liu, Wenjie Wang, Fuli Feng, Tat-Seng Chua, Qifan Wang"
+},
+{
+"track": "fp",
+"title": "Minimal-Perturbation Counterfactuals through Guided Denoising Diffusion for Recommender Systems Explanation",
+"authors": "Amir Reza Mohammadi, Andreas Peintner, Michael M. M&uuml;ller, Eva Zangerle"
+},
+{
+"track": "fp",
+"title": "Inferring Targets from Calibrated Hesitations via Mutual Information Maximization in Multi-Behavior Recommendation",
+"authors": "Cheng Li, Xu Yong, Suhua Tang, Xin He, Jianfeng Sun, Jinde Cao"
+},
+{
+"track": "fp",
+"title": "Improving Interpretability of Cognitive Diagnosis Models with LLM-based Semantic Augmentation",
+"authors": "Youheng Bai, Jiaqi Zheng, Mingliang Hou, Teng Guo, Mi Tian, Xiangyu Zhao, Zitao Liu, Weiqi Luo"
+},
+{
+"track": "fp",
+"title": "Beyond Static Best-of-N: Bayesian List-wise Alignment for LLM-based Recommendation",
+"authors": "Ruijun Chen, Chongming Gao, Jiawei Chen, Weiqin Yang, Xiangnan He"
+},
+{
+"track": "fp",
+"title": "Dual-Diffusional Generative Fashion Recommendation",
+"authors": "Mingzhe Yu, Lei Wu, Qianru Sun, Yunshan Ma"
+},
+{
+"track": "fp",
+"title": "Cross-Domain Interest Representation Learning for Scenario- and Task-Aware Recommendation",
+"authors": "Bokai Lin, Naijun Gao, Yucen Gao, Heng Chang, Cheng Hu, Zhinan Zhang, Xiaofeng Gao"
+},
+{
+"track": "fp",
+"title": "Struct-Align: Zero-Shot Text-to-3D Scene Retrieval via Locality-Aware Structural Alignment",
+"authors": "Xiong Li, Yikang Yan, Zhenyu Wen, Jie Su, Qi Chen, Zhen Hong"
+},
+{
+"track": "fp",
+"title": "Mitigating Evidence Suppression: Bi-level Active Injection for Educational Video Understanding",
+"authors": "Cheng liu, Yiping Wang, Quanlong Guan, Chaobo He, Zhu Xingyu, Liangda Fang"
+},
+{
+"track": "fp",
+"title": "Robust Multimodal Recommendation via Graph Retrieval-Enhanced Modality Completion",
+"authors": "Yuan Li, Jun Hu, Jiaxin Jiang, Bryan Hooi, Bingsheng He"
+},
+{
+"track": "fp",
+"title": "SNBot: Modeling Self-Neighborhood Representation Discrepancy for Social Bot Detection",
+"authors": "Qilong Lin, Jingya Zhou"
+},
+{
+"track": "fp",
+"title": "ProEchoMem: Enhancing Long Video Understanding via Multi-Trace Probe-Echo Memory",
+"authors": "Derong Xu, Yanxin Chen, Wanyu Wang, Pengyue Jia, Chao Zhang, Maolin Wang, Yiqi Wang, Jipeng Qiang, Xuetao Wei, Hongzhi Yin, Tong Xu, Xiangyu Zhao"
+},
+{
+"track": "fp",
+"title": "Cognitive Style Shapes Search Behaviours: An fNIRS Study of Exploratory Search",
+"authors": "Huimin Tang, Boon Giin Lee, Dave Towey, Max L. Wilson, Matthew Pike"
+},
+{
+"track": "fp",
+"title": "CoMCo: Consistency-Aware Multi-Agent Coordination for Zero-Shot Cross-Modal Entity Matching",
+"authors": "Shiqi Zhang, Weixin Zeng, Ziheng Zhang, Wenzhe Hou, Weidong Xiao, Xiang Zhao"
+},
+{
+"track": "fp",
+"title": "Pretrain-then-Adapt: Uncertainty-Aware Test-Time Adaptation for Text-based Person Search",
+"authors": "Jiahao Zhang, Shaofei Huang, Yaxiong Wang, Zhedong Zheng"
+},
+{
+"track": "fp",
+"title": "Same Frequency Begets Shared Interests: Popular-Niche Wavelet Graph Learning for Multimodal Recommendation",
+"authors": "Yue He, Hongbo Chen, Jingxi Xie, Fengling Li, Jingjing Li"
+},
+{
+"track": "fp",
+"title": "Spectral-Adaptive Adversarial Hashing for Robust Image Retrieval",
+"authors": "Gang Zhou, Shibiao Xu, Xiaolong Zheng, Daniel Dajun Zeng"
+},
+{
+"track": "fp",
+"title": "Looking for the Bottleneck in Fine-grained Temporal Relation Classification",
+"authors": "Hugo Sousa, Ricardo Campos, Alipio Jorge"
+},
+{
+"track": "fp",
+"title": "NeurPIU: Neurobiologically Inspired Personalized Intent Understanding in Large Language Models",
+"authors": "Zenghua Liao, Jinzhi Liao, Xiang Zhao"
+},
+{
+"track": "fp",
+"title": "One-for-All Community Search on Unseen Graphs",
+"authors": "Mo Li, Zhaosong Zhao, Linlin Ding, Renata Borovica-Gajic, Zhongming Yao, Jianxin Li"
+},
+{
+"track": "fp",
+"title": "Corpus-Centric Learning for Zero-Shot Table Retrieval",
+"authors": "Zhou He, Zhifei Pang, Xiu Tang, Sai Wu, Gang Chen"
+},
+{
+"track": "fp",
+"title": "Generative Bid Shading in Real-Time Bidding Advertising",
+"authors": "Yinqiu Huang, Hao Ma, Wenshuai Chen, Zongwei Wang, Shuli Wang, Yongqiang Zhang, Xue Wei, Yinhua Zhu, Haitao Wang, Xingxing Wang"
+},
+{
+"track": "fp",
+"title": "Decision-Theoretic Stopping Rules for Document Screening",
+"authors": "Aaron Fletcher, Mark Stevenson"
+},
+{
+"track": "fp",
+"title": "Unified Entity Matching under Scarce Supervision via Meta-Rule Induction and Retrieval",
+"authors": "Ziheng Zhang, Weixin Zeng, Jiuyang Tang, Xiang Zhao"
+},
+{
+"track": "fp",
+"title": "TimeMM: Time-as-Operator Spectral Filtering for Dynamic Multimodal Recommendation",
+"authors": "Wei Yang, Rui Zhong, Zihan Lin, Xiaodan Wang, Cheng Chen, Huan Ren, Yao Hu"
+},
+{
+"track": "fp",
+"title": "Attention Grounded Enhancement for Visual Document Retrieval",
+"authors": "Wanqing Cui, Wei Huang, Yazhi Guo, Yibo Hu, Meiguang Jin, Junfeng Ma, Keping Bi"
+},
+{
+"track": "fp",
+"title": "Discrete Preference Learning for Personalized Multimodal Generation",
+"authors": "Yuting Zhang, Ying Sun, Dazhong Shen, Ziwei Xie, Feng Liu, Changwang Zhang, Xiang Liu, Jun Wang, Hui Xiong"
+},
+{
+"track": "fp",
+"title": "Bridging LLM Embeddings and VAE Parameters for Disentangled Recommendation",
+"authors": "Nhu-Thuat Tran, Hady W. Lauw"
+},
+{
+"track": "fp",
+"title": "Well Begun is Half Done: Training-Free and Model-Agnostic Semantically Guaranteed User Representation Initialization for Multimodal Recommendation",
+"authors": "Jinfeng Xu, Zheyu Chen, Shuo Yang, Jinze Li, Hewei Wang, Jianheng Tang, Wei Wang, Xiping Hu, Edith C. H. Ngai"
+},
+{
+"track": "fp",
+"title": "ReAlign: Optimizing the Visual Document Retriever with Reasoning-Guided Fine-Grained Alignment",
+"authors": "Hao Yang, Yifan Ji, Zhipeng Xu, Zhenghao Liu, Yukun Yan, Zulong Chen, Shuo Wang, Yu Gu, Ge Yu"
+},
+{
+"track": "fp",
+"title": "ACE: Semantically-Grounded Graph Alignment via Affective Contrastive Learning",
+"authors": "Potito Aghilar, Sabino Roccotelli, Vito Walter Anelli, Alejandro Bellogin, Michelantonio Trizio, Tommaso Di Noia"
+},
+{
+"track": "fp",
+"title": "Adaptive Rich-kernelized Contrastive Learning for Capacity Enhancement in Collaborative Filtering",
+"authors": "Jie Yang, Ling Luo, Nestor Cabello, Lars Kulik"
+},
+{
+"track": "fp",
+"title": "Factorized Latent Reasoning for LLM-based Recommendation",
+"authors": "Tianqi Gao, Chengkai Huang, Zihan Wang, Cao Liu, Ke Zeng, Lina Yao"
+},
+{
+"track": "fp",
+"title": "Learning Decomposed Contextual Token Representations from Pretrained and Collaborative Signals for Generative Recommendation",
+"authors": "Yifan Liu, Yaokun Liu, Zelin Li, Zhenrui Yue, Ruichen Yao, Yang Zhang, Dong Wang"
+},
+{
+"track": "fp",
+"title": "Cohesive Group Discovery in Interaction Graphs under Explicit Density Constraints",
+"authors": "Yu Zhang, Yilong Luo, Mingyuan Ma, Yao Chen, Enqiang Zhu, Jin Xu, Chanjuan Liu"
+},
+{
+"track": "fp",
+"title": "GNN-based Anchor Embedding for Efficient Subgraph Retrieval",
+"authors": "Bin Yang, Jianxiong Ye, Zhaonian Zou"
+},
+{
+"track": "fp",
+"title": "Large-Scale Online Learning for Generative List Recommendation in E-commerce: An Environment Policy Optimization Approach",
+"authors": "Yuan Wang, Zhiyu Li, Ang Gao, Changshuo Zhang, Xiao Zhang, Jun Xu, Quan Lin"
+},
+{
+"track": "fp",
+"title": "Hierarchical Denoising Entire Space Multi-Task Model for Post-Click Conversion Rate Prediction with Noisy Labels",
+"authors": "Yan Lyu, Tianyu Xia, Xiang Li, Xiangnan Feng, Chunyuan Zheng, Haoxuan Li, Xiao-Hua Zhou"
+},
+{
+"track": "fp",
+"title": "FACE: A Fine-Grained Reference-Free Evaluator for Conversational Information Access",
+"authors": "Hideaki Joko, Faegheh Hasibi"
+},
+{
+"track": "fp",
+"title": "How Far Are We from Automatically Identifying Violations of the Data Minimization Principle in Privacy Policies?",
+"authors": "Ziyan Zhou, Yanru He, Yunchuan Guo, Haoyang Yu, Liang Fang, Fenghua Li"
+},
+{
+"track": "fp",
+"title": "MCP-Focus: Leveraging Function-Oriented Document Enhancement for MCP Server Retrieval",
+"authors": "Wenchun Jing, Haiyang Shen, Haoran Wang, Qi Liu, Ningyuan Li, Chaoran Luo, Ning Zhang, Yun Ma"
+},
+{
+"track": "fp",
+"title": "MECI: Multi-Element Collaborative Interaction for Multimodal Entity Linking",
+"authors": "Peng Jie, Yongxue Shan, Yongfu Zha, Xiaodong Wang"
+},
+{
+"track": "fp",
+"title": "Graph Diffusion Gated Embeddings for Recommender Systems",
+"authors": "SeungCheol Lee, Taeyoung Roh, Jiho Seo, SooHyun Lim"
+},
+{
+"track": "fp",
+"title": "OntoEL: Neuro-Symbolic Biomedical Entity Linking with Differentiable Fuzzy $\\mathcal{EL}_{\\bot}$ Reasoning",
+"authors": "Chang Lu, Yizheng Zhao"
+},
+{
+"track": "fp",
+"title": "Distribution-aware Re-representations for Multi-Scenario Recommendations",
+"authors": "Qi Sun, Yulin Xu, Zelin Wang, Xiaoyu Kang, Keyan Jin, Jiechao Gao"
+},
+{
+"track": "fp",
+"title": "Beyond Static Diffusion: Explicitly Modeling Temporal Patterns in Sequential Recommendation",
+"authors": "Yao Wu, Chengyi LIU, Wenqi Fan, Rui Zhang"
+},
+{
+"track": "fp",
+"title": "When and How to Ask: Dynamic Preference Elicitation Strategies for Conversational Recommendation",
+"authors": "feng xia, Shuo Zhang, Xi Wang"
+},
+{
+"track": "fp",
+"title": "Internalizing Explicit Reasoning into Latent Space for Dense Retrieval",
+"authors": "Jiajie Jin, Yanzhao Zhang, Mingxin Li, Dingkun Long, Pengjun Xie, Yutao Zhu, Zhicheng Dou"
+},
+{
+"track": "fp",
+"title": "Mixture-of-Retrieval Experts for Reasoning-Guided Multimodal Knowledge Exploitation",
+"authors": "Chunyi Peng, Zhipeng Xu, Zhenghao Liu, Yishan Li, Yukun Yan, Shuo Wang, Yu Gu, Minghe Yu, Ge Yu, Maosong Sun"
+},
+{
+"track": "fp",
+"title": "From Tokens to Concepts: Leveraging SAE for SPLADE",
+"authors": "Yuxuan ZONG, Mathias Vast, Basile Van Cooten, Laure Soulier, Benjamin Piwowarski"
+},
+{
+"track": "fp",
+"title": "Chain of Evidence: Pixel-Level Visual Attribution for Iterative Retrieval-Augmented Generation",
+"authors": "Peiyang Liu, Ziqiang Cui, Xi Wang, Di Liang, Wei Ye"
+},
+{
+"track": "fp",
+"title": "Learning to Rank with Multi-Criteria LLM-Judge Annotations",
+"authors": "Naghmeh Farzi, Laura Dietz"
+},
+{
+"track": "fp",
+"title": "RegionSLM: Region-aware Question Answering on Document Screenshots",
+"authors": "Chao Wang, Hehe Fan, Huichen Yang, Sarvnaz Karimi, Lina Yao, Yi Yang"
+},
+{
+"track": "fp",
+"title": "Multimodal Large Language Models with Adaptive Preference Optimization for Sequential Recommendation",
+"authors": "Yu Wang, Yonghui Yang, Le Wu, Yi Zhang, Fei Liu, Richang Hong"
+},
+{
+"track": "fp",
+"title": "MVIGER: Multi-View Variational Integration of Complementary Knowledge for Generative Recommender",
+"authors": "Tongyoung Kim, SooJin Yoon, SeongKu Kang, Jinyoung Yeo, Dongha Lee"
+},
+{
+"track": "fp",
+"title": "Hierarchical Embedding Fusion for Retrieval-Augmented Code Generation",
+"authors": "Nikita Sorokin, Ivan Sedykh, Valentin Malykh"
+},
+{
+"track": "fp",
+"title": "Is It Novel and Why? Fine-Grained Patent Novelty Prediction Based on Passage Retrieval",
+"authors": "Valentin Knappich, Anna H&auml;tty, Simon Razniewski, Annemarie Friedrich"
+},
+{
+"track": "fp",
+"title": "Retrieval-Augmented Multimodal Model for Fake News Detection",
+"authors": "Yiheng Li, Weihai Lu, Hanyi Yu, Yue Wang"
+},
+{
+"track": "fp",
+"title": "Disentangling from Collaborative and Semantic Views: Graph Collaborative Filtering for Q&amp;A Recommendation",
+"authors": "Changshuo Zhang, Teng Shi, Xiao Zhang, Yanping Zheng, Ruobing Xie, Qi Liu, Jun Xu"
+},
+{
+"track": "fp",
+"title": "Mitigating Structural Overfitting: A Distribution-Aware Rectification Framework for Missing Feature Imputation",
+"authors": "Yifan Song, Fenglin Yu, Yihong Luo, Xingjian Tao, Siya Qiu, Kai Han, Jing Tang"
+},
+{
+"track": "fp",
+"title": "Do Simulated Users Need to Remember? Analyzing the Impact of Memory Models in Conversational Search Evaluation",
+"authors": "Nailia Mirzakhmedova, Marcel Gohsen, Johannes Kiesel, Matthias Hagen, Benno Stein"
+},
+{
+"track": "fp",
+"title": "Beyond Exposure Diversity: Debiasing News Consumption With Topic-Locality Calibration and Personalized Preview Nudges",
+"authors": "Ruixuan Sun, Matthew Zent, Minzhu Zhao, Xinyi Li, Thanmayee Boyapati, Joe Konstan"
+},
+{
+"track": "fp",
+"title": "An Epistemic Position-Based Click Model: From Interactions to Epistemic Distributions of Relevance and Bias",
+"authors": "Oscar Rolando Ramirez Milian, Harrie Oosterhuis"
+},
+{
+"track": "fp",
+"title": "Depression Detection from Social Media: A Mutual Guidance Multi-modal Network with Complementary Graph Learning",
+"authors": "Guocheng Hu, Chaoqun Zheng, Ruifan Zuo, Fengling Li, Dan Shi, Xiaofeng Qu, Wenpeng Lu"
+},
+{
+"track": "fp",
+"title": "Mitigating Adversarial Attacks by Transferring LLM-generated Narrative Reasoning for Robust Fake News Detection",
+"authors": "Mengyang Chen, Lingwei Wei, Wei Zhou, Songlin Hu"
+},
+{
+"track": "fp",
+"title": "Selective Constraint Learning for Unsupervised Cross-Domain Image Retrieval",
+"authors": "Wensi Fang, Xiaodan Zhang, Xiaoyu Lian, Qiang Li, Shuai L&uuml;"
+},
+{
+"track": "fp",
+"title": "Agentic Spatio-Temporal Grounding via Collaborative Reasoning",
+"authors": "Heng zhao, Joey Tianyi Zhou, Yew-Soon Ong"
+},
+{
+"track": "fp",
+"title": "Divergence Meets Consensus: A Multi-Source Negative Sampling Framework for Sequential Recommendation",
+"authors": "Yuanzi Li, Lingjie Wang, Jingyu Zhao, Zihang Tian, Yuhan Wang, Lei Wang, Xu Chen"
+},
+{
+"track": "fp",
+"title": "RES-MR: Risk-Aware Reasoning for Explainable and Safe Medication Recommendation",
+"authors": "Cong Wang, Jin Li, Shoujin Wang, Yishuo Li, Huilin Gu, Wenpeng Lu"
+},
+{
+"track": "fp",
+"title": "CATS: Cluster-Aware Thompson Sampling for Negative Mining in Sequential Recommendation",
+"authors": "Giulia Di Teodoro, Federico Siciliano, Nicola Tonellotto, Fabrizio Silvestri"
+},
+{
+"track": "fp",
+"title": "From Interference to Stability: Adversarial Reliability Correction for Video Moment Retrieval with Relevance Feedback",
+"authors": "Hao Liu, Yupeng Hu, Kun Wang, Junchao Wang, Ruping Cao, Yutao Yao, Zilu Cai"
+},
+{
+"track": "fp",
+"title": "OPS: An Order-Preserving Sorting Network for Information Retrieval",
+"authors": "Chao Wang, Yongxiang Tang, Guikai Luan, Kaiyuan Li, Yanhua Cheng, Xialong Liu, Shu Wu, Peng Jiang"
+},
+{
+"track": "fp",
+"title": "Multi-Vector Index Compression in Any Modality",
+"authors": "Hanxiang Qin, Alexander Martin, Rohan Jha, Chunsheng Zuo, Reno Kriz, Benjamin Van Durme"
+},
+{
+"track": "fp",
+"title": "Verbalizing LightGCN: Direct Learning of Textual Representations from User-Item Interaction Graph via LLMs",
+"authors": "Manh Khanh Huu Ngo, Hady W. Lauw"
+},
+{
+"track": "fp",
+"title": "Formalized Information Needs Improve Large-Language-Model Relevance Judgments",
+"authors": "J&uuml;ri Keller, Maik Fr&ouml;be, Bj&ouml;rn Engelmann, Fabian Haak, Timo Breuer, Birger Larsen, Philipp Schaer"
+},
+{
+"track": "fp",
+"title": "Learning Noise-Resilient and Transferable Graph-Text Alignment via Dynamic Quality Assessment",
+"authors": "Yuhang Liu, Minglai Shao, Zengyi Wo, Yunlong Chu, Bing Hao, Shengzhong Liu, Ruijie Wang, Jianxin Li"
+},
+{
+"track": "fp",
+"title": "DCGL: Dual-Channel Graph Learning with Large Language Models for Knowledge-Aware Recommendation",
+"authors": "Xinchi Zou, Tongzhenzhi Su, Jianjun Li, Yuan Fu, Chang Liu, Zhiying Deng, Zhiwei Shen"
+},
+{
+"track": "fp",
+"title": "An Eye Tracking Study: Are AI Overviews Changing Search Behavior?",
+"authors": "Sara Allawati, Dana McKay, Mark Sanderson, Paul Thomas, Johanne Trippas"
+},
+{
+"track": "fp",
+"title": "ProMax: Exploring the Potential of LLM-derived Profiles with Distribution Shaping for Recommender Systems",
+"authors": "Yi Zhang, Yiwen Zhang, Kai Zheng, Tong Chen, Hongzhi Yin"
+},
+{
+"track": "fp",
+"title": "DIAURec: Dual-Intent Space Representation Optimization for Recommendation",
+"authors": "Yu Zhang, Yiwen Zhang, Yi Zhang, Lei Sang"
+},
+{
+"track": "fp",
+"title": "Fourier Kolmogorov-Arnold Network and Hypergraph Enhanced Contrastive Learning for Recommendation",
+"authors": "Yuwen Liu, Lianyong Qi, Xucheng Zhou, Xingyuan Mao, Weiming Liu, Shuang Wang, Xiaolong Xu, Haolong Xiang, Xuyun Zhang, Wanchun Dou"
+},
+{
+"track": "fp",
+"title": "From Clues to Generation: Language-Guided Conditional Diffusion for Cross-Domain Recommendation",
+"authors": "Ziang Lu, Lei Sang, Lin Mu, Yiwen Zhang"
+},
+{
+"track": "fp",
+"title": "NeuCon-ICE: Neuron-Level Controllable In-Context Editing for Multimodal Large Language Models",
+"authors": "Chao Jiang, Jinzhi Liao, Xiang Zhao"
+},
+{
+"track": "fp",
+"title": "GNN-based Item Indexing for LLM-enhanced Recommendation",
+"authors": "Mao Senlin, Ji Zhang, Peng Zhang, Ze Wang, Xiaoyao Zheng, Jia Wang"
+},
+{
+"track": "fp",
+"title": "BEAR: Towards Beam-Search-Aware Optimization for Recommendation with Large Language Models",
+"authors": "Weiqin Yang, Bohao Wang, Zhenxiang Xu, Jiawei Chen, Shengjia Zhang, Jingbang Chen, Canghong Jin, Can Wang"
+},
+{
+"track": "fp",
+"title": "Time-Interval-Aware Disentangled Expert Modeling for Next-Basket Recommendation",
+"authors": "Zhiying Deng, Yuan Fu, Usman Farooq, Ziwei Tian, Wei Liu, Jianjun Li"
+},
+{
+"track": "fp",
+"title": "Aspect-Aware Content-Based Recommendations for Mathematical Research Papers",
+"authors": "Ankit Satpute, Andre Greiner-Petter, Noah Gie&szlig;ing, Olaf Teschke, Moritz Schubotz, Akiko Aizawa, Bela Gipp"
+},
+{
+"track": "fp",
+"title": "Towards Knowledgeable Deep Research: Framework and Benchmark",
+"authors": "Wenxuan Liu, Zixuan Li, Long Bai, Chunmao Zhang, Fenghui Zhang, Zhuo Chen, Wei Li, Yuxin Zuo, Fei Wang, Bingbing Xu, Xuhui Jiang, Jin Zhang, Xiaolong Jin, Jiafeng Guo, Tat-Seng Chua, Xueqi Cheng"
+},
+{
+"track": "fp",
+"title": "SSR: Structured Subgraph Retrieval for Temporal Knowledge Graph Question Answering with LLMs",
+"authors": "Ying Zhang, Li Zhang, Wenya Guo, Shilong Ping, Xinying Qian"
+},
+{
+"track": "fp",
+"title": "CARD: Non-Uniform Quantization of Visual Semantic Unit for Generative Recommendation",
+"authors": "Yibiao Wei, Jie Zou, Pengfei Zhang, Xiao Ao, Weikang Guo, Zeyu Ma, Yang Yang"
+},
+{
+"track": "fp",
+"title": "Deep Search with Hierarchical Meta-Cognitive Monitoring Inspired by Cognitive Neuroscience",
+"authors": "Zhongxiang Sun, Qipeng Wang, Weijie Yu, Jingxuan Yang, Haolang Lu, Jun Xu"
+},
+{
+"track": "fp",
+"title": "Debiased Multimodal Personality Understanding through Dual Causal Intervention",
+"authors": "Yangfu Zhu, Zitong han, Nianwen Ning, Yuting Wei, Yuandong Wang, Feng Hang, Zhenzhou Shao"
+},
+{
+"track": "fp",
+"title": "The Attention Market: Interpreting Online Fair Re-ranking as Manifold Optimization under Walrasian Equilibrium",
+"authors": "Chen Xu, Wei Chu, Wenyu Hu, Fengran Mo, Jun Xu, Maarten de Rijke"
+},
+{
+"track": "fp",
+"title": "Prompt-Unknown Promotion Attacks against LLM-based Sequential Recommender Systems",
+"authors": "Yuchuan Zhao, Tong Chen, Junliang Yu, Zongwei Wang, Lizhen Cui, Hongzhi Yin"
+},
+{
+"track": "fp",
+"title": "Reconstructing Content via Collaborative Attention to Improve Multimodal Embedding Quality",
+"authors": "Jiahan Chen, Da Li, Hengran Zhang, yinqiong cai, Lixin Su, Jiafeng Guo, Daiting Shi, Dawei Yin, Keping Bi"
+},
+{
+"track": "fp",
+"title": "ARHN: Answer-Centric Relabeling of Hard Negatives with Open-Source LLMs for Dense Retrieval",
+"authors": "Hyewon Choi, Jooyoung Choi, Hansol Jang, Hyun Kim, Chulmin Yun, ChangWook Jun, Stanley Jungkyu Choi"
+},
+{
+"track": "fp",
+"title": "FollowTable: A Benchmark for Instruction-Following Table Retrieval",
+"authors": "Rihui Jin, Yuchen Lu, Ting Zhang, Jun Wang, Kuicai Dong, Zhaocheng Du, Dongping Liu, Gang Wang, Yong Liu, Guilin Qi"
+},
+{
+"track": "fp",
+"title": "Differentiable Semantic ID for Generative Recommendation",
+"authors": "Junchen Fu, Xuri Ge, Alexandros Karatzoglou, Ioannis Arapakis, Suzan Verberne, Joemon M. Jose, Zhaochun Ren"
+},
+{
+"track": "fp",
+"title": "Equity vs. Equality: Optimizing Ranking Fairness for Tailored Provider Needs",
+"authors": "Yiteng Tu, Weihang Su, Shuguang Han, Yiqun LIU, Qingyao Ai"
+},
+{
+"track": "fp",
+"title": "Towards Mixed-Modal Retrieval for Universal Retrieval-Augmented Generation",
+"authors": "Chenghao Zhang, Guanting Dong, Xinyu Yang, Zhicheng Dou"
+},
+{
+"track": "fp",
+"title": "ExDR: Explanation-driven Dynamic Retrieval Enhancement for Multimodal Fake News Detection",
+"authors": "Guoxuan Ding, Yuqing Li, Ziyan Zhou, Zheng Lin, Daren Zha, Jiangnan Li"
+},
+{
+"track": "fp",
+"title": "When More Reformulations Hurt: Avoiding Drift using Ranker Feedback",
+"authors": "Venktesh V, Mandeep Rathee, Avishek Anand"
+},
+{
+"track": "fp",
+"title": "FairSpec: Expert Specialization for Fair LLM-based Recommendation",
+"authors": "Yuchen Zheng, Xuan Pan, Jing Wang, Chuanchang Zhang, Xi Lin, Chunyao Song, Xiangrui Cai, Xiaojie Yuan"
+},
+{
+"track": "fp",
+"title": "PLAID-PRF - Pseudo-Relevance Feedback with Centroid-like Tokens in PLAID",
+"authors": "Xiao Wang, Sean MacAvaney, Craig MacDonald"
+},
+{
+"track": "fp",
+"title": "Task-Aware Automated User Profile Generation for Recommendation Simulation Using Large Language Models",
+"authors": "Xinye Wanyan, Chenglong Ma, Danula Hettiachchi, Ziqi Xu, Jeffrey Chan"
+},
+{
+"track": "fp",
+"title": "StructAlign: Structured Cross-Modal Alignment for Continual Text-to-Video Retrieval",
+"authors": "Shaokun Wang, Weili Guan, Jizhou Han, Jianlong Wu, Yupeng Hu, Liqiang Nie"
+},
+{
+"track": "fp",
+"title": "When Vision Meets Texts in Listwise Reranking",
+"authors": "Hongyi Cai"
+},
+{
+"track": "fp",
+"title": "SRAG: A Lightweight and Specialized Retrieval-augmented Generation System at the Edge",
+"authors": "Ruikun Luo, Zihan Xing, Lin Gu, Song Wu, Hai Jin, Xiaoyu Xia"
+},
+{
+"track": "fp",
+"title": "Consensus-Anchored Expansion for Noise-Resilient Re-ranking",
+"authors": "Nischal Subedi, Cencheng Shen"
+},
+{
+"track": "fp",
+"title": "Inductive Subgraphs as Shortcuts: Causal Disentanglement for Heterophilic Graph Learning",
+"authors": "Xiangmeng Wang, Qian Li, Haiyang Xia, Hao Miao, Li Qing, Guandong Xu"
+},
+{
+"track": "fp",
+"title": "Multi-Perspective Driven Expected Location Preferences for Next POI Recommendations",
+"authors": "Pengxiang Lan, Enneng Yang, Yuliang Liang, Jianzhe Zhao, Guibing Guo, Hai Zhao"
+},
+{
+"track": "fp",
+"title": "NumColBERT: Non-Intrusive Numeracy Injection for Late-Interaction Retrieval Models",
+"authors": "Haruki Fujimaki, Makoto P. Kato"
+},
+{
+"track": "fp",
+"title": "AsarRec: Adaptive Sequential Augmentation for Robust Self-supervised Sequential Recommendation",
+"authors": "Kaike Zhang, Qi Cao, Fei Sun, Liu Xinran, Huawei Shen, Xueqi Cheng"
+},
+{
+"track": "fp",
+"title": "Denoise and Align: Diffusion-Driven Foreground Knowledge Prompting for Open-Vocabulary Temporal Action Detection",
+"authors": "Sa Zhu, Wanqian Zhang, Lin Wang, Jinchao Zhang, Cong Wang, Bo Li"
+},
+{
+"track": "fp",
+"title": "SpecTran: Spectral-Aware Transformer-based Adapter for LLM-Enhanced Sequential Recommendation",
+"authors": "Yu Cui, Feng Liu, Zhaoxiang Wang, Changwang Zhang, Jun Wang, Can Wang, Jiawei Chen"
+},
+{
+"track": "fp",
+"title": "GenRecEdit: Adapting Model Editing for Generative Recommendation with Cold-Start Items",
+"authors": "Chenglei Shen, Teng Shi, Weijie Yu, Xiao Zhang, Jun Xu"
+},
+{
+"track": "fp",
+"title": "Bi-Level Optimization for Generative Recommendation: Bridging Tokenization and Generation",
+"authors": "Yimeng Bai, Chang Liu, Yang Zhang, Dingxian Wang, Frank Yang, Andrew Rabinovich, Wenge Rong, Fuli Feng"
+},
+{
+"track": "fp",
+"title": "DocQAC: Adaptive Trie-Guided Decoding for Effective In-Document Query Auto-Completion",
+"authors": "Rahul Mehta, Kavin R V, Indrajit Pal, Tushar Abhishek, Pawan Goyal, Manish Gupta"
+},
+{
+"track": "fp",
+"title": "From Existence to Exhaustiveness: Unveiling the Compounding Failures of Large Language Models in Multi-answer Event Temporal Reasoning",
+"authors": "Shaojuan Wu"
+},
+{
+"track": "fp",
+"title": "Agentic Search in the Wild: Intents and Trajectory Dynamics from 14M+ Real Search Requests",
+"authors": "Jingjie Ning, Jo&atilde;o Coelho, Yibo Kong, Yunfan Long, Bruno Martins, Joao Magalhaes, Jamie Callan, Chenyan Xiong"
+},
+{
+"track": "fp",
+"title": "Tokens to Types: Context Editing with Selective Entity Abstraction for Grounded Generation",
+"authors": "Rounak Sharma, Debabrata Mahapatra, Shiv Kumar Saini"
+},
+{
+"track": "fp",
+"title": "Question-Adaptive Graph Learning for Multi-hop Retrieval Augmented Generation",
+"authors": "Yuchen Yan, Peiyan Zhang, Zhihua Liu, Hao Wang, Yatao Bian, Weiming Li, Xiaoshuai Hao"
+},
+{
+"track": "fp",
+"title": "FedMM: Federated Collaborative Signal Quantization for Multi-Market CTR Prediction",
+"authors": "Jun Zhang, Dugang Liu, Xing Tang, Xiuqiang He, Zhong Ming"
+},
+{
+"track": "fp",
+"title": "TimelineReasoner: Advancing Timeline Summarization with Large Reasoning Models",
+"authors": "Liancheng Zhang, Xiaoxi Li, Zhicheng Dou"
+},
+{
+"track": "fp",
+"title": "Purifying Multimodal Retrieval: Fragment-Level Evidence Selection for RAG",
+"authors": "Xihang Wang, Zihan Wang, Chengkai Huang, Cao Liu, Ke Zeng, Quan Z. Sheng, Lina Yao"
+},
+{
+"track": "fp",
+"title": "Topic-Specific Classifiers are Better Relevance Judges than Prompted LLMs",
+"authors": "Lukas Gienapp, Martin Potthast, Andrew Yates, Harrisen Scells, Eugene Yang"
+},
+{
+"track": "fp",
+"title": "Hypergraph Diffusion-Based Sequential Ensemble for CTR Prediction",
+"authors": "Zeheng Zhong, Hongzhi Liu, Gong Chen, Boyuan Ren, Guomin Qin, Zhonghai Wu"
+},
+{
+"track": "fp",
+"title": "Debiased Recommendation Beyond the Positive Propensity Assumption",
+"authors": "Yanghao Xiao, Hao Wang, Xiang Li, Qian Zou, Cheng Bing, Wei Lin, Haoxuan Li, Zhouchen Lin"
+},
+{
+"track": "fp",
+"title": "Adaptive Sparsity Optimization with Learnable Soft Top-K and Per-Term Thresholding for Efficient Retrieval",
+"authors": "WENTAI XIE, Parker Carlson, Shanxiu He, Tao Yang"
+},
+{
+"track": "fp",
+"title": "Logit Inflation in Listwise Ranking Losses: Causes and Mitigation",
+"authors": "Riyaz Ahmad Bhat, Jaydeep Sen"
+},
+{
+"track": "fp",
+"title": "SynDiSC: High-Quality Tabular Data Synthesis with Distributional and Semantic Consistency",
+"authors": "Fan Wu, Haoye Pan, Hao Wu, Kai Qian, Shucheng Li, Feng Lyu"
+},
+{
+"track": "fp",
+"title": "NuggetIndex: Governed Atomic Retrieval for Maintainable RAG",
+"authors": "Saber Zerhoudi, Michael Granitzer, Jelena Mitrovi&cacute;"
+},
+{
+"track": "fp",
+"title": "SmartSearch: Process Reward-Guided Query Refinement for Search Agents",
+"authors": "Tongyu Wen, Guanting Dong, Zhicheng Dou"
+},
+{
+"track": "fp",
+"title": "Modular Representation Compression: Adapting LLM Representations for Efficient and Effective Recommendation",
+"authors": "Yunjia Xi, Menghui Zhu, Jianghao Lin, Bo Chen, Ruiming Tang, Yong Yu, Weinan Zhang"
+},
+{
+"track": "fp",
+"title": "HiRA: Decoupling Planning and Execution with Hierarchical Reasoning in Deep Search",
+"authors": "Jiajie Jin, Xiaoxi Li, Yuyao Zhang, Guanting Dong, Zhao Yang, Yutao Zhu, Zhicheng Dou"
+},
+{
+"track": "fp",
+"title": "FAIR-RAG: An End-to-End Framework for Mitigating Political Bias through Fair Retrieval-Augmented Generation",
+"authors": "jaebeom you, Kisung Lee, Hyuk-Yoon Kwon"
+},
+{
+"track": "fp",
+"title": "Multi-modal Relational Item Representation Learning for Inferring Substitutable and Complementary Items",
+"authors": "Junting Wang, Chenghuan Guo, Yang Jiao, Yanhui Guo, Yan Gao, Hari Sundaram"
+},
+{
+"track": "fp",
+"title": "Tool-Star: Empowering Multi-Tool Collaborative Web Agent via Reinforcement Learning",
+"authors": "Guanting Dong, Yifei Chen, Xiaoxi Li, Jiajie Jin, Hongjin Qian, Yutao Zhu, Hangyu Mao, Guorui Zhou, Zhicheng Dou, Ji-Rong Wen"
+},
+{
+"track": "fp",
+"title": "DLLM-Searcher: Adapting Diffusion Language Model for Efficient Search Agents",
+"authors": "Jiahao Zhao, Shaoxuan Xu, Zhongxiang Sun, Fengqi Zhu, Jingyang Ou, Yuling Shi, Chongxuan Li, Xiao Zhang, Jun Xu"
+},
+{
+"track": "fp",
+"title": "Universal Item Tokenization for Transferable Generative Recommendation",
+"authors": "Bowen Zheng, Hongyu Lu, yu chen, Xin Zhao, Ji-Rong Wen"
+},
+{
+"track": "fp",
+"title": "Mining Informative Interests via Latent Cross Reasoning for Search Enhanced Recommendation",
+"authors": "Teng Shi, Weicong Qin, Weijie Yu, Xiao Zhang, Ming He, Jianping Fan, Jun Xu"
+},
+{
+"track": "fp",
+"title": "LWGR: Lagrangian-Constrained Personalized World Knowledge for Generative Recommendation",
+"authors": "Lingyu Mu, Hao Deng, Haibo Xing, Kaican Lin, Zhitong Zhu, Zhengxiao Liu, Zheng Lin, Xiaoyi Zeng, zhang yu, Jinxin Hu"
+},
+{
+"track": "fp",
+"title": "Learning to Retrieve from Agent Trajectories",
+"authors": "Yuqi Zhou, Sunhao Dai, Changle Qu, Liang Pang, Jun Xu, Ji-Rong Wen"
+},
+{
+"track": "fp",
+"title": "The Impact of Scaling Embedding Dimension on Retrieval Performance",
+"authors": "Julian Killingback, Mahta Rafiee, Manas Madine, Hamed Zamani"
+},
+{
+"track": "fp",
+"title": "RULER: Robust Unified LLM-based Efficient Retrieval for Legal Information",
+"authors": "Chenyu Hou, Ziyang Wang, Bin Cao, JIAXING WANG, Tianming Zhang, Tiantian Li"
+},
+{
+"track": "fp",
+"title": "Mitigating Bias in Large Language Model Based Question Answering through Causal Front Door Prompting",
+"authors": "YAQI YANG, Ziqi Xu, Jie Li, Chenglong Ma, Jeffrey Chan, Mark Sanderson, Xin Zheng, Yongli Ren"
+},
+{
+"track": "fp",
+"title": "FedMosaic: Federated Retrieval-Augmented Generation via Parametric Adapters",
+"authors": "Zhilin Liang, Yuxiang Wang, Zimu Zhou, Hainan Zhang, Boyi Liu, Yongxin Tong"
+},
+{
+"track": "fp",
+"title": "Diagnosing Identifiability in Two-Tower Models for Unbiased Learning to Rank",
+"authors": "Stan Fris, Philipp Hager"
+},
+{
+"track": "fp",
+"title": "Incentivizing Retrieval-Augmented Generation via Inner Adaptive Context Selection",
+"authors": "Chenxu Cui, Lin Shen, Haihui Fan, Sa Zhu, Feifei Dai, Bo Li"
+},
+{
+"track": "fp",
+"title": "Towards Conflict-aware Selective Knowledge Unlearning for Continual Few-shot Knowledge Graph Completion",
+"authors": "Junlin Zhu, Bo Fu, Guiduo Duan"
+},
+{
+"track": "fp",
+"title": "Why Advanced Encoders Lag on Sparse Retrieval? The Answer and an Approach to Bridging Vocabulary Gaps",
+"authors": "Zhichao Geng, Yang Yang"
+},
+{
+"track": "fp",
+"title": "Hybrid Pooling with LLMs via Relevance Context Learning",
+"authors": "David Otero, Javier Parapar"
+},
+{
+"track": "fp",
+"title": "Good Ranks Follow Good Answers: Unsupervised Answer-Driven Reranking for Multimodal Document QA",
+"authors": "Keyu Zhu, Shuanghong Shen, Xianquan Wang, Kai Zhang, Shijin Wang, Qi Liu, Zhenya Huang"
+},
+{
+"track": "fp",
+"title": "HCPRA: A Hierarchical Cognition-Perception-Reasoning Agent Framework for Emotion-Cause Pair Extraction in Conversations",
+"authors": "Botao Wang, Lianwei Wu, Shuhan Guo, Kang Wang, Qingyan Wang, Zhang Tingran, Jiapeng Liu, Hikmat Ullah Khan"
+},
+{
+"track": "fp",
+"title": "Recursive Short-to-Long Generalization for Multi-hop Reasoning",
+"authors": "Mayi Xu, Ke Sun, Jianhao Chen, Qiankun Pi, Guixin Su, Yunfeng Ning, Yongqi Li, Yuanyuan Zhu, Ming Zhong, Jiawei Jiang, Tieyun Qian"
+},
+{
+"track": "fp",
+"title": "Exploring Knowledge Conflicts for Faithful LLM Reasoning: Benchmark and Method",
+"authors": "Tianzhe Zhao, Jiaoyan Chen, Shuxiu Zhang, Haiping Zhu, Qika Lin, Jun Liu"
+},
+{
+"track": "fp",
+"title": "Exploration-and-Thinking: Agentic Reasoning over Knowledge Graphs via an LLM-RL Synergized Framework",
+"authors": "Yi Xia, Gang Zhou, Jing Chen, Xiaohui Chen, Qinlong Fan, Shunhang Li"
+},
+{
+"track": "fp",
+"title": "Recasting Web-Scale Query Suggestion as dense retrieval: Efficient, Up-to-Date, and Context-Aware Suggestions",
+"authors": "Sosuke Nishikawa, Naoki Yoshinaga, Nobuhiro Kaji"
+},
+{
+"track": "fp",
+"title": "Beyond Semantic Relevance: Counterfactual Risk Minimization for Robust Retrieval-Augmented Generation",
+"authors": "Peiyang Liu, Qiang Yan, Ziqiang Cui, Di Liang, Xi Wang, Wei Ye"
+},
+{
+"track": "fp",
+"title": "mKG-RAG: Leveraging Multimodal Knowledge Graphs in Retrieval-Augmented Generation for Knowledge-intensive VQA",
+"authors": "Xu Yuan, Liang-Bo Ning, Qingqing Ye, Wenqi Fan, Li Qing"
+},
+{
+"track": "fp",
+"title": "IPQA: A Benchmark for Core Intent Identification in Personalized Question Answering",
+"authors": "Jieyong Kim, Maryam Amirizaniani, SooJin Yoon, Dongha Lee"
+},
+{
+"track": "fp",
+"title": "MUDY: Multi-Granular Dynamic Candidate Contextualization for Unsupervised Keyphrase Extraction",
+"authors": "Hyeongu Kang, Susik Yoon"
+},
+{
+"track": "fp",
+"title": "Following the Eye-Tracking Evidence: Established Web-Search Assumptions Fail in Carousel Interfaces",
+"authors": "Jingwei Kang, Maarten de Rijke, Harrie Oosterhuis"
+},
+{
+"track": "fp",
+"title": "Advantage-Conditioned Flow Policy for Offline Reinforcement Learning in Recommendation",
+"authors": "Xiaocong Chen, Siyu Wang, Lina Yao"
+},
+{
+"track": "fp",
+"title": "Beyond Dense Connectivity: Explicit Sparsity for Scalable Recommendation",
+"authors": "Yantao Yu, Sen Qiao, LEI SHEN, Bing Wang, Xiaoyi Zeng"
+},
+{
+"track": "fp",
+"title": "Multi-Faceted Continual Knowledge Graph Embedding for Semantic-Aware Link Prediction",
+"authors": "Jing Qi, Yuxiang Wang, Zhiyuan Yu, Xiaoliang Xu, Yuanshi Zheng, Tianxing Wu"
+},
+{
+"track": "fp",
+"title": "Uncertainty Quantification for Retrieval-Augmented Reasoning",
+"authors": "Heydar Soudani, Hamed Zamani, Faegheh Hasibi"
+},
+{
+"track": "fp",
+"title": "Multi-Sourced, Multi-Agent Evidence Retrieval for Fact-Checking",
+"authors": "Shuzhi Gong, Richard Sinnott, Jianzhong Qi, Cecile Paris, Preslav Nakov, Zhuohan Xie"
+},
+{
+"track": "fp",
+"title": "SciCheck: Reasoning Distillation for Biomedical Claim Verification",
+"authors": "Gabriel Pereira, Luciano Barbosa"
+},
+{
+"track": "fp",
+"title": "Chunk-Wise Quantization for Graph Collaborative Filtering",
+"authors": "Kaixi Hu, Peipei Wang, Kaize Shi, Jingling Yuan, Yu Yang, Guandong Xu, Lin Li"
+},
+{
+"track": "fp",
+"title": "How Variability Influences Podcast Search: Queries, Transcriptions, and Judges",
+"authors": "Watheq Mansour, J. Shane Culpepper, Andrew Yates, Joel Mackenzie"
+},
+{
+"track": "fp",
+"title": "GFlowGR: Fine-tuning Generative Recommendation Frameworks with Generative Flow Networks",
+"authors": "Yejing Wang, Shengyu Zhou, Jinyu Lu, Qidong Liu, Xinhang Li, Wenlin Zhang, Feng Li, Pengjie Wang, Chuan Yu, Jian Xu, Bo Zheng, Xiangyu Zhao"
+},
+{
+"track": "fp",
+"title": "Unifying Granularity and Reliability: A Robust and Efficient Framework for Text-based Person Retrieval",
+"authors": "Jingchen Hao, Jiang Liu, Zhen Peng, Yuting Zhang, Zhongjiang He, Weizhan Zhang, Hao Sun"
+},
+{
+"track": "fp",
+"title": "RecPFN: Prior-fitted Networks for In-Context-based Recommendations",
+"authors": "En Zhi Tan, Jia Xiang Lim, Bryan Lijie Chew, Tze Minh Ng, Benjamin Yan Han Yap"
+},
+{
+"track": "fp",
+"title": "Towards End-to-End Alignment of User Satisfaction via Questionnaire in Video Recommendation",
+"authors": "Na Li, Jiaqi Yu, Minzhi Xie, Tiantian He, Xiaoxiao Xu, Zixiu Wang, Lantao Hu, Yongqi Liu, Han Li, Kaiqiao Zhan, Kun Gai"
+},
+{
+"track": "fp",
+"title": "FAVE: Flow-based Average Velocity Establishment for Sequential Recommendation",
+"authors": "Ke Shi, Yao Zhang, Feng Guo, Jinyuan Zhang, JunShuo Zhang, Shen Gao, Shuo Shang"
+},
+{
+"track": "fp",
+"title": "One Adapts to Any: Meta Reward Modeling for Personalized LLM Alignment",
+"authors": "Hongru Cai, Yongqi Li, Tiezheng YU, Fengbin ZHU, Wenjie Wang, Fuli Feng, Wenjie Li"
+},
+{
+"track": "fp",
+"title": "Coupling Global Context with Kinematic Evolution for Sequential Recommendation",
+"authors": "Yueting Yang, Yao Li, Rongmei Zhao, Shenggen Ju"
+},
+{
+"track": "fp",
+"title": "Decoding Multimodal Cues: Unveiling the Implicit Meaning Behind Hateful Videos",
+"authors": "Junyu Lu, Deyi Ji, Liqun Liu, Xiaokun Zhang, Youlin Wu, Roy Ka-Wei Lee, Peng Shu, Huan Yu, Jie Jiang, Bo Xu, Liang Yang, Hongfei Lin"
+},
+{
+"track": "fp",
+"title": "Dynamic Memory Forest: Constructing and Tracing Conversational Trajectories for Long-Term Conversation",
+"authors": "Cai Ke, Bin Liang, Xin Liu, Yue Yu, Hui Wang, Ruifeng Xu"
+},
+{
+"track": "fp",
+"title": "Think When Needed: Model-Aware Reasoning Routing for LLM-based Ranking",
+"authors": "Huizhong Guo, Tianjun Wei, Dongxia Wang, Yingpeng Du, Ziyan Wang, Jie Zhang, Zhu Sun"
+},
+{
+"track": "fp",
+"title": "STRIDE: Strategic Iterative Decision-Making for Retrieval-Augmented Multi-Hop Question Answering",
+"authors": "Wei Chen, Lili Zhao, Zhi Zheng, huijun hou, Tong Xu"
+},
+{
+"track": "fp",
+"title": "Drift-Aware Incremental Token Adaptation with Collaborative Semantics for Generative Recommendation",
+"authors": "Yuebo Feng, Jiahao Liu, Mingzhe Han, Dongsheng Li, Hansu Gu, Peng Zhang, Tun Lu, Ning Gu"
+},
+{
+"track": "fp",
+"title": "Generative Auto-Bidding with Unified Modeling and Exploration",
+"authors": "mingming zhang, Zhuang Feiqing, Na Li, Sheng-jie Sun, Xiaowei Chen, Junxiong Zhu, Fei Xiao, Keping Yang, Lixin Zou, Chenliang Li"
+},
+{
+"track": "fp",
+"title": "TAR: Generative Auto-Bidding and Budget Pacing via Multi-Scale Trajectory Modeling",
+"authors": "Liang Shi, Longxiang Xu, Zhengju Tang, Yundu Huang, Jian Xu, Zhi Yang"
+},
+{
+"track": "fp",
+"title": "Demand-Calibrated Facet Diversification with Deployable Soft Quotas for E-Commerce Search",
+"authors": "Shenghui Xu, Jiang Yu"
+},
+{
+"track": "fp",
+"title": "How Generative AI Disrupts Search: An Empirical Study of Google Search, Gemini, and AI Overviews",
+"authors": "Riley Grossman, Songjiang Liu, Michael K. Chen, Mike Smith, Cristian Borcea, Yi Chen"
+},
+{
+"track": "fp",
+"title": "Unifying Search and Recommendation in LLMs via Gradient Multi-Subspace Tuning",
+"authors": "Jujia Zhao, Zihan Wang, Shuaiqun Pan, Suzan Verberne, Zhaochun Ren"
+},
+{
+"track": "fp",
+"title": "DIGEST: Dynamic Graph Refinement with Dual Contrastive Semantic Transfer for Multimodal Recommendation",
+"authors": "Xiangyu Sai, Meysam Madadi, Sergio Escalera, Yong Xu"
+},
+{
+"track": "fp",
+"title": "Incremental Multi-Behavior Recommendation",
+"authors": "Jiahao Gong, Weike Pan"
+},
+{
+"track": "fp",
+"title": "GCA-KBQA: A Step-Wise Logical Form Generation Approach for KBQA with Knowledge-Assisted Calibration",
+"authors": "Ranran Bu, Jian Cao, Jianqi Gao, Jinghua Tang, Shiyou Qian, Hongming Cai"
+},
+{
+"track": "fp",
+"title": "Filling the Gaps: Selective Knowledge Augmentation for LLM Recommenders",
+"authors": "Jaehyun Lee, Sanghwan Jang, SeongKu Kang, Hwanjo Yu"
+},
+{
+"track": "fp",
+"title": "HyFormer: Revisiting the Roles of Sequence Modeling and Feature Interaction in CTR Prediction",
+"authors": "Yunwen Huang, Shiyong Hong, Xijun Xiao, Jinqiu Jin, Xuanyuan Luo, zhe wang, Zheng Chai, Shikang Wu, Yuchao Zheng, Jingjian Lin"
+},
+{
+"track": "fp",
+"title": "Learning from Natural Language Feedback for Personalized Question Answering",
+"authors": "Alireza Salemi, Hamed Zamani"
+},
+{
+"track": "fp",
+"title": "Search for Coverage: Learning Coverage-Aware Retrieval with Augmented Sub-Question Answerability",
+"authors": "Jia-Huei Ju, Eugene Yang, Trevor Adriaanse, Suzan Verberne, Andrew Yates"
+},
+{
+"track": "fp",
+"title": "Bridging Behavior and Semantics for Time-aware Cross-Domain Sequential Recommendation",
+"authors": "Zhida Qin, Zemu Liu, Haoyan Fu, Chong Zhang, Tianyu Huang, Yidong Li, Gangyi Ding"
+},
+{
+"track": "fp",
+"title": "A Parametric Memory Head for Continual Generative Retrieval",
+"authors": "Kidist Amde Mekonnen, Yubao Tang, Maarten de Rijke"
+},
+{
+"track": "fp",
+"title": "Exploring Test-time Scaling via Prediction Merging on Large-Scale Recommendation",
+"authors": "Fuyuan Lyu, Zhentai Chen, Jingyan Jiang, Lingjie Li, Xing Tang, Xiuqiang He, Xue Liu"
+},
+{
+"track": "fp",
+"title": "MLLMRec: A Preference Reasoning Paradigm with Graph Refinement for Multimodal Recommendation",
+"authors": "Yuzhuo Dang, Xin Zhang, Zhiqiang Pan, Yuxiao Duan, Wanyu Chen, Fei Cai, Honghui Chen"
+},
+{
+"track": "fp",
+"title": "Adaptive Mix Preference Optimization for Generative Recommendation",
+"authors": "Junbo Qi, Yanyan Zou, Xuanhua Yang, Sulong Xu, Ying Sun, Shengjie Li"
+},
+{
+"track": "fp",
+"title": "Think, But Don't Tell: Implicit Reasoning for LLM-based Sequential Recommendation via Multi-Teacher Distillation",
+"authors": "Weihai Lu, Xiaoxi Cui, Chenke Yin"
+},
+{
+"track": "fp",
+"title": "Set-Based Cross-Domain Recommendation",
+"authors": "Kyunglim Kim, James Geraci"
+},
+{
+"track": "fp",
+"title": "Countering Interest Over-Smoothing: Distilling Latent Factors via Diffusion for Multi-Interest Retrieval",
+"authors": "Yankun Le, Fu Zhang, Haoran Li, Baoyuan Ou, Yingjie Qin, Zhixuan Yang, Ruilong Su"
+},
+{
+"track": "fp",
+"title": "Beyond the Single Path: Divergent Reasoning for LLM-based Recommendation",
+"authors": "Guojia An, Jie Zou, Yuhan Yang, Shuai Qin, Weikang Guo, Jinyu Guo, Yang Yang"
+},
+{
+"track": "fp",
+"title": "Generation-Augmented Video Corpus Moment Retrieval",
+"authors": "Mingjin Kuai, Qianyin Xiao, Juncheng Li, Jin Peng, Lizi Liao, Wei Ji"
+},
+{
+"track": "fp",
+"title": "SPRINT: Scalable and Predictive Intent Refinement for LLM-Enhanced Session-based Recommendation",
+"authors": "Gyuseok Lee, Wonbin Kweon, Zhenrui Yue, Yaokun Liu, Yifan Liu, Susik Yoon, Dong Wang, SeongKu Kang"
+},
+{
+"track": "fp",
+"title": "Contrastive Flow Matching for Collaborative Filtering",
+"authors": "Wangyu Jin, Jiansheng Qian, Wenwen Xia, Hongliang He, Guanfeng Liu, Pengpeng Zhao"
+},
+{
+"track": "fp",
+"title": "Balanced Frequency Decoupling: Energy-Aware Multi-Scale Preference Modeling for Sequential Recommendation",
+"authors": "Jiahao Hu, Wei Zhou, Jie Liao, Junlin Zhu, Junhao Wen, Hongyu Zhang"
+},
+{
+"track": "fp",
+"title": "Constructing Hard-Positive Query-Document Pairs for Dense Retrieval via Phrase Representativeness",
+"authors": "Zhanyu Wu, Richong Zhang, Zhijie Nie"
+},
+{
+"track": "fp",
+"title": "An Action-Aware Generative Sequence Modeling for Short Video Recommendation",
+"authors": "Wenhao Li, Zihan Lin, ZhengXiao Guo, Jie Zhou, Shukai Liu, Yongqi Liu, Chuan Luo"
+},
+{
+"track": "fp",
+"title": "Benchmarking Filtered Approximate Nearest Neighbor Search Algorithms on Transformer-based Embedding Vectors",
+"authors": "Patrick Iff, Paul Br&uuml;gger, Marcin Chrapek, David Kochergin, Maciej Besta, Torsten Hoefler"
+},
+{
+"track": "fp",
+"title": "A Voronoi Cell Formulation for Principled Token Pruning in Late-Interaction Retrieval Models",
+"authors": "Yash Kankanampati, Yuxuan ZONG, Nadi Tomeh, Benjamin Piwowarski, Joseph Le Roux"
+},
+{
+"track": "fp",
+"title": "Efficient Sparse Retrieval with Lightweight Superblock Pruning",
+"authors": "Parker Carlson, WENTAI XIE, Rohil Devang Shah, Tao Yang"
+},
+{
+"track": "fp",
+"title": "SilverTorch: A Unified Model-based System to Democratize Large-Scale Recommendation on GPUs",
+"authors": "Bi Xue, Hong Wu, Lei Chen, Chao yang, Yiming Ma, Fei Ding, Zhen Wang, Liang Wang, Xiaoheng Mao, Ke Huang, Xialu Li, Peng Xia, Rui Jian, Yanli Zhao, Yanzun Huang, Yijie Deng, Harry Tran, Ryan Chang, Min Yu, Eric dong, Jiazhou Wang, Qianqian Zhang, Keke Zhai, Hongzhang Yin, Pawel Garbacki, Zheng Fang, Yiyi Pan, Min Ni, Yang Liu"
+},
+{
+"track": "fp",
+"title": "Diagnosing and Mitigating Mid-Sequence Degradation in Recommender Systems",
+"authors": "Linjiang Guo, Nitin Bisht, Shiqing Wu, Huan Huo, Xianzhi Wang, Guandong Xu"
+},
+{
+"track": "fp",
+"title": "Balanced Co-Clustering of Users and Items for Embedding Table Compression in Recommender Systems",
+"authors": "Runhao Jiang, Renchi Yang, Donghao Wu"
+},
+{
+"track": "fp",
+"title": "$GIGP^{+}$: A CPU-GPU Co-Processing Engine for Multi-Vector Retrieval",
+"authors": "Zheng Bian, Man Lung Yiu, Bo Tang"
+},
+{
+"track": "fp",
+"title": "Optimizing Marketing Subsidies via Counterfactual Learning with Asymmetric Reward Function",
+"authors": "Xiang Li, Yanghao Xiao, Chunyuan Zheng, Qian Zou, Cheng Bing, Wei Lin, Haoxuan Li, Zhouchen Lin"
+},
+{
+"track": "fp",
+"title": "Think with Grounding: Curriculum Reinforced Reasoning with Video Grounding for Long Video Understanding",
+"authors": "Houlun Chen, Xin Wang, Guangyao Li, Yuwei Zhou, Yihan Chen, Jia Jia, Wenwu Zhu"
+},
+{
+"track": "fp",
+"title": "Inductive Dual-Polarity Modeling via Static-Dynamic Disentanglement for Dynamic Signed Networks",
+"authors": "Yikang Hou, Junjie Huang, Yijun Ran, Tao Jia"
+},
+{
+"track": "fp",
+"title": "Hierarchical Cluster-based Open-World Graph Active Learning",
+"authors": "Yayong Li, Zhengyi Du, Hong Zhang, Jonathan Wilton, Jinran Wu, Zongli Liu, Nan Ye"
+},
+{
+"track": "fp",
+"title": "PurifAI: Detecting and Fixing Search-Induced Distortions in Web-Augmented LLMs",
+"authors": "Guoqing Wang, Zhao Zhang, Zeyu Sun, Xiaofei Xie, Yizhou Chen, Yanchao Tan, Dan Hao"
+},
+{
+"track": "fp",
+"title": "Deja Vu in Plots: Leveraging Cross-Session Evidence with Retrieval-Augmented LLMs for Live Streaming Risk Assessment",
+"authors": "Yiran Qiao, Xiang Ao, Jing Chen, Yang Liu, Qiwei Zhong, Qing He"
+},
+{
+"track": "fp",
+"title": "Seeing the Whole Through the Parts: Discovering Objects through Semantic Part Mining in Weak Supervision",
+"authors": "Shucheng Li, Weixuan Xu, Le Jiang, Hao Wu, Fengyuan Xu, Fan Wu, Feng Lyu"
+},
+{
+"track": "fp",
+"title": "Fusion and Alignment Enhancement with Large Language Models for Tail-item Sequential Recommendation",
+"authors": "Zhifu Wei, Yizhou Dang, Guibing Guo, Chuang Zhao, Zhu Sun"
+},
+{
+"track": "fp",
+"title": "LLM-EDT: Large Language Models Enhanced Cross-domain Sequential Recommendation with Dual-phase Training",
+"authors": "Ziwei Liu, Qidong Liu, Wanyu Wang, Yejing Wang, Pengyue Jia, Tong Xu, WEI HUANG, Chong Chen, Xiangyu Zhao"
+},
+{
+"track": "pr",
+"title": "Analytical Search",
+"authors": "Yiteng Tu, Shuo Miao, Weihang Su, Yiqun Liu, Qingyao Ai"
+},
+{
+"track": "pr",
+"title": "Mental Models, Absence, and Information Behavior in LLM-Based RAG Search",
+"authors": "Bruno Nadalic Sotic, Jaap Kamps"
+},
+{
+"track": "pr",
+"title": "Evaluation validity in information retrieval",
+"authors": "Paul Thomas, Nick Craswell, Mark Sanderson, Seth Spielman, Robert Sim, Ryen White"
+},
+{
+"track": "pr",
+"title": "Rethinking Semantic-Collaborative Integration: Why Alignment Is Not Enough",
+"authors": "Maolin Wang, Dongze Wu, Jianing Zhou, Hongyu Chen, Beining Bao, Yu Jiang, Chenbin Zhang, Chang Wang, Jian Liu, Lei Sha"
+},
+{
+"track": "pr",
+"title": "Stop Using the Wilcoxon Test: Myth, Misconception and Misuse in IR Research",
+"authors": "Juli&aacute;n Urbano"
+},
+{
+"track": "pr",
+"title": "Towards a Relevance Posterior in Neural Information Access",
+"authors": "Andrew Parry, Emmanouil Georgios Lionis, Debasis Ganguly, Sean MacAvaney"
+},
+{
+"track": "pr",
+"title": "Evaluation of Information Access Agents under Simulated AI Marketplace Dynamics",
+"authors": "To Eun Kim, Alireza Salemi, Fernando Diaz, Hamed Zamani"
+},
+{
+"track": "pr",
+"title": "Towards a General Intelligent Information Agent: Framework, Models, and Evaluation",
+"authors": "Chengxiang Zhai"
+},
+{
+"track": "pr",
+"title": "LLM-Oriented Information Retrieval: A Denoising-First Perspective",
+"authors": "Lu Dai, Liang Sun, Fanpu Cao, Ziyang Rao, Cehao Yang, Hao Liu, Hui Xiong"
+},
+{
+"track": "pr",
+"title": "Deletion Isn't Enough: Auditing RAG for Selective Forgetting",
+"authors": "Leila Tavakoli, Mark Sanderson"
+},
+{
+"track": "pr",
+"title": "Towards Inclusive Retrieval-Augmented Generation: Challenges and Opportunities for Cognitively Impaired Users",
+"authors": "Claire Rogers, Asmaa Z. A. M. Alqadri, Fiona A. Beaton, Yashar Moshfeghi"
+},
+{
+"track": "pr",
+"title": "Privacy Preserving Information Retrieval: Defining Privacy Research Pillars for a Future Research Agenda",
+"authors": "Francesco Luigi De Faveri, Guglielmo Faggioli, Asia Biega, Nicola Ferro"
+},
+{
+"track": "rp",
+"title": "Pay Attention to Sequence Split: Uncovering the Impacts of Sub-Sequence Splitting on Sequential Recommendation Models",
+"authors": "Yizhou Dang, Yifan Wu, Minhan Huang, Chuang Zhao, Lianbo Ma, Guibing Guo, Xingwei Wang, Zhu Sun"
+},
+{
+"track": "rp",
+"title": "On the Reproducibility of \"Hypencoder: Hypernetworks for Information Retrieval\"",
+"authors": "Arne Eichholtz, Yongkang Li, Jutte Vijverberg, Tobias Groot, Mohammad Aliannejadi"
+},
+{
+"track": "rp",
+"title": "Price-Aware Recommender Systems: A Cross-Paradigm Reproducibility Study",
+"authors": "Fernando Medina, Maria Salamo, Ludovico Boratto, David Contreras"
+},
+{
+"track": "rp",
+"title": "A Reproducibility Study of Metacognitive Retrieval-Augmented Generation",
+"authors": "Gabriel Iturra-Bocaz, Petra Galu&scaron;&ccaron;&aacute;kov&aacute;"
+},
+{
+"track": "rp",
+"title": "RE-TRIANGLE: Does TRIANGLE Enable Multimodal Alignment Beyond Cosine Similarity in Retrieval?",
+"authors": "Arijit Ghosh, Aritra Bandyopadhyay, Chiranjeev Bindra, Jingfen Qiao"
+},
+{
+"track": "rp",
+"title": "The Vulnerability of LLM Rankers to Prompt Injection Attacks",
+"authors": "Yu Yin, Shuai Wang, Bevan Koopman, Guido Zuccon"
+},
+{
+"track": "rp",
+"title": "Insights into the Efficiency of Open-Source Score-at-a-Time Search Engines: A Reproducibility Study",
+"authors": "Katelyn Harlan, Andrew Trotman, Veronica Liesaputra"
+},
+{
+"track": "rp",
+"title": "Reproducing Complex Set-Compositional Information Retrieval",
+"authors": "Vincent Degenhart, Dewi Timman, Arjen de Vries, Faegheh Hasibi, Mohanna Hoveyda"
+},
+{
+"track": "rp",
+"title": "Revisiting Text Ranking in Deep Research",
+"authors": "Chuan Meng, Litu Ou, Sean MacAvaney, Jeff Dalton"
+},
+{
+"track": "rp",
+"title": "Where Relevance Emerges: A Layer-Wise Study of Internal Attention for Zero-Shot Re-Ranking",
+"authors": "Haodong Chen, Shengyao Zhuang, Zheng Yao, Guido Zuccon, Teerapong Leelanupab"
+},
+{
+"track": "rp",
+"title": "A Reproducibility Study of Bundle Editing and Bundle Recommendation",
+"authors": "Yiran An, Lin Li, Ming Li, Wenxin Ye, Qing Xie, Jimmy Xiangji Huang"
+},
+{
+"track": "rp",
+"title": "A Reproducibility Study of LLM-Based Query Reformulation",
+"authors": "Amin Bigdeli, Radin Hamidi Rad, L&ecirc; H&#7843;i S&#417;n, Mert Incesu, Negar Arabzadeh, Charles L. A. Clarke, Ebrahim Bagheri"
+},
+{
+"track": "rp",
+"title": "Mind the Metric: Reproducibility and Fair Benchmarking of Spectral Graph Models for Collaborative Filtering",
+"authors": "Domenico de Gioia, Claudio Pomo, Ludovico Boratto, Tommaso Di Noia"
+},
+{
+"track": "rp",
+"title": "Beyond Relevance: A Reproducibility Study of Efficiency, Effectiveness, and Reasoning Overhead in LLM-Based Retrieval",
+"authors": "Abdelrahman Abdallah, Jamie Holdcroft, Mohammed Ali, Adam Jatowt"
+},
+{
+"track": "rp",
+"title": "Lost in Decoding? Reproducing and Stress-Testing the Look-Ahead Prior in Generative Retrieval",
+"authors": "Kidist Amde Mekonnen, Yongkang Li, Yubao Tang, Simon Lupart, Maarten de Rijke"
+},
+{
+"track": "rp",
+"title": "Lost in the Evidence? Reproducing Document Position and Context Size Effects in RAG",
+"authors": "Jorge Gab&iacute;n, Anxo P&eacute;rez, Javier Parapar"
+},
+{
+"track": "rp",
+"title": "A Standardized Re-evaluation of Conversational Recommender Systems on the ReDial Dataset",
+"authors": "Ivica Kostric, Krisztian Balog"
+},
+{
+"track": "rp",
+"title": "From Top-1 to Top-K: A Reproducibility Study and Benchmarking of Counterfactual Explanations for Recommender Systems",
+"authors": "Quang-Huy Nguyen, Thanh-Hai Nguyen, Khac-Manh Thai, Duc-Hoang Pham, Huy-Son Nguyen, Cam-Van Thi Nguyen, Masoud Mansoury, Duc-Trong Le, Hoang-Quynh Le"
+},
+{
+"track": "rp",
+"title": "Beyond Chunk-Then-Embed: A Comprehensive Taxonomy and Evaluation of Document Segmentation Strategies for Information Retrieval",
+"authors": "Yongjie Zhou, Shuai Wang, Bevan Koopman, Guido Zuccon"
+},
+{
+"track": "rp",
+"title": "The Powerless Noise: How Experimental Settings Shape the Reported Power of Noise",
+"authors": "Michal Mazuryk, Fleur Dolmans, Louis Gehringer, Ina Klaric, Jia-Huei Ju, Mohammad Aliannejadi"
+},
+{
+"track": "rp",
+"title": "Reproduction Beyond Benchmarks: ConstBERT and ColBERT-v2 Across Backends and Query Distributions",
+"authors": "Utshab Kumar Ghosh, Ashish David, Shubham Chatterjee"
+},
+{
+"track": "rp",
+"title": "Understanding Wacky Weights: A Dissection of SPLADE's Learned Term Importance",
+"authors": "Gregory Polyakov, Harrisen Scells, Carsten Eickhoff"
+},
+{
+"track": "rp",
+"title": "Comparing Token Pruning Approaches for Multi-Vector Retrieval",
+"authors": "Ferdinand Schlatt, Hanno Barschel, Matthias Hagen"
+},
+{
+"track": "rp",
+"title": "A Replicability Study of Joint Product Quantisation for Effective Space-Efficient Dense Retrieval",
+"authors": "Craig Macdonald, Nicola Tonellotto, Zhlli Shen"
+},
+{
+"track": "rp",
+"title": "Reproducing Adaptive Reranking for Reasoning-Intensive IR",
+"authors": "Mandeep Rathee, Venktesh V, Sean MacAvaney, Avishek Anand"
+},
+{
+"track": "rp",
+"title": "Lighting the Way for BRIGHT: Reproducible Baselines with Anserini, Pyserini, and RankLLM",
+"authors": "Sahel Sharifymoghaddam, Yijun Ge, Raghav Vasudeva, Jimmy Lin"
+},
+{
+"track": "rp",
+"title": "Can QPP Choose the Right Query variant? Evaluating Query Variant Selection for RAG Pipelines",
+"authors": "Negar Arabzadeh, Andrew Drozdov, Michael Bendersky, Matei Zaharia"
+},
+{
+"track": "rp",
+"title": "The Relevance of (Relevant) Entity Presence",
+"authors": "Norbert Boudens, Chris Kamphuis, Arjen de Vries"
+},
+{
+"track": "rr",
+"title": "iTIMO: An LLM-empowered Synthesis Dataset for Travel Itinerary Modification",
+"authors": "Zhuoxuan Huang, Yunshan Ma, Hongyu Zhang, Hua Ma, Zhu Sun"
+},
+{
+"track": "rr",
+"title": "AgentSim: A Platform for Verifiable Agent-Trace Simulation",
+"authors": "Saber Zerhoudi, Michael Granitzer, Jelena Mitrovic"
+},
+{
+"track": "rr",
+"title": "FinAuditing: A Financial Taxonomy-Structured Multi-Document Benchmark for Evaluating LLMs",
+"authors": "Yan Wang, Keyi Wang, Shanshan Yang, Jaisal Patel, Jeff Zhao, Fengran Mo, Lingfei Qian, Xueqing Peng, Jimin Huang, Guojun Xiong, Yankai Chen, Victor Gutierrez Basulto, Xiao-Yang Liu, Jian-Yun Nie"
+},
+{
+"track": "rr",
+"title": "EVADE-Bench: Multimodal Benchmark for Evaluating and Enhancing Evasive Content Detection",
+"authors": "Ancheng Xu, Zhihao Yang, Jingpeng Li, Guanghu Yuan, Longze Chen, Liang Yan, Jiehui Zhou, Zhen Qin, Hengyu Chang, Yukun Chen, Hamid Alinejad-Rokny, Min Yang"
+},
+{
+"track": "rr",
+"title": "A Dataset of Cultural Heritage Manipulation on English Wikipedia in the Russo-Ukrainian Context",
+"authors": "Maxime Garambois, Hamest Tamrazyan, Emanuela Boros"
+},
+{
+"track": "rr",
+"title": "A Sketch+Text Composed Image Retrieval Dataset for Thangka",
+"authors": "Jinyu Xu, Yi Sun, Jiangling Zhang, Qing Xie, Daomin Ji, Zhifeng Bao, Jiachen Li, Yanchun Ma, Yongjian Liu"
+},
+{
+"track": "rr",
+"title": "F2-Gen: An Open-Source Web Platform for Scenario-Driven Financial Fraud Data Simulation",
+"authors": "Junquan Gu, Zehao Gong, Runchen Ji, Kun Shi, Xiangfeng Luo, Hang Yu"
+},
+{
+"track": "rr",
+"title": "Conv-FinRe: A Conversational and Longitudinal Benchmark for Utility-Grounded Financial Recommendation",
+"authors": "Yan Wang, Yi Han, Lingfei Qian, Xueqing Peng, Yueru He, Dongji Feng, Zhuohan Xie, Vincent Zhang, Rosie Guo, Fengran Mo, Jimin Huang, Yankai Chen, Jian-Yun Nie"
+},
+{
+"track": "rr",
+"title": "R&amp;F-Inventory: A Large-Scale Dataset for Monotonic Inventory Estimation in Reach and Frequency Advertising",
+"authors": "Yunshan Peng, Ji Wu, Wentao Bai, Yunke Bai, Jinan Pang, Wenzheng Shu, Yanxiang Zeng, Xialong Liu, Peng Jiang"
+},
+{
+"track": "rr",
+"title": "CLAX: Fast and Flexible Neural Click Models in JAX",
+"authors": "Philipp Hager, Onno Zoeter, Maarten de Rijke"
+},
+{
+"track": "rr",
+"title": "LiveRAG: A diverse Q&amp;A dataset with varying difficulty level for RAG evaluation",
+"authors": "David Carmel, Simone Filice, Guy Horowitz, Yoelle Maarek, Oren Somekh, Ran Tavory, Alexander Shtoff"
+},
+{
+"track": "rr",
+"title": "CalmSet: A Domain-Specific Test Collection for Affective Music Retrieval for Children with ASD",
+"authors": "Abhishek Karwankar, Liam Stapley, Daniel Stevens, Matthew Louis Mauriello"
+},
+{
+"track": "rr",
+"title": "KuaiLive: A Real-time Interactive Dataset for Live Streaming Recommendation",
+"authors": "Changle Qu, Sunhao Dai, Ke Guo, Xiao Zhang, Liqin Zhao, Shijun Wang, Yanan Niu, Lantao Hu, Han Li, Jun Xu"
+},
+{
+"track": "rr",
+"title": "Content-Based Dataset Knowledge Graphs for Dataset Search",
+"authors": "Qing Shi, Jing He, Xintian Pan, Jialiang Wan, Gong Cheng"
+},
+{
+"track": "rr",
+"title": "Beyond Maintenance: A Benchmark and Multi-Agent Framework for Repository-Usage Code Generation",
+"authors": "Kaitao Lin, Songwen Gong, Adam Jatowt, Jiexin Wang, Yi Cai"
+},
+{
+"track": "rr",
+"title": "BioCLEAR Benchmark for Biomedical Text Simplification",
+"authors": "Jan Bakker, Liana Ermakova, Jaap Kamps"
+},
+{
+"track": "rr",
+"title": "TREC iKAT 2025: A Test Collection for the Offline and Interactive Evaluation of Conversational Search",
+"authors": "Zahra Abbasiantaeb, Simon Lupart, Marcel Gohsen, Nailia Mirzakhmedova, Johannes Kiesel, Jeff Dalton, Mohammad Aliannejadi"
+},
+{
+"track": "rr",
+"title": "WebMall - A Multi-Shop Benchmark for Evaluating Web Agents",
+"authors": "Ralph Peeters, Aaron Steiner, Luca Schwarz, Julian Yuya Caspary, Christian Bizer"
+},
+{
+"track": "rr",
+"title": "IIRSim: A Dashboard for User Simulation",
+"authors": "Saber Zerhoudi, Adam Roegiest, Michael Granitzer"
+},
+{
+"track": "rr",
+"title": "KCC: Korean Civil Case Dataset for Legal Information Retrieval",
+"authors": "Minhan Cho, Soyoung Park, S. Shyam Sundar, Daejin Choi, Jinyoung Han"
+},
+{
+"track": "rr",
+"title": "JFinTEB: Japanese Financial Text Embedding Benchmark",
+"authors": "Masahiro Suzuki, Hiroki Sakaji"
+},
+{
+"track": "rr",
+"title": "ERASE - A Real-World Aligned Benchmark for Unlearning in Recommender Systems",
+"authors": "Pierre Sicco Lubitzsch, Maarten de Rijke, Sebastian Schelter"
+},
+{
+"track": "rr",
+"title": "DeepResearch-9K: A Challenging Benchmark Dataset of Deep-Research Agent",
+"authors": "Wu Tongzhou, Yuhao Wang, Xinyu Ma, Xiuqiang He, Shuaiqiang Wang, Dawei Yin, Xiangyu Zhao"
+},
+{
+"track": "rr",
+"title": "SurGE: A Benchmark and Evaluation Framework for Scientific Survey Generation",
+"authors": "Weihang Su, Anzhe Xie, Qingyao Ai, Jianming Long, Xuanyi Chen, Jiaxin Mao, Ziyi Ye, Yiqun Liu"
+},
+{
+"track": "rr",
+"title": "Sim.API: A Middleware to Simplify the Use of User Simulators for Shared Tasks in Conversational Search",
+"authors": "Marcel Gohsen, Nailia Mirzakhmedova, Zahra Abbasiantaeb, Johannes Kiesel, Simon Lupart, Jeffrey Dalton, Benno Stein, Mohammad Aliannejadi"
+},
+{
+"track": "rr",
+"title": "SQuTR: A Robustness Benchmark for Spoken Query to Text Retrieval under Acoustic Noise",
+"authors": "Yuejie Li, Ke Yang, Yueying Hua, Bolin Chen, Jianhao Nie, Yueping He, Caixin Kang"
+},
+{
+"track": "rr",
+"title": "Auto-Judge: A Cross-Task Benchmark for Comparing LLM Judges for Citation-Grounded RAG Systems",
+"authors": "Naghmeh Farzi, Tim Hagen, Eugene Yang, Maik Fr&ouml;be, Ronak Pradeep, Hossein A. Rahmani, Xi Wang, Oleg Zendel, Martin Potthast, Laura Dietz"
+},
+{
+"track": "rr",
+"title": "PeerPrism: Peer Evaluation Expertise vs Review-writing AI",
+"authors": "Soroush Sadeghian, Alireza Daqiq, Radin Cheraghi, Sajad Ebrahimi, Negar Arabzadeh, Ebrahim Bagheri"
+},
+{
+"track": "rr",
+"title": "WeatherArchive: A Benchmark for Retrieval-Augmented Reasoning over Historical Weather Archives",
+"authors": "Yongan Yu, Xianda Du, Qingchen Hu, Jiahao Liang, Jingwei Ni, Dan Qiang, Kaiyu Huang, Grant Mckenzie, Renee Sieber, Fengran Mo"
+},
+{
+"track": "rr",
+"title": "NanoKnow: How to Know What Your Language Model Knows",
+"authors": "Lingwei Gu, Nour Jedidi, Jimmy Lin"
+},
+{
+"track": "rr",
+"title": "OpeNTF2: Fairness-aware Graph Neural Team Formation",
+"authors": "Hamed Loghmani, Md Jamil Ahmed, Kap Thang, Gabriel Rueda, Hossein Fani"
+},
+{
+"track": "rr",
+"title": "Refairmulate: A Large-Scale Dataset for Gender-Fair Query Reformulations",
+"authors": "Hai Son Le, Shirin Seyedsalehi, Morteza Zihayat, Ebrahim Bagheri"
+},
+{
+"track": "rr",
+"title": "From Single- to Cross-Document: Benchmarking Multi-Granularity Event Analysis of Large Language Models",
+"authors": "Tao Wen, Shuai Shao, Pei Ke, Xu Han, Jie Zou, Guannan Li, Tao Tian, Jinjie Qiu, Lan Wang, Ke Qin"
+},
+{
+"track": "rr",
+"title": "GONets: A First-Look Into GitHub Organisation Networks",
+"authors": "Hridoy Sankar Dutta, Biswadeep Khan, Parth Mitesh Shah, Amit A. Nanavati"
+},
+{
+"track": "rr",
+"title": "Personalized Deep Research: A User-Centric Framework, Dataset, and Hybrid Evaluation for Knowledge Discovery",
+"authors": "Xiaopeng Li, Wenlin Zhang, Yingyi Zhang, Pengyue Jia, Yejing Wang, Yichao Wang, Yong Liu, Huifeng Guo, Xiangyu Zhao"
+},
+{
+"track": "rr",
+"title": "QE-RAG: A Robust Retrieval-Augmented Generation Benchmark for Query Entry Errors",
+"authors": "Kepu Zhang, Zhongxiang Sun, Weijie Yu, Xiaoxue Zang, Kai Zheng, Yang Song, Han Li, Jun Xu"
+},
+{
+"track": "rr",
+"title": "TEC: A Collection of Human Trial-and-error Trajectories for Problem Solving",
+"authors": "Xinkai Zhang, Jingtao Zhan, Yiqun Liu, Qingyao Ai"
+},
+{
+"track": "rr",
+"title": "The Wikidata Query Logs Dataset",
+"authors": "Sebastian Walter, Hannah Bast"
+},
+{
+"track": "rr",
+"title": "Orcheo: A Modular Full-Stack Platform for Conversational Search",
+"authors": "Shaojie Jiang, Svitlana Vakulenko, Maarten de Rijke"
+},
+{
+"track": "rr",
+"title": "MIRA: An LLM-Assisted Benchmark for Multi-Category Integrated Retrieval",
+"authors": "Deniz T&uuml;rkmen, Suchana Datta, Dwaipayan Roy, Daniel Hienert, Philipp Mayr-Schlegel, Derek Greene"
+},
+{
+"track": "rr",
+"title": "Visual-RAG: Benchmarking Text-to-Image Retrieval Augmented Generation for Visual Knowledge Intensive Queries",
+"authors": "Yin Wu, Quanyu Long, Jing Li, Jianfei Yu, Wenya Wang"
+},
+{
+"track": "rr",
+"title": "RRE-GTC: A Geo-Temporal Cluster Dataset for Real-Estate Price Estimation and Market-Aware Search",
+"authors": "Irina Govorova, Aleksandr Alekseitsev, Irina Podlipnova, Meruza Kubentayeva, Yuriy Dorn"
+},
+{
+"track": "rr",
+"title": "TReB: A Comprehensive Benchmark for Evaluating Table Reasoning Capabilities of Large Language Models",
+"authors": "Ce Li, Xiaofan Liu, Zhiyan Song, Ce Chi, Boshen Shi, Chen Zhao, Guanguang Chang, Zhendong Wang, Kexin Yang, Xing Wang, Chao Deng, Junlan Feng"
+},
+{
+"track": "rr",
+"title": "Beyond Top-e: Simulation-Based Interactive Evaluation for Query Suggestions",
+"authors": "Jorge Gab&iacute;n, Javier Parapar, Xi Wang"
+},
+{
+"track": "rr",
+"title": "A Sensitivity-Aware Test Collection for Search Among Personal Information",
+"authors": "Jack McKechnie, Graham McDonald, Craig Macdonald"
+},
+{
+"track": "rr",
+"title": "CTCL: A Cross-Language Benchmark for Matching Patients to Clinical Trials",
+"authors": "Maciej Rybinski, Wojciech Kusa, Necva B&ouml;l&uuml;c&uuml;, Georgios Peikos, Aditya Joshi, Sarvnaz Karimi, Aitziber Atutxa, Javier Del Ser, Ahmet Bolucu, Monica Chierichetti, Pritam Dasgupta, Nicol&aacute;s Jim&eacute;nez Garc&iacute;a, Borja Pedruzo, Angelika Roma&nacute;ska, Ioulia Symeonidou"
+},
+{
+"track": "rr",
+"title": "WebFAQ 2.0: A Multilingual QA Dataset with Mined Hard Negatives for Dense Retrieval",
+"authors": "Michael Dinzinger, Laura Caspari, Ali Salman, Irvin Topi, Jelena Mitrovi&cacute;, Michael Granitzer"
+},
+{
+"track": "rr",
+"title": "Ehugbo-QA: Diagnosing the Alignment Gap in Dialectal Cross-Lingual Information Retrieval",
+"authors": "Ukachi Eze-Mbey, Victor Olufemi, Athanase Bahizire, Prasenjit Mitra, Mikel Ngueajio"
+},
+{
+"track": "rr",
+"title": "A Taxonomy and Catalog of SERP Elements Across Web Search Engines",
+"authors": "Adelaide Santos, Carla Teixeira Lopes"
+},
+{
+"track": "rr",
+"title": "Resources for Automated Evaluation of Assistive RAG Systems that Help Readers with News Trustworthiness Assessment",
+"authors": "Dake Zhang, Mark Smucker, Charles Clarke"
+},
+{
+"track": "rr",
+"title": "CoverageBench: Evaluating Information Coverage across Tasks and Domains",
+"authors": "Saron Samuel, Andrew Yates, Dawn Lawrie, Ian Soboroff, Trevor Adriaanse, Benjamin Van Durme, Eugene Yang"
+},
+{
+"track": "rr",
+"title": "Multilingual and Domain-Agnostic Tip-of-the-Tongue Query Generation for Simulated Evaluation",
+"authors": "Xuhong He, To Eun Kim, Fernando Diaz, Maik Fr&ouml;ebe, Jaime Arguello, Bhaskar Mitra"
+},
+{
+"track": "rr",
+"title": "iAgentBench: Benchmarking Sensemaking Capabilities of Information-Seeking Agents on High-Traffic Topics",
+"authors": "Preetam Prabhu Srikar Dammu, Arnav Palkhiwala, Tanya Roosta, Chirag Shah"
+},
+{
+"track": "rr",
+"title": "CommonWhy: A Dataset for Evaluating Entity-Based Causal Commonsense Reasoning in Large Language Models",
+"authors": "Armin Toroghi, Faeze Moradi Kalarde, Scott Sanner"
+},
+{
+"track": "rr",
+"title": "Total Recall QA: A Verifiable Evaluation Suite for Deep Research Agents",
+"authors": "Mahta Rafiee, Heydar Soudani, Zahra Abbasiantaeb, Mohammad Aliannejadi, Faegheh Hasibi, Hamed Zamani"
+},
+{
+"track": "rr",
+"title": "\\texttt{rerankers}: A Lightweight Unified Toolkit For Reranking Approaches",
+"authors": "Benjamin Clavi&eacute;"
+},
+{
+"track": "rr",
+"title": "SplitLight: An Exploratory Toolkit for Recommender Systems Datasets and Splits",
+"authors": "Anna Volodkevich, Dmitry Anikin, Danil Gusak, Anton Klenitskiy, Evgeny Frolov, Alexey Vasilev"
+},
+{
+"track": "rr",
+"title": "TM-Bench: Benchmarking Large Language Models on Low-Resource Traditional Mongolian",
+"authors": "Zhenjie Gao, Feilong Bao, Aruukhan Bai, Ruichen Hou, Xieqi Ji, Dabalgan Wang, Hugjil Ming, Yuan Li"
+},
+{
+"track": "rr",
+"title": "NERBench-Chhattisgarh: A Multi-Family NER Dataset for Low-Resource Indic Languages",
+"authors": "Rajesh Kumar Mundotiya"
+},
+{
+"track": "rr",
+"title": "AlpsBench: An LLM Personalization Benchmark for Real-Dialogue Memorization and Preference Alignment",
+"authors": "Jianfei Xiao, Xiang Yu, Chengbing Wang, Wuqiang Zheng, Xinyu Lin, Kaining Liu, Hongxun Ding, Yang Zhang, Wenjie Wang, Fuli Feng, Xiangnan He"
+},
+{
+"track": "rr",
+"title": "SimEval-IR: A Unified Toolkit and Benchmark Suite for Evaluating User Simulators and Search Session",
+"authors": "Saber Zerhoudi"
+},
+{
+"track": "sp",
+"title": "GLoMar: Benchmarking Web Retrieval in LLMs in Global and Local Marathi Contexts",
+"authors": "Sahil Kale"
+},
+{
+"track": "sp",
+"title": "RoTE: Coarse-to-Fine Multi-Level Rotary Time Embedding for Sequential Recommendation",
+"authors": "Haolin Zhang, Longtao Xiao, Guohao Cai, Ruixuan Li, Xiu Li"
+},
+{
+"track": "sp",
+"title": "Delay-Aware Sequential Recommendation with Dynamic Graphs and Variate-Temporal Decomposition",
+"authors": "Yoonhyuk Choi"
+},
+{
+"track": "sp",
+"title": "Humans, LLMs, and Measures Do Not Align in Attributed Information Retrieval",
+"authors": "Lukas Gienapp, Jenny Lang, Martin Potthast, Harrisen Scells"
+},
+{
+"track": "sp",
+"title": "Named Entity-Driven Graph Smoothing to Enhance Pretrained Document Embeddings in Clustering Tasks",
+"authors": "Imed Keraghel, Mohamed Nadif"
+},
+{
+"track": "sp",
+"title": "TDHGNN: A Temporal Directed Hypergraph Neural Network for Bitcoin Fraud Detection",
+"authors": "Zheng Gong, Shuheng Shen, Changhua Meng, Ying Sun"
+},
+{
+"track": "sp",
+"title": "Temporal User-Agnostic Ranking: Detecting Preference Evolution while Preserving Ethical Principles",
+"authors": "Guilherme Ramos, Ludovico Boratto, Mirko Marras"
+},
+{
+"track": "sp",
+"title": "Better than Dense? Investigating the Natural Backward Compatibility of Learned Sparse Representations",
+"authors": "Jingfen Qiao, Gabrielle Poerwawinata, Thong Nguyen, Jia-Huei Ju, Eugene Yang, Evangelos Kanoulas, Andrew Yates"
+},
+{
+"track": "sp",
+"title": "CoCo: Conformal Confidence Suppression to Optimize Search Results",
+"authors": "Zhou Qin, Shuang Wu, Yoon Kim, Yi Liu, Wenyang Liu"
+},
+{
+"track": "sp",
+"title": "PrepRet: Automated Data Preparation Pipeline Selection for Neural Retrieval",
+"authors": "Jing Chang, Chang Liu"
+},
+{
+"track": "sp",
+"title": "FEDIN: Frequency-Enhanced Deep Interest Network for Click-Through Rate Prediction",
+"authors": "Zenan Dai, Jinpeng Wang, Junwei Pan, Dapeng Liu, Lei Xiao, Shu-Tao Xia"
+},
+{
+"track": "sp",
+"title": "ZoRRO: A Zero-Weight Personalized Recommender System for Scalable News Recommendation",
+"authors": "Johannes Kruse, Ryotaro Shimizu, Kasper Lindskow, Jon Tofteskov, Michael Riis Andersen, Julian McAuley, Jes Frellsen"
+},
+{
+"track": "sp",
+"title": "Individual Turing Test: A Case Study of LLM-based Simulation Using Longitudinal Personal Data",
+"authors": "Minghao Guo, Ziyi Ye, Wujiang Xu, Xi Zhu, Wenyue Hua, Dimitris N. Metaxas"
+},
+{
+"track": "sp",
+"title": "ZIPBid: Hierarchical Zero-shot Incremental Spend Planning for Auto-bidding",
+"authors": "Yunke Bai, Wenzheng Shu, Jinan Pang, Wentao Bai, Yunshan Peng, Ji Wu, Yanxiang Zeng, Kaiyuan Li, Xialong Liu"
+},
+{
+"track": "sp",
+"title": "When RAG Disagrees: Detecting Latent Epistemic Conflict via Logit Interactions",
+"authors": "Saisab Sadhu, Dwaipayan Roy, Tanmay Basu"
+},
+{
+"track": "sp",
+"title": "Counterfactual Multi-task Learning for Delayed Conversion Modeling in E-commerce Sales Pre-Promotion",
+"authors": "Xin Song, Kaiyuan Li, Jinxin Hu"
+},
+{
+"track": "sp",
+"title": "ADaFuSE: Adaptive Diffusion-generated Image and Text Fusion for Interactive Text-to-Image Retrieval",
+"authors": "Zhuocheng Zhang, Xingwu Zhang, Kangheng Liang, Guanxuan Li, Richard McCreadie, ZIJUN LONG"
+},
+{
+"track": "sp",
+"title": "Separating Wheat from Chaff: Fine-Grained Defenses Against Poisoning in Multi-Perspective RAG",
+"authors": "Yanxiao Zhao, Longzhu He, Li Sun, Sen Su"
+},
+{
+"track": "sp",
+"title": "On the Robustness of LLM Re-Rankings",
+"authors": "Reyhaneh Goli, Alistair Moffat"
+},
+{
+"track": "sp",
+"title": "RCLRec: Reverse Curriculum Learning for Modeling Sparse Conversions in Generative Recommendation",
+"authors": "Yulei Huang, Hao Deng, Haibo Xing, Jinxin Hu, Chuanfei Xu, Zulong Chen, Yu Zhang, Xiaoyi Zeng"
+},
+{
+"track": "sp",
+"title": "AdversarialCoT: Single-Document Retrieval Poisoning for LLM Reasoning",
+"authors": "Hongru Song, Yu-An Liu, Ruqing Zhang, Jiafeng Guo, Maarten de Rijke, Yixing Fan, Xueqi Cheng"
+},
+{
+"track": "sp",
+"title": "Differentiable Dual Anchor Negative Sampling for Graph-based Recommendation",
+"authors": "Xi Wu, Wenzhe Zhang, Kexin Zhao, Jiquan Peng, Jibing Gong"
+},
+{
+"track": "sp",
+"title": "WPGRec: Wavelet Packet Guided Graph Enhanced Sequential Recommendation",
+"authors": "Peilin Liu, Zhiquan Ji, Gang Yan"
+},
+{
+"track": "sp",
+"title": "Additive Control Variates Dominate Self-Normalisation in Off-Policy Evaluation",
+"authors": "Olivier Jeunen, Shashank Gupta"
+},
+{
+"track": "sp",
+"title": "Calibrating Uncertainty with Cross-Model Consistency for LLM Hallucination Mitigation",
+"authors": "Shu Zhou, Rui Ling, junan chen, Tao Fan, Hao Wang"
+},
+{
+"track": "sp",
+"title": "Reward Shaping for Robust Refusal in Small Language Models for Retrieval-Augmented Question Answering",
+"authors": "Thilina C. Rajapakse, Maarten de Rijke"
+},
+{
+"track": "sp",
+"title": "Equip Pre-ranking with Target Attention by Residual Quantization",
+"authors": "Yutong Li, Yu Zhu, Yichen Qiao, Ziyu Guan, Lv Shao, Tong Liu, Bo Zheng"
+},
+{
+"track": "sp",
+"title": "A Multi-Granularity Game-Theoretic Approach to Weakly Supervised Temporal Article Grounding",
+"authors": "Shuyi He, haowen , ZOUPU , ZhouSong , Qingchao Kong"
+},
+{
+"track": "sp",
+"title": "An Asymmetric-difference based Document Exact Similarity Search Algorithm",
+"authors": "Lianyin Jia, Yongxue Zhao, Mengjuan Li, Xiuxing Li, Ying Jiang, Jiaman Ding"
+},
+{
+"track": "sp",
+"title": "Beyond Hard Negatives: The Importance of Score Distribution in Knowledge Distillation for Dense Retrieval",
+"authors": "Youngjoon Jang, Seongtae Hong, Hyeonseok Moon, Heuiseok Lim"
+},
+{
+"track": "sp",
+"title": "Latent Retrieval Augmented Generation",
+"authors": "Shu Zhou, junan chen, Rui Ling, Tao Fan, Hao Wang"
+},
+{
+"track": "sp",
+"title": "Context Convergence Improves Answering Inferential Questions",
+"authors": "Jamshid Mozafari, Bhawna Piryani, Adam Jatowt"
+},
+{
+"track": "sp",
+"title": "Beyond Unimodal Perspectives: Generative Retrieval with Multimodal Semantics",
+"authors": "Jing Zhu, Mingxuan Ju, Yozen Liu, Shubham Vij, Danai Koutra, Neil Shah, Tong Zhao"
+},
+{
+"track": "sp",
+"title": "GraphSynthQA: Knowledge-Graph-Guided Query Synthesis and Step-Level Preference Optimization for Web Agents",
+"authors": "Chiwei Zhu, Mingxuan Du, Benfeng Xu, Shengzhuo zhang, Xiaorui Wang, Zhendong Mao"
+},
+{
+"track": "sp",
+"title": "Targeted Parameter Selection for Rank-Biased Measurement",
+"authors": "Alistair Moffat"
+},
+{
+"track": "sp",
+"title": "HE-DeepFM: An FHE Inference System for CTR Prediction with Efficient FM Interactions",
+"authors": "Qiyue Su, Hang Gu, Teng Wang, Zhendong Zheng, Qianyu Cheng, Lei Gong, Zhiguang Wang, Chao Wang"
+},
+{
+"track": "sp",
+"title": "Booking Funnel and Substitution-Aware User Behavior Modeling for Demand Prediction and Joint Room Pricing",
+"authors": "Zhikang Fan, Zihao Chen, Pin GAO, Ruohan Zhan, Shaowen Zhang, Xingrui Li, Jianpei WEN, Su Zhao, Shuai Chen, Wei Lin"
+},
+{
+"track": "sp",
+"title": "When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse",
+"authors": "Yingtao Ren, Ziyi Zhao, Yiwei Fu, Xiao Luo, Yu-Cheng Chang, Chin-teng Lin"
+},
+{
+"track": "sp",
+"title": "Semantic Recall for Vector Search",
+"authors": "Leonardo Kuffo, Ioanna Tsakalidou, Roberta De Viti, Albert Angel, Ji&rcaron;&iacute; I&scaron;a, Rastislav Lenhardt"
+},
+{
+"track": "sp",
+"title": "LLM-based Semantic and ID Representations for Sequential Recommendation",
+"authors": "Donglin Zhou, Weike Pan, Zhong Ming"
+},
+{
+"track": "sp",
+"title": "Diagnosing LLM Reranker Behavior Under Fixed Evidence Pools",
+"authors": "Baris Arat, Emre Sefer"
+},
+{
+"track": "sp",
+"title": "MSW-NTM: A Spherical Wasserstein Autoencoder for Multimodal Neural Topic Modeling with LLM-Guided Topic Refinement",
+"authors": "Dayu Guo, Zhiwen Luo, Nizar Bouguila, Wentao Fan"
+},
+{
+"track": "sp",
+"title": "Negotiating the Punchline: Contextual Meme Understanding via Discrete Semantic Energy Minimization",
+"authors": "Bingbing Wang, Zihan Wang, Zhengda Jin, Jing Li, Ruifeng Xu, Min Zhang"
+},
+{
+"track": "sp",
+"title": "The LLM Effect on IR Benchmarks: A Meta-Analysis of Effectiveness, Baselines, and Contamination",
+"authors": "Moritz Staudinger, Wojciech Kusa, Allan Hanbury"
+},
+{
+"track": "sp",
+"title": "Revisiting Feedback Models for HyDE",
+"authors": "Nour Jedidi, Jimmy Lin"
+},
+{
+"track": "sp",
+"title": "From Raw Features to Effective Embeddings: A Three-Stage Approach for Multimodal Recipe Recommendation",
+"authors": "Jeeho Shin, Kyungho Kim, Kijung Shin"
+},
+{
+"track": "sp",
+"title": "An Analysis of Attribute Utilization in Side Information-integrated Sequential Recommendation",
+"authors": "Minje Kim, Wooseung Kang, Suwon Lee, Gun-Woo Kim, Sang-Min Choi"
+},
+{
+"track": "sp",
+"title": "CRED: Calibrated Relational Enhanced Distillation for LLM-Based Pointwise Reranking",
+"authors": "Qingran Yang, Yuting Wang, Wenxuan Zhang, Xue Li, Lanshun Nie"
+},
+{
+"track": "sp",
+"title": "Not All Imputations are Trustworthy: An Uncertainty-aware Multi-modal Entity Alignment Framework",
+"authors": "Weijie Wang, Shijie Luo, Xinyuan Lu, Qinpei Zhao, Weixiong Rao"
+},
+{
+"track": "sp",
+"title": "Does LLM Relevance Labelling Work for Arabic?",
+"authors": "Marwah Alaofi, Fatima Haouari"
+},
+{
+"track": "sp",
+"title": "Follow the TRACE: Exploiting Post-Click Trajectories for Online Delayed Conversion Rate Prediction",
+"authors": "Xinyue Zhang, Yuanhao Ding, Xiang Ao"
+},
+{
+"track": "sp",
+"title": "StAR: Adaptive Structure-Aware Reranking for Semantic-Structural Alignment in GraphRAG",
+"authors": "Junghyun Oh, Sungsu Lim"
+},
+{
+"track": "sp",
+"title": "REMICA: Reflective Memory and Interventional Context Alignment with Multi-Agent LLMs for Inappropriate Utterance Detection",
+"authors": "Juyoung Kim, Ji-Hong Park, Sang-Min Choi, Gun-Woo Kim"
+},
+{
+"track": "sp",
+"title": "ExODRec: An Explainable Framework for Outlier Detection Model Recommendation",
+"authors": "Saba Fathi Rabooki, Ziqi Xu, Elham Naghizade"
+},
+{
+"track": "sp",
+"title": "One-Pass Decoding for Generative Recommendation with WFST-Constrained A$^*$ Search",
+"authors": "Puji Wang, Yingchen Zhang, Ruqing Zhang, Jiafeng Guo, Xueqi Cheng"
+},
+{
+"track": "sp",
+"title": "Load-sensitive Selective Pruning in Dense Retrieval",
+"authors": "Maria Diana Calugaru, Federico Siciliano, Francesca Pezzuti, Nicola Tonellotto, Fabrizio Silvestri"
+},
+{
+"track": "sp",
+"title": "DisCoRec: Disentangled Conformity-aware Recommendation with LLM-Guided Multi-View Learning",
+"authors": "Minkyung Song, Soyoung Park, Sungsu Lim"
+},
+{
+"track": "sp",
+"title": "Efficient Query Region Expansion and Decomposition based Spatial Range Query Algorithm",
+"authors": "Lianyin Jia, Rongjin Wang, Yingbin Su, Suprio Ray, Mengjuan Li, Jiaman Ding"
+},
+{
+"track": "sp",
+"title": "When LLM Judges Inflate Scores: Exploring Overrating in Relevance Assessment",
+"authors": "Chuting Yu, Hang Li, Guido Zuccon, Joel Mackenzie, Teerapong Leelanupab"
+},
+{
+"track": "sp",
+"title": "Revisiting Poison Pills for Neural Information Retrieval",
+"authors": "Moriya Menachem, Oren Kurland, Fiana Raiber"
+},
+{
+"track": "sp",
+"title": "SCORE-RAG: Self-Correcting Exploration-Exploitation Retrieval for Multi-hop Question Answering",
+"authors": "Shu Zhou, Rui Ling, junan chen, Tao Fan, Hao Wang"
+},
+{
+"track": "sp",
+"title": "Prototype-Calibrated Graph Prompting for Few-Shot Graph Adaptation",
+"authors": "Yumeng Zhao, Yan Yan, Chuang Zhao, Yingzi Shi, Bei Hua, Shuo Wen"
+},
+{
+"track": "sp",
+"title": "Numerical Hallucinations in Retrieval-Augmented Generation: Detection and Analysis",
+"authors": "Sera Singha Roy"
+},
+{
+"track": "sp",
+"title": "Unifying On- and Off-Policy Variance Reduction Methods",
+"authors": "Olivier Jeunen"
+},
+{
+"track": "sp",
+"title": "Failing Forward: Understanding Query Failure in Retrieval, Judgment, and Generation",
+"authors": "Seyed Mohammad Hosseini, Negar Arabzadeh, Mohammad Hossein Saliminabi, Dimitrios Androutsos, Morteza Zihayat, Ebrahim Bagheri"
+},
+{
+"track": "sp",
+"title": "Mitigating Collaborative Semantic ID Staleness in Generative Retrieval",
+"authors": "Vladimir Baikalov, Iskander Bagautdinov, Sergey Muravyov"
+},
+{
+"track": "sp",
+"title": "LUMI: Unsupervised Intent Clustering with Multiple Pseudo-Labels",
+"authors": "I-Fan Lin, Faegheh Hasibi, Suzan Verberne"
+},
+{
+"track": "sp",
+"title": "FAST-MEL: A Fast, Accurate, and Storage Efficient Solution for Multimodal Entity Linking",
+"authors": "Thomas DERRIEN, laurent amsaleg, Pascale Sebillot"
+},
+{
+"track": "sp",
+"title": "Learning Evidence of Depression Symptoms via Prompt Induction",
+"authors": "Eliseo Bao, Anxo P&eacute;rez, David Otero, Javier Parapar"
+},
+{
+"track": "sp",
+"title": "Spectral Tempering for Embedding Compression in Dense Passage Retrieval",
+"authors": "Yongkang Li, Panagiotis Eustratiadis, Evangelos Kanoulas"
+},
+{
+"track": "sp",
+"title": "Layer-wise Token Compression for Efficient Document Reranking",
+"authors": "Shengyao Zhuang, Zhichao Xu, Ivano Lauriola"
+},
+{
+"track": "sp",
+"title": "BANANA: Bounded Adaptive Navigation Architecture for Nested Archives",
+"authors": "Anup Roy, Rishabh Upadhyay, Animesh Rameshbhai Panara, Aidan Philip Millar, Larry Murray, Robin Mills"
+},
+{
+"track": "sp",
+"title": "LearnDCG: End-to-End Joint Optimization of Ranker and Loss in Neural Ranking",
+"authors": "Mohammad Hossein Saliminabi, Dimitrios Androutsos, Ebrahim Bagheri"
+},
+{
+"track": "sp",
+"title": "LACONIC: Dense-Level Effectiveness for Scalable Sparse Retrieval via a Two-Phase Training Curriculum",
+"authors": "Zhichao Xu, Shengyao Zhuang, Crystina Zhang, Xueguang Ma, Yijun Tian, Maitrey Mehta, Jimmy Lin, Vivek Srikumar"
+},
+{
+"track": "sp",
+"title": "Towards emotional intelligence in conversational AI: How well can LLMs recognise emotion in conversations?",
+"authors": "Islam A. Hassan, Yvette Graham"
+},
+{
+"track": "sp",
+"title": "PeaCap: Patch-Level Retrieval for Lightweight Retrieval-Augmented Image Captioning",
+"authors": "Robin Viltoriano, Wei Emma Zhang, Hu Wang, Mong Yuan Sim, Yanjun Shu"
+},
+{
+"track": "sp",
+"title": "Modalities of Expert Search: How Users Transition Between Names and Topics",
+"authors": "Marjan Azimi, Alistair Moffat, Justin Zobel"
+},
+{
+"track": "sp",
+"title": "Retrieval-Augmented Contrastive Learning for Dynamic Graph Anomaly Detection",
+"authors": "kamal berahmand, Saman Forouzandeh, Mehrnoush Mohammadi, Mahdi Jalili"
+},
+{
+"track": "sp",
+"title": "Task-Adaptive Retrieval over Multi-Modal Web Histories via Learned Graph Memory",
+"authors": "Saman Forouzandeh, kamal berahmand, Mahdi Jalili"
+},
+{
+"track": "sp",
+"title": "Exploring and Improving Cross- and Multi-Domain Personalized Question Answering via a Dual Retrieval Augmentation Approach",
+"authors": "Ozel Yilmazel, Hamed Zamani, James Allan"
+},
+{
+"track": "sp",
+"title": "HuffmanEmbed: Using Huffman Coding for Embedding Table Compression in Deep Learning Recommendation Models",
+"authors": "Chaoyi Jiang, Abdulla Alshabanah, Hossein Entezari Zarch, Keshav Balasubramanian, Murali Annavaram"
+},
+{
+"track": "sp",
+"title": "Answer First, Evidence Second? Uncovering Hidden Risks in Well-Structured AI Search Summaries",
+"authors": "Jinman Li, Xuanang Chen, Ruoxi Xu, Hongyu Lin, Yaojie Lu, Zecheng Fan, Xianpei Han, Le Sun"
+},
+{
+"track": "sp",
+"title": "MuPP: Multi-Preference Padding for Sequential Recommendation",
+"authors": "Wooseung Kang, Minje Kim, Suwon Lee, Gun-Woo Kim, Sang-Min Choi"
+},
+{
+"track": "sp",
+"title": "RQ-GMM: Residual Quantized Gaussian Mixture Model for Multimodal Semantic Discretization in CTR Prediction",
+"authors": "Ziye Tong, Jiahao Liu, Weimin Zhang, Hongji Ruan, Derick Tang, Zhanpeng Zeng, Qinsong Zeng, Peng Zhang, Tun Lu, Ning Gu"
+},
+{
+"track": "sp",
+"title": "CSyMR: Benchmarking Compositional Music Information Retrieval in Symbolic Music Reasoning",
+"authors": "Boyang Wang, Yash Vishe, Xin Xu, Zachary Novack, Xunyi Jiang, Julian McAuley, Junda Wu"
+},
+{
+"track": "sp",
+"title": "Attend to Fragments: How Key Information Affects Large Language Models for Factual Inconsistency Detection",
+"authors": "Xindi Guo, Zhen Xie, Patrick H. Chen"
+},
+{
+"track": "sp",
+"title": "Optimal Re-Ranking Depth",
+"authors": "Siqing Huo, Andrew Parry, Debasis Ganguly, Charles L. A. Clarke"
+},
+{
+"track": "sp",
+"title": "From continuous Pretraining to Domain-Adaptive Reranking via Task Vector Adaptation",
+"authors": "Sanghyun Cho, Myeongjin Lee, Jong-hun Shin, Jeong Heo, Kiyoung lee, Soojong Lim"
+},
+{
+"track": "sp",
+"title": "Every Preference Has Its Strength: Injecting Ordinal Semantics into LLM-Based Recommenders",
+"authors": "Jiwon Jeong, Donghee Han, Sungrae Hong, Woosung Kang, Mun Yong Yi"
+},
+{
+"track": "sp",
+"title": "Selective Distillation for Continual Named Entity Recognition with Memory Replay",
+"authors": "Weihua Wang, Yue Cao, Feilong Bao"
+},
+{
+"track": "sp",
+"title": "GeoSearch: Augmenting Worldwide Geolocalization with Web-Scale Reverse Image Search and Image Matching",
+"authors": "Tung-Duong Le-Duc, Hoang-Quoc Nguyen-Son, Minh-Son Dao"
+},
+{
+"track": "sp",
+"title": "Understanding DNNs in Feature Interaction Models: A Dimensional Collapse Perspective",
+"authors": "Jiancheng Wang, Mingjia Yin, Hao Wang, Enhong Chen"
+},
+{
+"track": "sp",
+"title": "ACE: Anisotropy-Controllable Embedding for LLM-enhanced Sequential Recommendation",
+"authors": "Dongcheol Lee, Hye-young Kim, Jongwuk Lee"
+},
+{
+"track": "sp",
+"title": "One Pass, Any Order: Position-Invariant Listwise Ranking for LLM Recommenders",
+"authors": "Ethan Bito, Yongli Ren, Estrid He"
+},
+{
+"track": "sp",
+"title": "GATHER: Convergence-Centric Hyper-Entity Retrieval for Zero-Shot Cell-Type Annotation",
+"authors": "Zhonghui Zhang, Feng Jiang, Shaowei Qin, Jiahao Zhao, Min Yang"
+},
+{
+"track": "sp",
+"title": "Towards Unified Affective Reasoning via In-Context Reinforcement Learning",
+"authors": "Feng Xiong, Jun Wang, Ruifeng Xu"
+},
+{
+"track": "sp",
+"title": "Same Image, Different Meanings: Toward Retrieval of Context-Dependent Meanings",
+"authors": "Ayuto Tsutsumi, Ryosuke Kohita"
+},
+{
+"track": "sp",
+"title": "SocialDropout: Dynamic Agent Dropout for Social Simulation",
+"authors": "Huajie Wang, Geng Tu, Xi Zeng, Ruifeng Xu, Min Zhang"
+},
+{
+"track": "sp",
+"title": "Is a Busy Search Agent a Good One? Overthinking and Overretrieval at Scale",
+"authors": "Xin Liu, Ruqing Zhang, Yu-An Liu, Lixin Su, Jiafeng Guo, Xueqi Cheng"
+},
+{
+"track": "sp",
+"title": "Teaching Small Models When Not to Call Functions: Structured Reasoning for Tool Refusal in Low-Resource Languages",
+"authors": "Trung Thai Tran, Tuan Dung Vo Pham, Tushar Semwal"
+},
+{
+"track": "sp",
+"title": "A Graph-Enhanced MLLM for Hierarchical Multimodal Emotion Understanding and Support in Conversations",
+"authors": "Geng Tu, Taiyu Niu, Xi Zeng, Ruifeng Xu, Min Zhang"
+},
+{
+"track": "sp",
+"title": "Adaptive Autoguidance for Item-Side Fairness in Diffusion Recommender Systems",
+"authors": "Zihan Li, Gustavo Escobedo, Marta Moscati, Oleg Lesota, Markus Schedl"
+},
+{
+"track": "sp",
+"title": "Sparton: Fast and Memory-Efficient Triton Kernel for Learned Sparse Retrieval",
+"authors": "Thong Nguyen, Cosimo Rulli, Franco Maria Nardini, Rossano Venturini, Andrew Yates"
+},
+{
+"track": "sp",
+"title": "G-CoS: An Interpretable Gain-Cost Framework for User Satisfaction Estimation in Generative Information Retrieval",
+"authors": "Jia-Ling Shi, Zhijing Wu, Yidong Liang, Xian-Ling Mao"
+},
+{
+"track": "sp",
+"title": "Pretraining Exposure Explains Popularity Judgments in Large Language Models",
+"authors": "Jamshid Mozafari, Bhawna Piryani, Adam Jatowt"
+},
+{
+"track": "sp",
+"title": "Query Performance Prediction under Corpus Growth in Dense Retrieval",
+"authors": "Kanishka Ghosh Dastidar, Michael Dinzinger, Laura Caspari, Jelena Mitrovi&cacute;, Michael Granitzer"
+},
+{
+"track": "sp",
+"title": "On the Scaling of Efficiency and Effectiveness in Dense Retrieval",
+"authors": "Shu Zhou, junan chen, Rui Ling, Tao Fan, Hao Wang"
+},
+{
+"track": "sp",
+"title": "Revisiting the Role of Learned Attention Weighting in SASRec",
+"authors": "Keito Kozaki, Keigo Sakurai, Ren Togo, Takahiro Ogawa, Miki Haseyama"
+},
+{
+"track": "sp",
+"title": "Mine over Yours: How Authorship Biases Evaluation in Generative Information Retrieval",
+"authors": "Jeongwoo Ryu, Kyusik Kim, Soomin Kim, Jinsu Eun, Changhoon Oh, Bongwon Suh"
+},
+{
+"track": "sp",
+"title": "Efficient Multivector Retrieval with Token-Aware Clustering and Hierarchical Indexing",
+"authors": "Silvio Martinico, Franco Maria Nardini, Cosimo Rulli, Rossano Venturini"
+},
+{
+"track": "sp",
+"title": "Reinforcing User Interest Evolution in Multi-Scenario Learning for recommender systems",
+"authors": "Zhijian Feng, Wenhao Zheng, Xuanji Xiao"
+},
+{
+"track": "sp",
+"title": "Query-Aware Context Selection for Retrieval-Augmented Generation",
+"authors": "Maya Iratni, Mohand Boughanem, Taoufiq Dkaki"
+},
+{
+"track": "sp",
+"title": "APR: Adaptive Personalised Reranking For Conversational Search",
+"authors": "Shen Dong, Iadh Ounis, Debasis Ganguly"
+},
+{
+"track": "sp",
+"title": "Too Many Questions: Deriving Concise and Effective Nugget Banks",
+"authors": "Laura Dietz, Naghmeh Farzi, Eugene Yang, Dawn Lawrie"
+},
+{
+"track": "sp",
+"title": "ColBERTSaR: Sparsified ColBERT Index via Product Quantization",
+"authors": "Eugene Yang, Andrew Yates, Dawn Lawrie, James Mayfield, Saron Samuel, Rohan Jha"
+},
+{
+"track": "sp",
+"title": "Auditing Query Drift: Do Users Actually Benefit from Pseudo-Relevance Feedback?",
+"authors": "Zeyan Liang, Graham McDonald, Iadh Ounis"
+},
+{
+"track": "sp",
+"title": "Interpretable Evaluation using Query-Specific Rubric Generation",
+"authors": "Kaustubh Dhole, Eugene Agichtein"
+},
+{
+"track": "sp",
+"title": "SAGE: Solver-Aligned Guided Exploration",
+"authors": "Nikita Sorokin, Ivan Sedykh, Timur Ionov, Valentin Malykh"
+},
+{
+"track": "sp",
+"title": "BeLink: Biomedical Entity Linking meets Generative Re-Ranking",
+"authors": "Darya Shlyk, Stefano Montanelli, Lawrence Hunter"
+},
+{
+"track": "sp",
+"title": "The Matryoshka Hypencoder",
+"authors": "Majd Alkawaas, Sean MacAvaney"
+},
+{
+"track": "sp",
+"title": "Simulating the Lateral Reader for News Trustworthiness Reports with an Iterative Multi-Agent RAG System",
+"authors": "Dake Zhang, Mark D. Smucker"
+},
+{
+"track": "sp",
+"title": "Learning to Reason for Multi-Step Retrieval of Personal Context in Personalized Question Answering",
+"authors": "Maryam Amirizaniani, Alireza Salemi, Hamed Zamani"
+},
+{
+"track": "sp",
+"title": "Sparse Contrastive Learning for Content-Based Cold Item Recommendation",
+"authors": "Gregor Meehan, Johan Pauwels"
+},
+{
+"track": "sp",
+"title": "Learning to Route Queries to Heads for Attention-based Re-ranking with Large Language Models",
+"authors": "Yuxing Tian, Fengran Mo, Zhiqi Huang, Weixu Zhang, Jian-Yun Nie"
+},
+{
+"track": "sp",
+"title": "Decision-Based Stopping Methods for Systematic Reviews",
+"authors": "Aaron H.A. Fletcher, Mark Stevenson"
+},
+{
+"track": "sp",
+"title": "RankEvolve: Automating the Discovery of Retrieval Algorithms via LLM-Driven Evolution",
+"authors": "Jinming Nian, Fangchen Li, Dae Hoon Park, Yi Fang"
+},
+{
+"track": "sp",
+"title": "Efficient Memory Alignment for Long-term Conversational Information Seeking",
+"authors": "Qingyang Xu, Xiao Liu, Fang Zhouhua, Yong Li, Zhiwei Liu, Vincent Lee, Haishuai Wang"
+},
+{
+"track": "sp",
+"title": "Who Is Shopping With You? How Persona Design Shapes Cognitive and Social Engagement in AI Shopping Agents",
+"authors": "Hyungwoo Song, Kyusik Kim, Hyeonseok Jeon, Minjeong Shin, Bongwon Suh"
+},
+{
+"track": "sp",
+"title": "Automating Generation of Long-Form Queries",
+"authors": "Shivani Upadhyay, Daniel F Campos, Nandan Thakur, Ronak Pradeep, Nick Craswell, Jimmy Lin"
+},
+{
+"track": "sp",
+"title": "Optimizing Retriever Selection for LLMs via Learning to Rank",
+"authors": "To Eun Kim, Fernando Diaz"
+},
+{
+"track": "sp",
+"title": "Scalable K-Means Guided Partitioning for Block-based Sparse Document Retrieval",
+"authors": "Parker Carlson, Sammy Lesner, Antonio Mallia, Tao Yang"
+},
+{
+"track": "sp",
+"title": "Improving Ad-hoc Search Effectiveness for Conversational Information Retrieval via Model Merging",
+"authors": "Ahmed Rayane Kebir, Jose G Moreno, Lynda Tamine"
+},
+{
+"track": "sp",
+"title": "M-DaQ: Retrieving Multilingual High Quality and Diverse Samples for Instruction Fine-Tuning Datasets",
+"authors": "Chunguang Zhao, Yilun Liu, Pufan Zeng, Yuanchang Luo, Shimin Tao, Minggui HE, Weibin Meng, Song Xu, Chen Liu, Mahongxia , Zhang Li, Boxing Chen, Daimeng Wei"
+},
+{
+"track": "sp",
+"title": "Retrieval-Augmented Contrastive Learning for Knowledge Tracing",
+"authors": "kamal berahmand, Mehrnoush Mohammadi, Homa Babai, Hassan Khosravi"
+},
+{
+"track": "sp",
+"title": "Clustering-Based Methods for Vector-Based Pseudo-Relevance Feedback",
+"authors": "Xavier Velez, Andrew Yates, Eugene Yang, Trevor Adriaanse, Sanjeev Khudanpur"
+},
+{
+"track": "sp",
+"title": "EvoMem: Timeline-Grounded Validity Adjudication for Non-Monotonic Multi-Agent Memory",
+"authors": "Zhenhua Wang, Chunlei Wang, Hanchen Luo, Yike Gao, Bang Wang"
+},
+{
+"track": "sp",
+"title": "EviRAG: Evidence-Guided Retrieval-Augmented Generation for Medical Vision-Language Models",
+"authors": "Yiyang Gu, Jiayue Fan, Kaili Liu, Bohan Wu, Binqi Chen, Zequn Liu, Zhiping Xiao, Rong-Cheng Tu, Xiao Luo, Ming Zhang"
+},
+{
+"track": "sp",
+"title": "MEG-RAG: Quantifying Multi-modal Evidence Grounding for Evidence Selection in RAG",
+"authors": "Xihang Wang, Zihan Wang, Chengkai Huang, Quan Z. Sheng, Lina Yao"
+},
+{
+"track": "sp",
+"title": "Rank-R1: Enhancing Reasoning in LLM-based Document Rerankers via Reinforcement Learning",
+"authors": "Shengyao Zhuang, Xueguang Ma, Zheng Yao, Shuai Wang, Bevan Koopman, Jimmy Lin, Guido Zuccon"
+},
+{
+"track": "sp",
+"title": "ItemRAG: Item-Based Retrieval-Augmented Generation for LLM-Based Recommendation",
+"authors": "Sunwoo Kim, Geon Lee, Kyungho Kim, Jaemin Yoo, Kijung Shin"
+},
+{
+"track": "sp",
+"title": "CroSearch-R1: Better Leveraging Cross-lingual Knowledge for Retrieval-Augmented Generation",
+"authors": "Rui Qi, Fengran Mo, Sijin Lu, Yufeng Chen, Jian-Yun Nie, Kaiyu Huang"
+},
+{
+"track": "sp",
+"title": "Designing Diverse RAG Benchmarks: A Hierarchical Framework for Synthetic Question Generation",
+"authors": "Chase M Fensore, Kaustubh Dhole, Jason Fan, Eugene Agichtein, Joyce C. Ho"
+},
+{
+"track": "sp",
+"title": "Why Knowledge Distillation Fails to Scale in Neural Retrieval",
+"authors": "Shu Zhou, Rui Ling, junan chen, Tao Fan, Hao Wang"
+},
+{
+"track": "sp",
+"title": "Structural and Disentangled Adaptation of Large Vision Language Models for Multimodal Recommendation",
+"authors": "Zhongtao Rao, Peilin Zhou, Dading Chong, Zhiwei Chen, Shoujin Wang, Nan Tang"
+},
+{
+"track": "sp",
+"title": "Reformulating Post-Training as Matrix Factorization for Joint Embedding Refinement",
+"authors": "YeoJun Choi, Yoon-Sik Cho"
+},
+{
+"track": "sp",
+"title": "HALO: Hyperbolic Adaptation via LoRA Overlay for Hierarchy-Aware Cross-Modal Retrieval",
+"authors": "Teng Long, Andrew Yates"
+},
+{
+"track": "sp",
+"title": "Cross-Sensory Comparison of EEG Signals for Brain-Based Information Retrieval",
+"authors": "Niall McGuire, Yashar Moshfeghi"
+},
+{
+"track": "sp",
+"title": "PEARL: Profile-based Explainable Agent for Edge LLM Recommendation via Latent Decomposition",
+"authors": "Jinkwon Lee, HAYOUNG OH"
+},
+{
+"track": "sp",
+"title": "Enhancing Judgment Document Generation via Agentic Legal Information Collection and Rubric-Guided Optimization",
+"authors": "Weihang Su, Xuanyi Chen, Yueyue Wu, Qingyao Ai, Yiqun LIU"
+},
+{
+"track": "sp",
+"title": "Partial Label Learning-Inspired Denoising Implicit Feedback for Recommendation",
+"authors": "Huilin Chen, Jie Lu, Kezhi Lu, Zhen Fang, Guangquan Zhang"
+},
+{
+"track": "sp",
+"title": "L2Rec: Towards Dual-View Understanding of LLMs for Personalized Recommendation",
+"authors": "Pingjun Pan, TingtingZhou , Peiyao Lu, Tingting Fei, Hongxiang Chen, Chuanjiang Luo"
+},
+{
+"track": "de",
+"title": "MuseKG: An Interactive Knowledge Graph Over Museum Collections",
+"authors": "Jinhao Li, Jianzhong Qi, Soyeon Caren Han, Eun-Jung Holden"
+},
+{
+"track": "de",
+"title": "ESCOMIC: User Adaptive Explainable Search for Comic Books",
+"authors": "Suraj Shashidhar, Sayantan Polley, Soumit Roy, Andreas N&uuml;rnberger"
+},
+{
+"track": "de",
+"title": "Peerispect: Claim Verification in Scientific Peer Reviews",
+"authors": "Ali Ghorbanpour, Soroush Sadeghian, Alireza Daqiq, Sajad Ebrahimi, Negar Arabzadeh, Seyed Mohammad Hosseini, Ebrahim Bagheri"
+},
+{
+"track": "de",
+"title": "RecNextEval: A Reference Implementation for Temporal Next-Batch Recommendation Evaluation",
+"authors": "Tze-Kean Ng, Joshua Teng-Khing Khoo, Aixin Sun"
+},
+{
+"track": "de",
+"title": "TRACE: A Conversational Framework for Sustainable Tourism Recommendation with Agentic Counterfactual Explanations",
+"authors": "Ashmi Banerjee, Adithi Satish, Wolfgang W&ouml;rndl, Yashar Deldjoo"
+},
+{
+"track": "de",
+"title": "SOINSPIRE: Agentic AI for Automating Professional Visibility and Countering Content Homogenization",
+"authors": "Aleksandr Farseev, Kirill Lepikhin, Kevin Manuel, Maksim Gorodilov, Zhao Kui, Ilya Makarov, Jaime Francisco Maldonado, Ian Cassidy, Ronan Byrne"
+},
+{
+"track": "de",
+"title": "Labadain Chat: A Conversational Agent for the Tetun Language",
+"authors": "Gabriel de Jesus, S&eacute;rgio Nunes"
+},
+{
+"track": "de",
+"title": "FactOWL: A Cost-Efficient Tool for Long-Form Factuality Evaluation",
+"authors": "Andrey Sakhovskiy, Nikita Sushko, Maria Marina, Vasily Konovalov, Elena Tutubalina, Alexander Panchenko, Pavel Braslavski"
+},
+{
+"track": "de",
+"title": "C<sup>3</sup>Flow: SIMD-Style Concurrent Claude Code Workflow for Scaling Deep Research",
+"authors": "Yunfan Gao, Xinyi Huang, Yijie Zhong, Zhidong Fan, Zhengke Gui, Lei Liang, Yun Xiong, Haofen Wang"
+},
+{
+"track": "de",
+"title": "WISE: A Multimodal Search Engine for Visual Scenes, Audio, Objects, Faces, Speech, and Metadata",
+"authors": "Prasanna Sridhar, Horace Lee, David M. S. Pinto, Andrew Zisserman, Abhishek Dutta"
+},
+{
+"track": "de",
+"title": "MCP Servers for Pyserini and RankLLM: Enabling Agentic Retrieval-Augmented Generation",
+"authors": "Yijun Ge, Zibo Guo, Sahel Sharifymoghaddam, Jimmy Lin"
+},
+{
+"track": "de",
+"title": "PatentMerit: A Holistic System for In-depth Technology Understanding",
+"authors": "Tianxiang Xie, Jingxuan Wu, Jiaying Liu, Junxiang Zhang, Shuo Yu"
+},
+{
+"track": "de",
+"title": "H-MAPS: Hierarchical Memory-Augmented Proactive Search Assistant for Scientific Literature",
+"authors": "Koji Nishikawa, Makoto P. Kato"
+},
+{
+"track": "de",
+"title": "T-RADAR: Simulating Trademark Examination as an Interactive Retrieval Interface for Conflict Risk Assessment",
+"authors": "Yongdeuk Seo, Noah Lee, Hyun-seok Min, Sungchul Choi"
+},
+{
+"track": "de",
+"title": "XFoodRec: An Explainable Mobile Recommender for Personalized Healthy Eating",
+"authors": "Amir Mollazadeh Sardroudi, Mourad Oussalah, Mehrdad Rostami"
+},
+{
+"track": "de",
+"title": "SLeDoC: System for Legal Document Comparison",
+"authors": "Elisei Rykov, Nikolay Ivanov, Maria Bandulevich, Kseniia Petrushina, Valentin Malykh, Vasily Konovalov, Alexander Panchenko, Ilseyar Alimova"
+},
+{
+"track": "de",
+"title": "IR Lens: A Tool for Interpreting Cross-Encoder Models",
+"authors": "Mihai Tudor Branga-Peicu, Mathias Vast, Basile Van Cooten, Laure Soulier, Jules Fran&ccedil;oise, Benjamin Piwowarski, Baptiste Caramiaux"
+},
+{
+"track": "de",
+"title": "Visual RAG at Scale: Tile-Level Spatial Pooling for Efficient Multi-Vector Document Retrieval",
+"authors": "Ara Yeroyan"
+},
+{
+"track": "de",
+"title": "Auto-ARGUE: LLM-Based Report Generation Evaluation",
+"authors": "William Walden, Marc Mason, Orion Weller, Laura Dietz, John Conroy, Neil Molino, Hannah Recknor, Bryan Li, Gabrielle Kaili-May Liu, Yu Hou, Dawn Lawrie, James Mayfield, Eugene Yang"
+},
+{
+"track": "de",
+"title": "EasyRAG: A Beginner-friendly and Interactive Framework for Retrieval-Augmented Generation",
+"authors": "Xuanchen Zhou, Haitao Yu, Kaipeng Li, Yubo Fang"
+},
+{
+"track": "de",
+"title": "MathMex-PDF: Towards Accessible Visual Mathematics",
+"authors": "Nathaniel Serrano, Lucas Matheson, Clayton Durepos, Behrooz Mansouri"
+},
+{
+"track": "de",
+"title": "ATVG: Agentic System for Factually Grounded Travel Advertisement Video Generation",
+"authors": "Byung Eun Jeon, Xiao Bai, Wen Zhang, Jinchao Li"
+},
+{
+"track": "de",
+"title": "MonacGraph: A Monadic Second-Order Logic Extended Graph Database System with Community-Aware Storage",
+"authors": "Yuntao Jin, Songyao Wang, Chaokun Wang"
+},
+{
+"track": "de",
+"title": "A Demonstration of WikiRAG: An Evidence-based Link Prediction for Wikidata with Retrieval Augmented Generation",
+"authors": "Rohan Sabu, Ola El Khatib, Djellel Difallah"
+},
+{
+"track": "ip",
+"title": "DPEO: Dynamic Preference Evolution Optimization for Self-Evolving CTR Prediction",
+"authors": "Kun Yao, Congcong Liu, Ziheng Ni, Wenlong Chen, Changping Peng, Ching Law"
+},
+{
+"track": "ip",
+"title": "Behavioral Feature Boosting via Substitute Relationships for E-commerce Search",
+"authors": "Chaosheng Dong, Michinari Momma, Yijia Wang, Yan Gao, Yi Sun"
+},
+{
+"track": "ip",
+"title": "Cross-Stage Signal Propagation for Negative Filtering in Multi-Stage Ad Delivery",
+"authors": "Min Zhang, Ganlin Song, Dong Liang, Lizhang Qin, Chao Ma"
+},
+{
+"track": "ip",
+"title": "Gesture Clustering for Real-Time User Disentanglement in Shared-Account Recommendation",
+"authors": "Huiying Hu, Xinlang Yue, Kexin Yi, Lingzhen Xu, Yangyi Fang, Muyang Li, Yongqi Liu, Kaiqiao Zhan"
+},
+{
+"track": "ip",
+"title": "LLM-Click Agreement: Harmonizing Implicit Feedback and Semantic Judgments for Enterprise Search",
+"authors": "Avinash Kumar, Hardi Rathod, Rohan Mallick, Swarnangsu Acharyya"
+},
+{
+"track": "ip",
+"title": "When &amp; How to Write for Personalized Demand-aware Query Rewriting in Video Search",
+"authors": "Cheng Cheng, Chenxing Wang, Aolin Li, Haijun Wu, Huiyun Hu, Juyuan Wang, Dongliang Liao"
+},
+{
+"track": "ip",
+"title": "SkyDistill: Navigating Fuzzy Flight Search Ranking via Precise Intent Distillation",
+"authors": "Maolei Huang, Huawei Cao, Shuhan Song"
+},
+{
+"track": "ip",
+"title": "PCANet: Price Change Aware Framework for Mitigating Inconsistencies in Large-Scale Ranking Systems",
+"authors": "Maolei Huang, Huawei Cao, Shuhan Song"
+},
+{
+"track": "ip",
+"title": "Beyond Single Slot: Joint Optimization for Multi-Slot Guaranteed Display Advertising",
+"authors": "Zhaoqi Zhang, Jiaming Deng, Miao Xie, Linyou Cai, Qianlong Xie, Xingxing Wang, Siqiang Luo, Gao Cong"
+},
+{
+"track": "ip",
+"title": "Breaking the Relevance-Diversity Seesaw: Hierarchical LLM Reasoning with RL for Industrial Novelty Recommendation",
+"authors": "Ying Sun, Yanyan Zou, Xiao Wang, Hanchuan Xu, Xuanhua Yang, Sulong Xu, Junbo Qi, Shengjie Li"
+},
+{
+"track": "ip",
+"title": "Domain-Specific Reranking: When is Adaptation Worth the Cost?",
+"authors": "Tuukka Karvonen, Alessio Staffini, Kenichi Maeda, Menaka Arudchelvan, Tomomi Ozawa, Nami Tokunaga, Noriaki Hirokawa"
+},
+{
+"track": "ip",
+"title": "CS3: Efficient Online Capability Synergy for Two-Tower Recommendation",
+"authors": "Lixiang Wang, Shaoyun Shi, Peng Wang, Wenjin Wu, Peng Jiang"
+},
+{
+"track": "ip",
+"title": "Unified Semantic Modeling Framework for Large-Scale Job Understanding at Linkedin",
+"authors": "Dan Xu, Baofen Zheng, Jianqiang Shen, Qi Xiao, Benjamin Le, Wen Pu, Saurabh Gupta, Ran Zhou, Neha Saraf, Alice Leung, Qianqi Shen, Liangjie Hong, Jingwei Wu, Wenjing Zhang"
+},
+{
+"track": "ip",
+"title": "Beyond Pure Incremental and Full Retraining: Hybrid Training and Serving for Industrial Recommender Systems",
+"authors": "Lu Fan, Qijiong Liu, Zhongzhou Liu, Guoyuan An, Wei Guo, Yong Liu, Xiao-Ming Wu"
+},
+{
+"track": "ip",
+"title": "OxygenREC-1.5: Balancing Exploration and Multi-Objective Gains in Large-Scale Recommender Systems",
+"authors": "Zhiwei Zhang, Qingyang Li, Ming Zhang, Yanchen Qiao, Zhen Wang, Ziyang Ji, Xiangyu Qian, Shijie Yang, Yanlong Zang, Weijie Ding, Zhi Ma, Zhen Li, Yaqiang Zang, Pinghua Gong"
+},
+{
+"track": "ip",
+"title": "Semantic IDs for Recommender Systems at Snapchat: Use Cases, Technical Challenges, and Design Choices",
+"authors": "Clark Mingxuan Ju, Tong Zhao, Leonardo Neves, Liam Collins, Bhuvesh Kumar, Jiwen Ren, Lili Zhang, Wenfeng Zhuo, Vincent Zhang, Xiao Bai, Jinchao Li, Karthik Iyer, Zihao Fan, Yilun Xu, Yiwen Chen, Peicheng Yu, Manish Malik, Neil Shah"
+},
+{
+"track": "ip",
+"title": "WeSEAL: Well-calibrated Search for Eliminating Attention-sink Leakage",
+"authors": "Juyuan Wang, Chenxing Wang, Aolin Li, Huiyun Hu, Haijun Wu, Yuchen Fang, Jin Xu, Dongliang Liao"
+},
+{
+"track": "ip",
+"title": "Calibrate your items! Train CTR Models in two Steps for Robust Recommendations",
+"authors": "Yi Han, Jay Fleischman"
+},
+{
+"track": "ip",
+"title": "Building a Production Shopping Agent at Scale",
+"authors": "Chen Luo, Jason Choi, Ziwei Dong, Rahul Dua, Cong Xu, Xuejing Lei, Yuchen Yan, Xin Zhang, Josef Valvoda, Gaurang Sinkar, Binit Jha, Yi Liu, Monica Cheng"
+},
+{
+"track": "ip",
+"title": "Synthetic Data Powers Product Retrieval for Long-tail Knowledge-Intensive Queries in E-commerce Search",
+"authors": "Gui Ling, Weiyuan Li, Yue Jiang, Wenjun Peng, Xingxian Liu, Dongshuai Li, Fuyu Lv, Dan Ou, Haihong Tang"
+},
+{
+"track": "ip",
+"title": "RecGPT-Mobile: On-Device Large Language Models for User Intent Understanding in Taobao Feed Recommendation",
+"authors": "Zhang Bin, Huang Weipeng, Wang Dimin, Zhu Jialin, Jiang Yuning, Wang Zhaode, Lv Chengfei, Wang Jian, Ma Qichao, Chen Li, Wu Junqing, Yu Yipeng"
+},
+{
+"track": "ip",
+"title": "Uniboost: Global Coordination with Value Alignment for Fair and Efficient Traffic Allocation",
+"authors": "Ge Fan, Nan Zhao, Kai Meng, Cong Luo, Yang Fu, Huiping Chu, Jialin Liu, Yuning Jiang, Bo Zheng"
+},
+{
+"track": "ip",
+"title": "Bridging the Topology-Semantic Gap: A Benchmark and Framework for Power Grid Work Ticket Generation",
+"authors": "Jiangbing Mao, Tianke Xiang, Yantong Zhu, Wenliang Liu, Qinggang Zhang, Zhihong Zhang"
+},
+{
+"track": "ip",
+"title": "SCOPE: Scalable Cross-Task Orthogonal Progressive Experts for Multi-Task Learning in Recommendations",
+"authors": "Zixian Yang, Wei Xu, Li Li, Zhaokai Huang, You Li, Jianbin Lin, Wenliang Zhong, Can Ye"
+},
+{
+"track": "ip",
+"title": "Surface-Form Neural Sparse Retrieval: Robust Fuzzy Matching for Industrial Music Search",
+"authors": "Paul Greyson, Zhichao Geng, Wei Zhang, Yang Yang"
+},
+{
+"track": "ip",
+"title": "HybridSparse: An End-to-End Hybrid Framework for Efficient Large-Scale Retrieval",
+"authors": "Haotong Bao, Jianjin Zhang, Weihao Han, Xue Wu, Qi Chen, Dongzhe Jiang, Zhengxin Zeng, Mingzheng Li, Hao Sun, Weiwei Deng, Feng Sun, Qi Zhang"
+},
+{
+"track": "ip",
+"title": "PersonaPlugin: A Multi-Source Persona Framework for LLM Personalization in Telecommunications",
+"authors": "Jinmo Kang, Minseop Lee, Songha Kim, Junho Shin, Changho Lee, Yeonghwan Jeon, Hyuncheol Jo"
+},
+{
+"track": "ip",
+"title": "RedGR: Unified Generative Retrieval for Recommendation in REDnote",
+"authors": "Mengcheng Fang, Hongyu Wang, Xichuan Niu, Dong Xu, Honggang Wang, Tao Zhuang, Ping Yang, Yao Hu"
+},
+{
+"track": "ip",
+"title": "Automated Feature Lifecycle Management in Large-Scale Continual Ranking Systems",
+"authors": "Bhavani Shankar P S V N, Thejus Vm, Surender Kumar"
+},
+{
+"track": "ip",
+"title": "Cheaper is Better: A Discount-Aware Network for Conversion Rate Prediction in E-commerce Recommendation System",
+"authors": "Ruocong Tang, Yang Huang, Xing Fang, Chenyi Yan, Chuike Sun, Jing Wang"
+},
+{
+"track": "ip",
+"title": "Unified Supervision for Walmart's Sponsored Search Retrieval via Joint Semantic Relevance and Behavioral Engagement Modeling",
+"authors": "Shasvat Desai, Isha Shah, Jhalak Nilesh Acharya, Md Omar Faruk Rokon, Hong Yao, Utkarsh Porwal, Kuang-Chih Lee"
+},
+{
+"track": "ip",
+"title": "SIGMA: A Semantic-Grounded Instruction-Driven Generative Multi-Task Recommender at AliExpress",
+"authors": "Yang Yu, Lei Kou, Huaikuan Yi, Bin Chen, Yayu Cao, Lei Shen, Chao Zhang, Bing Wang, Xiaoyi Zeng"
+},
+{
+"track": "ip",
+"title": "Cross-Domain Preference Transfer for Promoting Engagement with Built-in Chatbots",
+"authors": "Tianyu Wu, Guanyu Jiang, Hongwei Zheng, Haoming Li, Yongchun Zhu, Jingwu Chen, Feng Zhang"
+},
+{
+"track": "ip",
+"title": "Reasoning-Grounded Intent Injection for Generative Recommendation",
+"authors": "Xusong Chen, Peini Guo, Fang Liu, Yu Zhao, Yiyang Hu, Mengqin Que, Peng Li, Haoran Wang, Zhiwei Fang, Wenlong Chen, Changping Peng, Ching Law"
+},
+{
+"track": "ip",
+"title": "AIPO: Adaptive Anchored Intent-aware Policy Optimization for Generative Recommendation",
+"authors": "Kun Yao, Congcong Liu, Ziheng Ni, Cai Shang, Wenlong Chen, Changping Peng, Ching Law"
+},
+{
+"track": "ip",
+"title": "Cross-Category Basket Recommendation via Transactional Debiasing and Graph Propagation",
+"authors": "Serhat Mirkan Acar"
+},
+{
+"track": "ip",
+"title": "CMSL: Constructive Multi-Sequence Learning for Recommendation Systems",
+"authors": "Zikun Cui, Renzhi Wu, Junjie Yang, Li Sheng, Jijie Wei, Linfeng Liu, Tai Guo, Tao Jia, Xiaodong Wang, Hong Li, Li Yu, Sri Reddy, Hong Yan"
+},
+{
+"track": "ip",
+"title": "Learning to Forget: Satiation-Aware Long-Sequence Transducers for Mitigating Post-Purchase Redundancy",
+"authors": "Yipin Dai, Ruocong Tang, Xing Fang, Yang Huang, Jing Wang, Zhentao Song, He Guo"
+},
+{
+"track": "ip",
+"title": "Variance Reduction for Heavy-Tailed Monetization Metrics in Ranking Experiments via Post-Stratification",
+"authors": "Neeti Pokharna, Aleksei Ustimenko, Olivier Jeunen, Yatharth Saraf"
+},
+{
+"track": "ip",
+"title": "JARVIS: An Evidence-Grounded Retrieval System for Interpretable Deceptive Reviews Adjudication",
+"authors": "Nan Lu, Leyang Li, Yurong Hu, Rui Lin, Shaoyi Xu"
+},
+{
+"track": "ip",
+"title": "REDUCE: Budgeted Verification Retrieval for Rare Incident Monitoring",
+"authors": "Radhika Mundra, Kartikey Singh Somvanshi, Jaewook Kim, Debojyoti Saha, Sakshi Jindal, Javaid Nabi"
+},
+{
+"track": "ip",
+"title": "A General Framework for Multimodal LLM-Based Multimedia Understanding in Large-Scale Recommendation Systems",
+"authors": "Yiming Zhu, Xu Liu, Ziyun Xu, Zheng Wu, Joena Zhang, Sirius Chen, Chenheli Hua, Silvester Yao, Qichao Que, Wentao Shi, Junfeng Pan, Linhong Zhu"
+},
+{
+"track": "ip",
+"title": "NBA-Net: Next-Behavior-Aware Network for Intent Recommendation",
+"authors": "Haoxin Shen, Peng Ying, Wanjie Tao, Jie Liang, Qaun Lu, Ning Jiang"
+},
+{
+"track": "ip",
+"title": "What's in a Name? Product Normalization for Enterprise RAG at NetApp",
+"authors": "Grant Glass"
+},
+{
+"track": "ip",
+"title": "MMRM: A Multiplex Multimodal Representation Model for Product Ranking in E-commerce Search",
+"authors": "Zhen-Lin Chen, Maosen Sheng, Peng Lin, Jianmin Chen, Zhuojian Xiao, Dongyue Wang, Xiwei Zhao"
+},
+{
+"track": "ip",
+"title": "When Search Is Not Enough: Ranking Content for Query-Less Browse Surfaces",
+"authors": "Shreya Mahapatra, Diksha Bhardwaj, Anandita Chopra, Tracy Holloway King"
+},
+{
+"track": "ip",
+"title": "SID-Coord: Coordinating Semantic IDs for ID-based Ranking in Short-Video Search",
+"authors": "Guowen Li, Yuepeng Zhang, Shunyu Zhang, Yi Zhang, Xiaoze Jiang, Yi Wang, Jingwei Zhuo"
+},
+{
+"track": "ip",
+"title": "GenRec: A Preference-Oriented Generative Framework for Large-Scale Recommendation",
+"authors": "Yanyan Zou, Junbo Qi, Lunsong Huang, Yu Li, Kewei Xu, Jiahao Gao, Binglei Zhao, Xuanhua Yang, Sulong Xu, Shengjie Li"
+},
+{
+"track": "ip",
+"title": "SECRET: SEarch query Classification with label RETrieval",
+"authors": "Anna Tigunova, Ghadir Eraisha, Ahmed Ragab"
+},
+{
+"track": "ip",
+"title": "Learning to Trust: Dynamic Utilization of Retrieval-Augmented Generation for E-commerce Search Relevance",
+"authors": "Tingqiao Xu, Shaowei Yao, Chenhe Dong, Yiming Jin, Zerui Huang, Dan Ou, Haihong Tang, Bo Zheng"
+},
+{
+"track": "ip",
+"title": "Enhancing Multi-Valued Treatment Uplift Modeling with Knowledge Sharing and RCT Data",
+"authors": "Jiaxiang Liu, Luo He, Zhenghao Zeng, Deqiang Kong, Funan Mu, Jiaming Zhang, Zilong Lu, Peng Jiang, Hongyan Liu"
+},
+{
+"track": "ip",
+"title": "Negative Data Mining for Contrastive Learning in Dense Retrieval at IKEA.com",
+"authors": "Eva Agapaki, Amritpal Singh Gill"
+},
+{
+"track": "ip",
+"title": "Preliminary Study of an Evaluation Benchmark for Vision-Language Models in the Fashion E-Commerce",
+"authors": "Ryotaro Shimizu, Sai Htaungkham, Shion Sakurai, Yuki Shimizu"
+},
+{
+"track": "ip",
+"title": "Policy-Grounded Dynamic Facet Suggestions for Job Search",
+"authors": "Dan Xu, Baofen Zheng, Qianqi Shen, Jianqiang Shen, Wenqiong Liu, Chunnan Yao, Ping Liu, Rajat Arora, Kevin Kao, Hsiang Lin, Wanjun Jiang, Yusuke Takebuchi, Jingwei Wu, Wenjing Zhang"
+},
+{
+"track": "ip",
+"title": "STAR: Staged Training with Aligned Reinforcement Learning and Multi-Faceted Distillation for Interpretable E-commerce Relevance",
+"authors": "Chenxu Wang, Jianzhi Shao, Chi Zhang, Tao Zhang"
+},
+{
+"track": "ip",
+"title": "What Gets Cited: Competitive GEO in AI Answer Engines",
+"authors": "Rahul Vishwakarma, Shushant Kumar, Ratnesh Jamidar"
+},
+{
+"track": "ip",
+"title": "From Queries to Playlists: An LLM-Driven Architecture for Semantic Music Search at Scale",
+"authors": "Rinat Mullahmetov, Fedor Buzaev, Roman Bogachev, Ilya Sedunov, Oleg Pavlovich, Kamil Mazitov, Vladimir Kravtsov, Elena Tutubalina, Daria Pugacheva, Ivan Sukharev"
+},
+{
+"track": "ip",
+"title": "A Cost-Efficient AI Copilot for High-Volume E-commerce Customer Support",
+"authors": "Aditya Jindal, Midthur Ayeshasiddiqa, Adhish Prasoon"
+},
+{
+"track": "ip",
+"title": "Generative Enhanced Modeling: A Collaborative Framework for Enhancing User Representations via Semantic ID",
+"authors": "Li Li, Wei Xu, Yu Cheng, Jianbin Lin, Can Ye"
+},
+{
+"track": "ip",
+"title": "Fast and Feasible: Permutation-based Constrained Reranking for Revenue Maximization",
+"authors": "Svetlana Shirokovskikh, Anastasiia Soboleva, Ekaterina Solodneva, Aleksandr Katrutsa, Roman Loginov, Egor Samosvat"
+},
+{
+"track": "ip",
+"title": "Efficient LLM Adaptation for Opinion Knowledge Graph Construction: Lessons from the Telecom Industry",
+"authors": "Nai-Chi Yang, Yu-Ming Hsieh, Wei-Yun Ma, Kuo-Wei Chang"
+},
+{
+"track": "ip",
+"title": "GenFacet: End-to-End Generative Faceted Search via Multi-Task Preference Alignment in E-Commerce",
+"authors": "Zhouwei Zhai, Min Yang, Jin Li"
+},
+{
+"track": "ip",
+"title": "How Trendyol Enables Trustworthy A/B Testing at E-Commerce Scale Through Integrated Statistical Methodologies",
+"authors": "Serhat Mirkan Acar, Damla H&imath;zl&imath; Sert, Kaya Tatar"
+},
+{
+"track": "ip",
+"title": "Precision at Scale: An End-to-End Graph-based Framework for Mitigating Network Interference in TikTok A/B Tests",
+"authors": "Yuhan Li, Jiayun Ni, Ao Li, Yue Wang, Chee Seng Paul You, Yongmin Hu, Runze Yu"
+},
+{
+"track": "ip",
+"title": "Bridging the Gap: An End-to-End Framework for Decoupled Alignment in Dynamic Semantic ID Generation",
+"authors": "Yu Cheng, Li Li, Jianbin Lin, Can Ye, Wei Xu"
+},
+{
+"track": "ip",
+"title": "Compact and Robust Text Embedding Models using Task-Targeted Distillation",
+"authors": "Mohammad Kalim Akram, Saba Sturua, Nastia Havriushenko, Quentin Herreros, Michael G&uuml;nther, Maximilian Werk, Han Xiao"
+},
+{
+"track": "ip",
+"title": "LiBRA: Enhancing Live-streaming Recommendation with Bigraph-based Capacity-aware Ranking Approach",
+"authors": "Youran Zhang, Xiaotong Guo, Jiayi Lu, Runze Yu, Zhuang Cai, Qinglei Wang"
+},
+{
+"track": "ip",
+"title": "RAG-Enhanced Large Language Models for Dynamic Content Expiration Prediction in Web Search",
+"authors": "Tingyu Chen, Wenkai Zhang, Li Gao, Lixin Su, Ge Chen, Dawei Yin, Daiting Shi"
+},
+{
+"track": "ip",
+"title": "A Cascaded Generative Approach for e-Commerce Recommendations",
+"authors": "Moein Hasani, Hamidreza Shahidi, Trace Levinson, Yuan Zhong, Guanghua Shu, Vinesh Gudla, Tejaswi Tenneti"
+},
+{
+"track": "ip",
+"title": "Probe-then-Plan: Environment-Aware Planning for Industrial E-commerce Search",
+"authors": "Mengxiang Chen, Zhouwei Zhai, Jin Li"
+},
+{
+"track": "ip",
+"title": "Scaling Search Relevance: Augmenting App Store Ranking with LLM-Generated Judgments",
+"authors": "Evangelia Christakopoulou, Vivekkumar Patel, Hemanth Velaga, Sandip Gaikwad"
+},
+{
+"track": "ip",
+"title": "M<sup>2</sup>GR: Generative User Interest Modeling via Multi-Granularity Multi-Objective CoT for Industrial Recommendation",
+"authors": "Yuqi Zhang, Jingwen Shi, Wen Shi, Jia Li, Zhen Chen, Jing Zhou, Dongyue Wang, Xiwei Zhao, Sulong Xu"
+},
+{
+"track": "ip",
+"title": "SAER: Scalable Assessment of E-commerce Recommendations using Large Language Models",
+"authors": "Xiang Liu, Manoj Srivatsav Regulagedda, Sapan Patel, Walter Wong"
+},
+{
+"track": "ip",
+"title": "Localization Boosting for Growth Markets: Mitigating Cross-Locale Behavioral Bias in Learning-to-Rank",
+"authors": "Suryaa Veerabathiran Seran, Ashwin Naresh Kumar, Tracy King, Jing Zheng"
+},
+{
+"track": "ip",
+"title": "Improving Dating Outcomes by Predicting for Conversations at Hinge",
+"authors": "Frankie Lu, Dan Turkel, Sihan Chen, Behrooz Afghahi"
+},
+{
+"track": "ip",
+"title": "SOLARIS:Speculative Offloading of Latent-based Representation for Inference Scaling",
+"authors": "Zikun Liu, Liang Luo, Qianru Li, Zhengyu Zhang, Wei Ling, Jingyi Shen, Zeliang Chen, Yaning Huang, Jingxian Huang, Abdallah Aboelela, Chonglin Sun, Feifan Gu, Fenggang Wu, Hang Qu, Huayu Li, Jill Pan, Kaidi Pei, Laming Chen, Longhao Jin, Qin Huang, Tongyi Tang, Varna Puvvada, Wenlin Chen, Xiaohan Wei, Xu Cao, Yantao Yao, Yuan Jin, Yunchen Pu, Yuxin Chen, Zijian Shen, Zhengkai Zhang, Dong Liang, Ellie Wen"
+},
+{
+"track": "ip",
+"title": "SkillForge: Forging Domain-Specific, Self-Evolving Agent Skills in Cloud Technical Support",
+"authors": "Xingyan Liu, Xiyue Luo, Linyu Li, Ganghong Huang, Jianfeng Liu, Honglin Qiao"
+},
+{
+"track": "ip",
+"title": "Don't Contrast the Impossible: Region-Constrained Batching for Contrastive User Modeling on a Local Community Platform",
+"authors": "Seungho Han, Byeongchang Kim, Dong Jin Yu"
+},
+{
+"track": "ip",
+"title": "TRACE: Term-level Reasoning And Chain-of-thought Enhanced distillation for E-commerce Multi-modal Relevance Learning",
+"authors": "Chenxu Wang, Chi Zhang, Fangyi Liang, Jianzhi Shao, Manyi Wang, Tao Zhang"
+},
+{
+"track": "ip",
+"title": "Request-Only Optimization for Recommendation Systems",
+"authors": "Liang Guo, Wei Li, Lucy Liao, Huihui Cheng, Rui Zhang, Yu Shi, Yueming Wang, Yanzun Huang, Keke Zhai, Pengchao Wang, Timothy Shi, Xuan Cao, Shengzhi Wang, Renqin Cai, Zhaojie Gong, Omkar Vichare, Rui Jian, Leon Gao, Shiyan Deng, Xingyu Liu, Xiong Zhang, Fu Li, Wenlei Xie, Bin Wen, Rui Li, Lu Fang, Xing Liu, Jiaqi Zhai"
+},
+{
+"track": "ip",
+"title": "Effective Offline LLM and DNN based Matching, Filtering and Ranking for Search Ads Retrieval in E-Commerce",
+"authors": "Shuping Ji, Marco Jw Kang, Jianguo Yao"
+},
+{
+"track": "ip",
+"title": "Agentic Multi-Source Grounding for Enhanced Query Intent Understanding: A DoorDash Case Study",
+"authors": "Emmanuel Aboah Boateng, Kyle MacDonald, Akshad Viswanathan, Sudeep Das"
+},
+{
+"track": "ip",
+"title": "Item-Targeting with Keyword Enhancement: A Hybrid Approach to Ads Targeting",
+"authors": "Hua Zou, Dipanwita Saha, Ning Chen, Chen Yang, Xinxin Shu, Abraham Bagherjeiran"
+},
+{
+"track": "ip",
+"title": "COMET: Compatibility Oriented Multi-modal Embedding Transformer",
+"authors": "Dween Rabius Sanny, Prateek Sircar, Deepak Gupta"
+},
+{
+"track": "ip",
+"title": "Scaling and Stabilizing Large-Scale Embedding-Based Retrieval",
+"authors": "Zhen Yang, Juexin Lin, Hongwei Shang, Kaihao Li, Feng Liu, Satya Chembolu, Xunfan Cai, Xinyi Liu, Cun Mu, Tony Lee, Ciya Liao"
+},
+{
+"track": "ip",
+"title": "SnapTrend: LLM-Enhanced Topical Trend Detection at Snapchat",
+"authors": "Hangqi Zhao, Jay Li, Abhiruchi Bhattacharya, Cong Ni, Jason Yeung, Jinchao Ye, Kai Yang, Akshat Malu, Manish Malik"
+},
+{
+"track": "ip",
+"title": "User Activity Modeling under Inflated Distribution",
+"authors": "Xiang Li, Zhao-Yu Zhang, Chunyuan Zheng, Qingying Chen, Huiyou Jiang, Haoxuan Li, Zhouchen Lin"
+},
+{
+"track": "ip",
+"title": "Towards Efficient and Generalizable Retrieval: Adaptive Semantic Quantization and Residual Knowledge Transfer",
+"authors": "Huimu Wang, Xingzhi Yao, Yiming Qiu, Qinghong Zhang, Haotian Wang, Yufan Cui, Songlin Wang, Sulong Xu, Mingming Li"
+},
+{
+"track": "ip",
+"title": "Query-Attention Dual-Stream Framework with Cross-Category Transfer for Efficient Fine-Grained Interest Pre-Ranking",
+"authors": "Huimu Wang, Xujun Liu, Yiming Qiu, Zhenlin He, Enqiang Xu, Yihao Wang, Jinyuan Zhao, Guangtao Nie, Songlin Wang, Mingming Li"
+},
+{
+"track": "ip",
+"title": "Bridging the Gap: Generative Retrieval via Query-to-Multi-Span Framework for Effective E-commerce Search",
+"authors": "Huimu Wang, Yiming Qiu, Xingzhi Yao, Guangtao Nie, Zuxu Chen, Zhenlin He, Songlin Wang, Guoyu Tang, Sulong Xu, Jingwei Zhuo, Mingming Li"
+},
+{
+"track": "ip",
+"title": "PGSF: Profile-Guided Semantic Fusion for Decoupled Industrial Pre-Ranking",
+"authors": "Chuike Sun, Nan Xu, Xing Fang, Yang Huang, Jing Wang, Junzhou Chen"
+},
+{
+"track": "ip",
+"title": "Joint Optimization of Relevance and Engagement in Multi-Task Ranking for E-Commerce with Efficient LLM Supervision",
+"authors": "Luming Chen, Jiaqi Xi, Raghav Saboo, Martin Wang, Sudeep Das"
+},
+{
+"track": "ip",
+"title": "Next Interest Flow: A Generative Pre-training Paradigm for Recommender Systems by Modeling All-domain Movelines",
+"authors": "Chen Gao, Zixin Zhao, Lv Shao, Tong Liu"
+},
+{
+"track": "ip",
+"title": "Bridging Passive and Active: Enhancing Conversation Starter Recommendation via Active Expression Modeling",
+"authors": "Yiqing Wu, Haoming Li, Guanyu Jiang, Jiahao Liang, Yongchun Zhu, Jingwu Chen, Feng Zhang"
+},
+{
+"track": "ip",
+"title": "All the News That Fits in Bits: Learned Rotation-Aware Binary Projections for Efficient News Retrieval at NDTV",
+"authors": "Ritwick Ghosh"
+},
+{
+"track": "ip",
+"title": "From Time and Place to Preference: LLM-Driven Geo-Temporal Context in Recommendations",
+"authors": "Yejin Kim, Shaghayegh Agah, Neeraj Sharma, Mayur Nankani, Maria Peifer, Feifei Peng, H. Howie Huang, Sardar Hamidian"
+},
+{
+"track": "ip",
+"title": "Financial Transaction Retrieval and Contextual Evidence for Knowledge-Grounded Reasoning",
+"authors": "Artem Sakhno, Daniil Tomilov, Yuliana Shakhvalieva, Inessa Fedorova, Daria Ruzanova, Omar Zoloev, Andrey Savchenko, Maksim Makarenko"
+},
+{
+"track": "ip",
+"title": "Population-Guided Intent-Aware Query Rewriting for Web Search",
+"authors": "Yuanzhao Guo, Shuai Zhang, Anqi Li, Jiaming Zhang, Wei Li, Shihao Liu, Daiting Shi, Yuan Tian"
+},
+{
+"track": "ip",
+"title": "As It Was: Aligning LLM Search Evaluation with Historical User Preferences",
+"authors": "Ali Vardasbi, Gustavo Penha, Enrico Palumbo, Claudia Hauff, Hugues Bouchard, Mounia Lalmas"
+},
+{
+"track": "ip",
+"title": "OCP: Orthogonal Constrained Projection for Sparse Scaling in Industrial Commodity Recommendation",
+"authors": "Chen Sun, Beilin Xu, Boheng Tan, Yaqiang Zang, Pinghua Gong, Jiacheng Wang, Yuefeng Sun, Rite Bo, Ying He"
+},
+{
+"track": "ip",
+"title": "Policy-Guided RAG: Enforcing Verbatim and Controlled Synthesis",
+"authors": "Mina Naghash Asadi, Leila Tavakoli, Mustafa Bilgrami"
+},
+{
+"track": "ip",
+"title": "Learning to Summarize for Search Relevance with Reinforcement Learning",
+"authors": "Nitin Yadav, Changsung Kang, Hongwei Shang"
+},
+{
+"track": "ip",
+"title": "MedNQS: Medical State-Aware Dual-Stage Next-Turn Question Suggestion for Online Medical Consultations",
+"authors": "Yue He, Dongsheng Bi, Minghui Yang, Jian Wang, Jinjie Gu, Junwei Liu"
+},
+{
+"track": "ip",
+"title": "Fast and Faithful: Real-Time Verification for Long-Document Retrieval-Augmented Generation Systems",
+"authors": "Xunzhuo Liu, Bowei He, Xue Liu, Haichen Zhang, Huamin Chen"
+},
+{
+"track": "ip",
+"title": "From Doxa to Logos in Scientific Peer Review",
+"authors": "Negar Arabzadeh, Sajad Ebrahimi, Alireza Daqiq, Soroush Sadeghian, Seyed Mohammad Hosseini, Hai Son Le, Mahdi Bashari, Ebrahim Bagheri"
+},
+{
+"track": "ip",
+"title": "Gated Bidirectional Linear Attention for Generative Retrieval",
+"authors": "Artem Matveev, Vladislav Tytskiy, Sergei Makeev, Sergei Liamaev"
+},
+{
+"track": "ip",
+"title": "DIVER: Unlocking Diversity in Ad Headline Generation with Large Language Models",
+"authors": "Chang Wang, Siyu Yan, Depeng Yuan, Yuqi Chen, Yanhua Huang, Yuanhang Zheng, Shuhao Li, Yinqi Zhang, Kedi Chen, Mingrui Zhu, Ruiwen Xu"
+},
+{
+"track": "ip",
+"title": "Item Price Understanding via Empirical Bayes with Application in Product Search Ranking",
+"authors": "Ankush Israney, Xinyi Liu, Niral Kapadia, Cun Mu"
+},
+{
+"track": "ip",
+"title": "LLM-Informed Bayesian Content Exploration in Ultra-Recency Recommendation",
+"authors": "Qing Feng, Ivan Ji, Ellen Hua, Shujian Bu"
+},
+{
+"track": "ip",
+"title": "BERT-Based Cross-Encoder for Large-Scale Engagement Prediction and Re-ranking in Walmart Search Engine",
+"authors": "Shuyi Chen, Philip Fu, Ajit Puthenputhussery, Changsung Kang, Ming Sun, Cun Mu, Sachin Yadav, Hongwei Shang"
+},
+{
+"track": "ip",
+"title": "Beyond Semantic Similarity: Explicit Intent Modeling for Query-Product Matching",
+"authors": "Amanuel Alambo, Sathappan Muthiah, Diego Sierra, Zhenzhong Zhang, Atiq Islam, Alex Cozzi"
+},
+{
+"track": "ip",
+"title": "From Unstructured to Structured: LLM-Guided Attribute Graphs for Entity Search and Ranking",
+"authors": "Yilun Zhu, Nikhita Vedula, Shervin Malmasi"
+},
+{
+"track": "ip",
+"title": "Agentic Query Reformulation for Contextualized Hyper-Personalized Product Search",
+"authors": "Raghav Gaggar, Sean D Rosario, Daniel Varivoda, Shahriar Golchin, Jayant Sachdev, Ali Lafzi, Siddharth Singh, Jason Cho, Yog Domlur, Swati Kirti, Chittaranjan Tripathy"
+},
+{
+"track": "ip",
+"title": "Beyond Item IDs: Scaling Short-Form-Video Recommendation via Semantic-Native Long Sequence Modeling",
+"authors": "Ruixiao Sun, Diego Uribe, Zhimeng Jiang, Yuanzhen Lin, Jiarui Wang, Yuening Li, Danfeng Guo, Zhizhong Chen, Chuan He, Liang Liu"
+},
+{
+"track": "ip",
+"title": "CASE: Cadence-Aware Set Encoding for Large-Scale Next Basket Repurchase Recommendation",
+"authors": "Yanan Cao, Ashish Ranjan, Sinduja Subramaniam, Evren Korpeoglu, Kaushiki Nag, Kannan Achan"
+},
+{
+"track": "ip",
+"title": "Meituan Merchant Business Diagnosis via Policy-Guided Dual-Process User Simulation",
+"authors": "Ziyang Chen, Renbing Chen, Daowei Li, Jinzhi Liao, Jiashen Sun, Ke Zeng, Xiang Zhao"
+},
+{
+"track": "ip",
+"title": "Scalable Multi-vector Retrieval for Policy Enforcement on E-commerce Marketplaces",
+"authors": "Akshit Sarpal, Srinivas Kotamraju, Raviteja Uppalapati"
+},
+{
+"track": "ip",
+"title": "Pin-SCALE: Semantic Cascading and Alignment Learning for Engagement-Aware IDs in Cold-Start Recommendations",
+"authors": "Jiaxing Qu, Junpeng Hou, Yijie Ding, Jaewon Yang, Olafur Gudmundsson, Sai Xiao, Huizhong Duan"
+},
+{
+"track": "ip",
+"title": "CSMAD: Hallucination Detection via Multi-Agent Debate with NLI-Verified Contradictory Statements",
+"authors": "Swapnil Gupta, Akshay Verma, Khushi Gupta, Prateek Sircar, Deepak Gupta"
+},
+{
+"track": "ip",
+"title": "KARMA: Knowledge-Action Regularized Multimodal Alignment for Personalized Search at Taobao",
+"authors": "Zhi Sun, Wenming Zhang, Yi Wei, Liren Yu, Zhixuan Zhang, Dan Ou, Haihong Tang"
+},
+{
+"track": "ip",
+"title": "ReST: A Plug-and-Play Spatially-Constrained Representation Enhancement Framework for Local-Life Recommendation",
+"authors": "Hao Jiang, Long Zhang, Guoquan Wang, Sheng Yu, Yang Zeng, Wencong Zeng, Fei Pan, Peng Jiang, Guorui Zhou"
+},
+{
+"track": "ip",
+"title": "Beyond Fluency: Toward Reliable Trajectories in Agentic IR",
+"authors": "Anushree Sinha, Abhishek Dharmaratnakar, Debanshu Das, Srivaths Ranganathan"
+},
+{
+"track": "ip",
+"title": "RAD-DPO: Robust Adaptive Denoising Direct Preference Optimization for Generative Retrieval in E-commerce",
+"authors": "Zhiguo Chen, Guohao Sun, Yiming Qiu, Xingzhi Yao, Mingming Li, Huimu Wang, Yangqi Zhang, Songlin Wang, Sulong Xu"
+},
+{
+"track": "ip",
+"title": "Constraint Persistence in Conversational Product Search",
+"authors": "Saran Kumar Krishnasamy, Inez Wihardjo"
+},
+{
+"track": "ip",
+"title": "Unifying User Satisfaction and Creator Incentive: A Constrained Optimization Framework for Short-Video Recommendation",
+"authors": "Xiaoru Qu, Dingyi Zhang, Zhangxi Yan, Peng Zhang, Hu Liu, Yang Zou, Jian Liang, Kaiqiao Zhan"
+},
+{
+"track": "ip",
+"title": "LLM Agents Factory: Retrieval of Domain-Specific LLM Agents",
+"authors": "Vitalii Belov, Artyom Sosedka, Andrey Sakhovskiy, Elizaveta Kovtun, Artyom Boyarskikh, Semen Budennyy"
+},
+{
+"track": "ip",
+"title": "Code-Based English Models Reveal Surprising Performance on Chinese QA Pair Extraction Task",
+"authors": "Jiajun Yu, Linghan Zheng, Hui Liu, Jiayuan Dong, Yue Shen, Zhiwei Liu, Yaozhen Liang, Yong Li, Haishuai Wang"
+},
+{
+"track": "ip",
+"title": "RAPO: Reason-Aware Preference Optimization for Factual Table Question Answering over Structured Data",
+"authors": "Phani Ram Sayapaneni, Musen Wen, Sunil Goda"
+},
+{
+"track": "ip",
+"title": "Enhancing Enterprise Assistant Responses with Rich Multimodal Artifacts from Product Documentation",
+"authors": "Sohan Patnaik, Sai Sree Harsha, Kowndinya Renduchintala, Milan Aggarwal, Sumit Bhatia, Yunyao Li"
+},
+{
+"track": "ip",
+"title": "Efficient Multi-Cohort Inference for Long-Term Effects and Lifetime Value in A/B Testing with User Learning",
+"authors": "Dario Simionato, Andrea Tonon, Mingxue Wang, Weiguo Wang, Tong Gui, Xiaoyue Li"
+},
+{
+"track": "ip",
+"title": "BEATS: Bootstrapping E-commerce Attribute Taxonomies for Search through Iterative Human-AI Collaboration",
+"authors": "Yung-Yu Shih, Shang-Yu Su, Tzu-I Ho, Dongzhe Wang, Yun-Nung Chen"
+},
+{
+"track": "lre",
+"title": "Retrieval for User-Centered Translation: Lessons from RAG-based Tools for Low-Resource Domains",
+"authors": "Raphael Merx, Ekaterina Vylomova"
+},
+{
+"track": "lre",
+"title": "Toward a Telugu Question Answering Dataset for Agricultural IR to Serve Marginal Farmers in Drought-Prone Rayalaseema: A Gap Analysis and Roadmap",
+"authors": "Piyush Joshi, Priyansh Singhal"
+},
+{
+"track": "lre",
+"title": "Morphology-Aware Retrieval for Low-Resource Environments: Advancing Information Retrieval for Shona Language.",
+"authors": "Ruvimbo M. Munetsi, Tendai Mukande, Noel E. O Connor"
+},
+{
+"track": "lre",
+"title": "Graph-Enhanced Sentence Retrieval for Multi-Document Summarization in Low-Resource Languages",
+"authors": "Xuan-Hung Le, Thi Toan Do, Hoang-Quynh Le"
+},
+{
+"track": "lre",
+"title": "Detectability and Evaluation Risks of LLM-Generated Answers in Low-Resource Swahili Agricultural Information Retrieval",
+"authors": "Theofrida Maginga, Farian Ishengoma"
+},
+{
+"track": "lre",
+"title": "Building Foundations for Information Retrieval in Extremely Low-Resource Ethnic Languages: Evidence from Tanzania",
+"authors": "Joseph P Telemala, Onesmo S. Nyinondi, Neema N Lyimo, Baraka W. Nyamtiga, Farian S. Ishengoma, Wema L. Msigwa"
+},
+{
+"track": "lre",
+"title": "ViCSR: A Large-scale Benchmark and Lightweight Two-Stage Framework for Vietnamese Case-to-Statute Retrieval",
+"authors": "Minh-Hien Nguyen, Khanh Huyen Nguyen, Tan-Minh Nguyen, Hoang-Quynh Le, Thi-Hai-Yen Vuong"
+},
+{
+"track": "lre",
+"title": "Offline-First Information Retrieval for Curriculum-Aligned STEM Resources in Low-Resource Namibian Schools",
+"authors": "Josephina Muntuumo, Wilbard Lazarus, Naftali Indongo"
+},
+{
+"track": "lre",
+"title": "Speak Beyond English: Multilingual Prompts Improve Query Classification in Small Language Models",
+"authors": "Pratyay Banerjee, Panthadeep Bhattacharjee, Angshuman Jana"
+},
+{
+"track": "lre",
+"title": "Bridging the Language Gap in Text-to-SQL: Adapting LLMs for Chichewa in a Low-Resource Setting",
+"authors": "John Eze, Dunstan Matekenya, Evance Mathewe"
+},
+{
+"track": "lre",
+"title": "AfriLLMQuant: A Benchmark Evaluation for Quantized African LLMs",
+"authors": "Theophilus Owiti"
+},
+{
+"track": "lre",
+"title": "From Translation to Retrieval: Evaluating LLM-Based Information Retrieval for Hausa and Fongbe",
+"authors": "Mahounan Pericles Adjovi, Prasenjit Mitra, Roald Eiselen"
+},
+{
+"track": "lre",
+"title": "Improving Amharic Information Retrieval with Translative and Multi-Agent Debate Retrieval Augmented Generation",
+"authors": "Abel Jotie, Prasenjit Mitra"
+},
+{
+"track": "lre",
+"title": "Towards Building a Standard Benchmark for Low-Resource Nepali Information Retrieval",
+"authors": "Praveen Acharya, Bal Krishna Bal"
+},
+{
+"track": "lre",
+"title": "Local Information Access in Marathi: Evaluating LLM-Native Web Retrieval in a Low-Resource Environment",
+"authors": "Sahil Kale"
+},
+{
+"track": "dc",
+"title": "Towards Evidence-Aware Retrieval and Verification for Scientific Fact-Checking",
+"authors": "Xingyu Deng"
+},
+{
+"track": "dc",
+"title": "Towards Structurally Robust Cross-Device Federated Recommendation",
+"authors": "Aymen Rayane Khouas"
+},
+{
+"track": "dc",
+"title": "User Search Behavior and Knowledge Effects in Hybrid Search Environment",
+"authors": "Jiaman He"
+},
+{
+"track": "dc",
+"title": "Faithful LLM-Assisted Question Answering for Technical and Academic Search",
+"authors": "Juan Luis Filgueiras"
+},
+{
+"track": "dc",
+"title": "How Should Multimodal Information Be Chunked for Complex Question Answering?",
+"authors": "Kangheng Liang"
+},
+{
+"track": "dc",
+"title": "Efficient Continual Adaptation of Generative Retrieval Systems over Dynamic Corpora",
+"authors": "Tuan-Luc Huynh"
+},
+{
+"track": "dc",
+"title": "Topology-Conditioned Weak Supervision for Scientific Retrieval",
+"authors": "Huanwei Xu"
+},
+{
+"track": "dc",
+"title": "Evaluating Proactivity in Conversational Search through Anticipatory Retrieval",
+"authors": "Mouly Dewan"
+},
+{
+"track": "dc",
+"title": "Characterising the Effects of Social Conformity on Information Seeking in Mixed Human-AI Environments",
+"authors": "Nethmi Wijesinghe"
+},
+{
+"track": "dc",
+"title": "LLMs as Search Engine Components and Users: Infrastructural Adaptations to a Dual Transformation",
+"authors": "Francesca Pezzuti"
+},
+{
+"track": "dc",
+"title": "Adaptive Personalisation for Effective Conversational Search Systems",
+"authors": "Shen Dong"
+},
+{
+"track": "dc",
+"title": "From Lab to Reality: An Eye-tracking Study of How Users are Influenced to Search in the Era of GenAI",
+"authors": "Sara Allawati"
+}
+]

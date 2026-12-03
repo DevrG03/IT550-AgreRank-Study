@@ -1,0 +1,12 @@
+# Top-level deps (exact versions: requirements.lock). Python 3.12, JDK 25 (Temurin).
+pyserini==2.4.0   # 2.x needs Python >= 3.12; 1.6.0 has dead topic/qrels URLs (anserini-tools moved)
+faiss-cpu
+torch
+sentence-transformers
+ir_measures
+ir_datasets
+pandas
+scipy
+pyyaml
+pytest
+rank_bm25

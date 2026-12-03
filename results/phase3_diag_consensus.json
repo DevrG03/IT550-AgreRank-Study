@@ -1,0 +1,106 @@
+{
+ "released": {
+  "queries": 41,
+  "relevant": 56,
+  "types": {
+   "single_chunk": 25,
+   "multi_chunk": 16
+  }
+ },
+ "chunks_250": {
+  "n": 1249,
+  "relevant_ids_found": 56
+ },
+ "chunks_500": {
+  "n": 705,
+  "relevant_ids_found": 30
+ },
+ "chunking_used": 250,
+ "as_released": {
+  "n_queries": 41,
+  "n_relevant": 57,
+  "pool_mean": null,
+  "buckets": {
+   "both_high": [
+    53,
+    93.0
+   ],
+   "sparse_only": [
+    2,
+    3.5
+   ],
+   "dense_only": [
+    2,
+    3.5
+   ]
+  },
+  "both_high_size_mean": 69.63414634146342,
+  "both_high_precision": 0.019793196624791114,
+  "dense_top_m_precision_size_matched": 0.01907996585285578,
+  "share_of_named_papers_chunks_in_both_high": 0.6174020226933319,
+  "relevant_dense_rank_median": 6.0,
+  "relevant_in_dense_top20pct_of_corpus": 1.0
+ },
+ "no_title": {
+  "n_queries": 41,
+  "n_relevant": 57,
+  "pool_mean": null,
+  "buckets": {
+   "sparse_only": [
+    6,
+    10.5
+   ],
+   "both_high": [
+    43,
+    75.4
+   ],
+   "not_retrieved": [
+    2,
+    3.5
+   ],
+   "both_low": [
+    3,
+    5.3
+   ],
+   "dense_only": [
+    3,
+    5.3
+   ]
+  },
+  "both_high_size_mean": 45.63414634146341,
+  "both_high_precision": 0.020336800904522133,
+  "dense_top_m_precision_size_matched": 0.01979115285234098,
+  "share_of_named_papers_chunks_in_both_high": 0.29341594254935965,
+  "relevant_dense_rank_median": 10.0,
+  "relevant_in_dense_top20pct_of_corpus": 0.8245614035087719
+ },
+ "pool100": {
+  "n_queries": 41,
+  "n_relevant": 57,
+  "pool_mean": null,
+  "buckets": {
+   "both_high": [
+    45,
+    78.9
+   ],
+   "both_low": [
+    4,
+    7.0
+   ],
+   "sparse_only": [
+    7,
+    12.3
+   ],
+   "dense_only": [
+    1,
+    1.8
+   ]
+  },
+  "both_high_size_mean": 16.073170731707318,
+  "both_high_precision": 0.07321620340155974,
+  "dense_top_m_precision_size_matched": 0.06631215575145756,
+  "share_of_named_papers_chunks_in_both_high": 0.26463333344879536,
+  "relevant_dense_rank_median": 6.0,
+  "relevant_in_dense_top20pct_of_corpus": 1.0
+ }
+}

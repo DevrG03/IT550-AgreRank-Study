@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When Two Search Engines Agree</title>
+<style>
+  @page { size: A4; margin: 11mm 15mm; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif; color: #1F2933; font-size: 10.3pt; line-height: 1.38; margin: 0; background: #fff; }
+  h1 { font-family: "Iowan Old Style", Georgia, serif; color: #1E3A5F; font-size: 21pt; margin: 0 0 2pt; line-height: 1.15; }
+  .sub { color: #4B5563; font-size: 11pt; margin-bottom: 5pt; }
+  .meta { color: #6B7280; font-size: 8.8pt; margin-bottom: 10pt; border-bottom: 0.75pt solid #D5DAE1; padding-bottom: 7pt; }
+  h2 { color: #1E3A5F; font-size: 11.5pt; margin: 8pt 0 2pt; }
+  p { margin: 0 0 5pt; }
+  ul { margin: 0 0 5pt; padding-left: 15pt; } li { margin-bottom: 2pt; }
+  .box { background: #F2F4F7; border-radius: 5pt; padding: 7pt 10pt; margin: 6pt 0 4pt; }
+  .two { display: flex; gap: 10pt; } .two > div { flex: 1; }
+  table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.3; margin-top: 3pt; }
+  th, td { border: 0.75pt solid #D5DAE1; padding: 2pt 5pt; text-align: left; vertical-align: top; }
+  th { background: #F2F4F7; color: #1E3A5F; }
+  .foot { color: #6B7280; font-size: 7.8pt; margin-top: 5pt; border-top: 0.75pt solid #D5DAE1; padding-top: 5pt; }
+  b.n { color: #1E3A5F; }
+</style>
+</head>
+<body>
+
+<h1>When Two Search Engines Agree</h1>
+<div class="sub">Making search smarter by trusting only what two different search methods agree on</div>
+<div class="meta">IT550 Information Retrieval · Course project pitch · Instructor: Prof. Sandip Modha</div>
+
+<h2>The problem</h2>
+<p>A common trick to improve search is to <b>look at the top results, pick useful words from them, and search again</b>
+with a richer query. It usually helps. But if some of those top results are wrong, the new words pull the search
+<b>off-topic</b>, and the results get worse instead of better.</p>
+
+<h2>The idea</h2>
+<p>Search systems often use two methods side by side: one matches the <b>exact words</b>, the other the <b>meaning</b>. They make different mistakes, so a document that <b>both</b> put near the top is very likely to be useful.</p>
+
+<svg width="100%" height="70" viewBox="0 0 640 70" font-family="Avenir Next, Helvetica, Arial" font-size="10.5">
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#6B7280"/></marker></defs>
+  <rect x="2" y="8" width="180" height="58" rx="6" fill="#F2F4F7" stroke="#D5DAE1"/>
+  <text x="92" y="30" text-anchor="middle" font-weight="700" fill="#1E3A5F">1. Search twice</text>
+  <text x="92" y="46" text-anchor="middle" fill="#1F2933">by exact words and</text>
+  <text x="92" y="59" text-anchor="middle" fill="#1F2933">by meaning</text>
+  <line x1="186" y1="37" x2="226" y2="37" stroke="#6B7280" stroke-width="1.3" marker-end="url(#a)"/>
+  <rect x="230" y="8" width="180" height="58" rx="6" fill="#E6ECF3" stroke="#1E3A5F"/>
+  <text x="320" y="30" text-anchor="middle" font-weight="700" fill="#1E3A5F">2. Keep what both agree on</text>
+  <text x="320" y="46" text-anchor="middle" fill="#1F2933">documents both put</text>
+  <text x="320" y="59" text-anchor="middle" fill="#1F2933">near the top</text>
+  <line x1="414" y1="37" x2="454" y2="37" stroke="#6B7280" stroke-width="1.3" marker-end="url(#a)"/>
+  <rect x="458" y="8" width="180" height="58" rx="6" fill="#F2F4F7" stroke="#D5DAE1"/>
+  <text x="548" y="30" text-anchor="middle" font-weight="700" fill="#1E3A5F">3. Search again</text>
+  <text x="548" y="46" text-anchor="middle" fill="#1F2933">with useful words learned</text>
+  <text x="548" y="59" text-anchor="middle" fill="#1F2933">only from those documents</text>
+</svg>
+
+<h2>What the paper did, and what we will do</h2>
+<p>Base paper: Subedi and Shen, SIGIR 2026 (the top conference on search). It showed that agreed documents are reliable. We build on it:</p>
+<table class="cmp">
+<tr><th style="width:19%"></th><th style="width:40%">What the paper did</th><th>What we will do</th></tr>
+<tr><td><b>Where agreement is used</b></td><td>Only to improve the meaning-based search</td><td><b>Both</b> searches: by exact words and by meaning</td></tr>
+<tr><td><b>How much to trust it</b></td><td>One fixed setting for every question</td><td><b>Adjusted for each question:</b> trust it more when the two methods agree a lot, less when they disagree</td></tr>
+<tr><td><b>Data tested on</b></td><td>Web search only, plus a small collection the authors built</td><td>Web search <b>plus seven other areas</b>: COVID research, medicine, science, finance, arguments, citations</td></tr>
+<tr><td><b>Compared against</b></td><td>3 simple methods (with and without re-sorting); its exact-word search scored about half the usual published result</td><td><b>About 10 methods</b>, including classic "search again" methods and the paper's own, checked against published results</td></tr>
+<tr><td><b>Failures</b></td><td>One failure example and a count of questions that got worse</td><td>Measures <b>where and why it fails</b> across all collections and question types</td></tr>
+<tr><td><b>Tools</b></td><td>A paid commercial service for meaning-based search</td><td><b>Free, open-source tools only</b></td></tr>
+</table>
+
+<h2>How we will test it</h2>
+<div class="two">
+<div>
+<p><b>Data</b> (free, standard, with answers marked by people):</p>
+<ul>
+  <li><b>Web search:</b> 8.8 million web passages with real search questions (TREC 2019 and 2020)</li>
+  <li><b>Seven other areas:</b> COVID research, medicine, science, finance, arguments, citations (the BEIR collection)</li>
+</ul>
+</div>
+<div>
+<table>
+<tr><th>Score</th><th>What it tells us</th></tr>
+<tr><td><b>nDCG@10</b> (main)</td><td>How good the top 10 results are</td></tr>
+<tr><td><b>MRR</b></td><td>How soon the first good result appears</td></tr>
+<tr><td><b>MAP</b></td><td>How well good results sit above bad ones overall</td></tr>
+<tr><td><b>Recall</b></td><td>How many of all the good documents we find</td></tr>
+<tr><td><b>Wins vs losses</b></td><td>How many questions got better vs worse</td></tr>
+</table>
+</div>
+</div>
+
+<p style="margin-top:6pt"><b>Doable:</b> word-matching search runs on a laptop; meaning-matching search runs on a free online graphics card (Kaggle) in a few hours. No paid services.</p>
+
+<div class="foot">Base paper: N. Subedi and C. Shen, "Consensus-Anchored Expansion for Noise-Resilient Re-ranking," SIGIR 2026, doi:10.1145/3805712.3809634.</div>
+
+</body>
+</html>

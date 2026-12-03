@@ -1,0 +1,562 @@
+%% IT550 Information Retrieval — course project report (IEEE two-column conference format).
+%% Build (from this folder): pdflatex report && bibtex report && pdflatex report && pdflatex report
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{cite}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newcommand{\sig}{$^\dagger$}
+
+%% ---- edit these two lines before submitting ----
+\newcommand{\teammembers}{Devrajsinh Gohil}
+\newcommand{\repourl}{https://github.com/Devrajsinh-Gohil/IT550-AgreRank-Study}
+%% -----------------------------------------------
+
+\begin{document}
+
+\title{Does Agreement Between Search Engines Help?\\ Reproducing AgreRank and Calibrating Rerankers Without Relevance Labels}
+
+\author{\IEEEauthorblockN{\teammembers}
+\IEEEauthorblockA{IT550 Information Retrieval --- Course Project Report\\
+Instructor: Prof.\ Sandip Modha, Dhirubhai Ambani University (DAU)\\
+Code: \url{\repourl}}}
+
+\maketitle
+
+\begin{abstract}
+Modern search pipelines combine a keyword retriever (BM25), an embedding (dense) retriever and a neural reranker. AgreRank (SIGIR 2026) claims that documents ranked highly by \emph{both} retrievers are reliable ``anchors'' for query expansion, and reports 3--6\% nDCG@10 gains on TREC Deep Learning 2021/22. Our project had three parts. \textbf{(1) Reproduction.} We re-implemented AgreRank with open models and evaluated it on TREC DL 2019--2022 and seven BEIR collections (11 collections in total), with nDCG@10, MRR@10, recall and MAP and paired significance tests. The headline effectiveness is reachable, but the gains are not caused by agreement: they disappear once BM25 is run at its standard strength and the baselines receive the same score blend (0 of 21 encoder--topic pools significant). \textbf{(2) Our proposed extension.} Our approved proposal used agreement as a signal for pseudo-relevance feedback (which documents to feed back and how strongly). We tested this with RM3, Rocchio, cross-encoder-verified feedback, modern rerankers and an LLM cascade; agreement predicts query difficulty (Kendall $\tau$ 0.27, better than NQC) but none of these uses improves rankings. A bottleneck analysis explains why: the decisions were made per query, and label-free per-query predictors are too weak. \textbf{(3) A new method that works.} We moved the decision to the \emph{collection} level: an LLM writes synthetic queries for each corpus, and the reranker, rerank depth and fusion weight are chosen on these queries, without any relevance labels. Over eight test collections this reaches a mean nDCG@10 of 0.565 (MRR@10 0.670), against 0.513 for dense retrieval, 0.498 for the usual protocol of tuning on DL19 with labels, and 0.569 for an oracle that tunes on the test labels. It picks the right reranker for each domain (e.g.\ +0.277 on ArguAna over the DL19-tuned setting), and matches a strong fixed pipeline that we had chosen with hindsight.
+\end{abstract}
+
+\begin{IEEEkeywords}
+hybrid retrieval, pseudo-relevance feedback, reranking, reproducibility, synthetic queries, query performance prediction
+\end{IEEEkeywords}
+
+%% =====================================================================================================
+\section{Introduction}
+\label{sec:intro}
+
+A search engine receives a short query and must return, out of millions of documents, the few that answer it. Two families of retrievers dominate practice. \emph{Sparse} or keyword retrievers such as BM25~\cite{robertson2009bm25} score documents by the query words they contain. \emph{Dense} retrievers encode the query and every document as vectors with a neural network and return the nearest vectors~\cite{xiao2023cpack}; they find documents that use different words for the same idea. The two make different mistakes, so production systems usually run both (``hybrid retrieval'') and then re-order the top candidates with a slower but more accurate \emph{reranker}, typically a cross-encoder that reads the query and a document together~\cite{nogueira2019monobert}.
+
+A classic way to improve a query is \emph{pseudo-relevance feedback} (PRF): assume that the top results are relevant, take information from them (words for BM25, vectors for dense retrieval) and search again with the enriched query~\cite{rocchio1971relevance,lavrenko2001relevance}. PRF helps on average but is fragile: if the top results are wrong, the new query drifts away from what the user wanted.
+
+\paragraph{The base paper.} AgreRank~\cite{subedi2026agrerank} proposes to make feedback safer by \emph{agreement}: a document that both BM25 and the dense retriever rank highly is very likely relevant, so only such ``consensus'' documents are used to expand the dense query. A gate and a small cross-encoder then produce the final ranking. The paper reports nDCG@10 gains of 3.4--5.8\% on TREC DL 2021/22 and claims robustness to noise and to the choice of encoder.
+
+\paragraph{Our project.} Following the instructor's guidance that the project must be a measurable retrieval study and must go beyond reproduction, we set three goals:
+\begin{enumerate}
+\item \textbf{Reproduce} AgreRank with open components and test its six claims (C1--C6, Section~\ref{sec:agrerank}) on more collections than the paper and against fair baselines.
+\item \textbf{Extend} it as proposed: use agreement to decide \emph{which} documents to feed back, \emph{how strongly} to expand each query, and also for the BM25 side, which AgreRank never expands (research questions RQ1--RQ3, Section~\ref{sec:prf}).
+\item \textbf{Fix the bottleneck} we found, with a new method that chooses the reranking configuration of a collection from LLM-generated synthetic queries, without relevance labels (Section~\ref{sec:calib}).
+\end{enumerate}
+
+\paragraph{Main findings.}
+\begin{itemize}
+\item AgreRank's effectiveness level is reproducible, but its gain over a fair baseline is not: it comes from a weakened BM25 baseline (nDCG@10 0.254 instead of 0.445 on DL21) and from a score blend applied only to the proposed method. Given the same blend, Dense+CE is as good (Section~\ref{sec:repro}).
+\item Agreement is a good \emph{predictor of query difficulty}, better than the standard NQC predictor, but every attempt to use it as a \emph{decision} (feedback documents, feedback strength, reranker weight, when to call an LLM) fails, although per-query oracles show 0.04--0.13 of headroom (Sections~\ref{sec:prf}--\ref{sec:bottleneck}).
+\item The new collection-level calibration with synthetic queries works: +0.052 nDCG@10 over dense retrieval and +0.067 over the usual DL19-tuned setting on average, within 0.004 of the label-based oracle (Section~\ref{sec:calib}).
+\end{itemize}
+
+\paragraph{Contributions.} (1) An open re-implementation of AgreRank (paper and released-code variants), validated against Pyserini's reference runs; (2) a controlled reproduction of its claims on 11 collections with five embedders and four rerankers; (3) four experiments that use agreement as a feedback signal, including BM25 (RM3) expansion; (4) a modern-reranker, approximate-index and fast/slow LLM cascade study; (5) a bottleneck analysis across all experiments; (6) a label-free, per-collection calibration method with synthetic queries, evaluated against a label-based oracle. All code, configurations and result files are in the project repository (Appendix~\ref{app:repo}).
+
+%% =====================================================================================================
+\section{Background}
+\label{sec:background}
+
+\subsection{Retrieval models}
+\paragraph{BM25.} For a query $q$ and document $d$, BM25 sums over query terms $t$:
+\begin{equation}
+\mathrm{BM25}(q,d)=\sum_{t\in q}\mathrm{idf}(t)\,\frac{tf_{t,d}\,(k_1+1)}{tf_{t,d}+k_1\left(1-b+b\,\frac{|d|}{\mathrm{avgdl}}\right)},
+\end{equation}
+where $tf_{t,d}$ is the term frequency, $|d|$ the document length and $k_1,b$ are parameters (we use Pyserini's $k_1=0.9$, $b=0.4$)~\cite{robertson2009bm25,lin2021pyserini}.
+
+\paragraph{Dense retrieval.} A bi-encoder maps query and document to vectors $v_q, v_d$; the score is their inner product. We use BGE-base-en-v1.5~\cite{xiao2023cpack} (768 dimensions) and exact search over FAISS flat indexes~\cite{johnson2021faiss} (8.8M vectors for MS MARCO); Section~\ref{sec:ext} also tests approximate indexes (HNSW, IVF, PQ).
+
+\paragraph{Fusion.} Reciprocal rank fusion (RRF) scores a document by $\sum_{s} 1/(60+\mathrm{rank}_s(d))$ over systems $s$~\cite{cormack2009rrf}. A convex combination of normalized scores is an alternative that is often more robust~\cite{bruch2023fusion}. We use z-score fusion: within the top-$M$ candidates,
+\begin{equation}
+S(d)=(1-\gamma)\,z\big(s_{\text{first}}(d)\big)+\gamma\,z\big(s_{\text{rerank}}(d)\big),
+\label{eq:fusion}
+\end{equation}
+where $\gamma\in[0,1]$ is the trust placed in the reranker, $z(x)=(x-\mu)/\sigma$ is the z-score within the top-$M$ ($\gamma=1$: reranker only; $\gamma=0$: first stage only).
+
+\subsection{Relevance feedback}
+\paragraph{Rocchio.} The query vector is moved towards the centroid of the feedback documents $D_f$: $v_{q'}=\alpha v_q+(1-\alpha)\frac{1}{|D_f|}\sum_{d\in D_f}v_d$~\cite{rocchio1971relevance}. AgreRank applies this to dense vectors with weighted consensus documents.
+\paragraph{RM3.} For BM25, RM3 estimates a relevance language model from the feedback documents, keeps its top terms and interpolates it with the original query with weight $\lambda$~\cite{lavrenko2001relevance,abduljaleel2004umass}.
+
+\subsection{Rerankers}
+A cross-encoder reads ``query [SEP] document'' and outputs a relevance score. We use the paper's ms-marco-MiniLM-L-12-v2 (33M parameters)~\cite{wang2020minilm}, bge-reranker-v2-m3 (568M)~\cite{chen2024m3}, and Qwen3-Reranker-0.6B/4B~\cite{zhang2025qwen3emb}. RankZephyr-7B~\cite{pradeep2023rankzephyr} is a listwise LLM reranker that reads 20 passages at once and outputs their order.
+
+\subsection{Evaluation}
+\label{sec:metrics}
+Relevance judgments come from the TREC/BEIR qrels (graded on DL: 0--3; we treat grade $\ge2$ as relevant for binary metrics on DL and $\ge1$ on BEIR, the standard convention). For a ranking with gains $g_i$ at rank $i$,
+\begin{align}
+\mathrm{DCG@10}&=\sum_{i=1}^{10}\frac{g_i}{\log_2(i+1)},\quad \mathrm{nDCG@10}=\frac{\mathrm{DCG@10}}{\mathrm{IDCG@10}},\\
+\mathrm{MRR@10}&=\frac{1}{|Q|}\sum_{q\in Q}\frac{1}{\mathrm{rank}_q},\quad
+\mathrm{Recall@}k=\frac{|\mathrm{Rel}_q\cap \mathrm{Top}_k|}{|\mathrm{Rel}_q|},\\
+\mathrm{AP@}k&=\frac{1}{|\mathrm{Rel}_q|}\sum_{i\le k,\,d_i\in\mathrm{Rel}_q}\mathrm{P@}i,
+\end{align}
+where IDCG is the DCG of the ideal ordering~\cite{jarvelin2002ndcg}, $\mathrm{rank}_q$ is the rank of the first relevant document (0 if beyond 10) and MAP is the mean of AP over queries~\cite{manning2008iir}. nDCG@10 is the main metric, as in the base paper. Differences are tested with paired t-tests over queries and Holm's correction for multiple comparisons~\cite{holm1979}; \sig\ marks Holm-corrected $p<0.05$.
+
+%% =====================================================================================================
+\section{The Base Paper: AgreRank}
+\label{sec:agrerank}
+Given the sparse scores $s_{sp}$ and dense scores $s_{de}$ of a candidate pool, AgreRank normalizes each by its percentile $\Phi(\cdot)\in[0,1]$ and selects the seed set
+\begin{equation}
+D_{seed}=\{d:\Phi(s_{sp}(d))>\tau\ \wedge\ \Phi(s_{de}(d))>\tau\},\quad \tau=0.8,
+\end{equation}
+(at most 15 documents weighted $w_d=\Phi(s_{sp})\Phi(s_{de})$; RRF top-10 if fewer than 5). It expands the dense query $v_{q'}=\alpha v_q+(1-\alpha)\sum w_d v_d/\sum w_d$ with $\alpha=0.65$, re-queries the vector index, gates the scores by $G(d)=\beta+(1-\beta)\max(0,\cos(v_q,v_d))$ ($\beta=0.5$), and reranks the top $M=200$ with a cross-encoder, fused as $S=\gamma\,\sigma(\mathrm{CE})+(1-\gamma)\,\Phi(S_{stage3})$ with $\gamma=0.5$.
+
+\paragraph{Claims tested.}
+\begin{itemize}
+\item[\textbf{C1}] AgreRank improves nDCG@10 over Dense+CE by 3.4--5.8\% and over RRF+CE by 3.7--5.6\% on TREC DL 2021/22.
+\item[\textbf{C2}] The consensus region contains 97\% of relevant passages.
+\item[\textbf{C3}] Both consensus seeding and anchor expansion are necessary.
+\item[\textbf{C4}] AgreRank is robust to injected noise, while RRF+CE degrades by 10\%.
+\item[\textbf{C5}] Gains generalize across encoders and are largest for weaker encoders; hyper-parameters need no tuning.
+\item[\textbf{C6}] AgreRank helps or matches the baseline on 93.4\% of DL22 queries, with a median gain of 69.8\%.
+\end{itemize}
+
+\paragraph{Paper vs.\ released code.} The released code differs in six ways: seeds are the RRF top-15 with a consensus bonus; no fallback; no index re-query (the expanded vector only re-scores the BM25 pool, so recall cannot change); min--max scaled CE before the blend; BM25 recomputed with \texttt{rank\_bm25}~\cite{brown2020rankbm25} inside the pool; a different percentile definition. We implemented both variants; they differ by at most 0.04 nDCG@10 and neither is consistently better, so we report the paper variant unless stated.
+
+%% =====================================================================================================
+\section{Experimental Setup}
+\label{sec:setup}
+
+\begin{table*}[t]
+\centering
+\caption{Test collections. DL = TREC Deep Learning passage track. Queries = number of evaluated test queries.}
+\label{tab:data}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrl}
+\toprule
+Collection & Domain & Documents & Queries & Notes \\
+\midrule
+DL19 / DL20 & Web search (MS MARCO v1) & 8.8M & 43 / 54 & graded qrels; DL19 = tuning set \\
+DL21 / DL22 & Web search (MS MARCO v2) & 138M & 53 / 76 & the base paper's own topics \\
+TREC-COVID & COVID-19 papers & 171K & 50 & many relevant docs per query \\
+NFCorpus & Nutrition / medicine & 3.6K & 308 & \\
+FiQA & Financial Q\&A & 58K & 648 & \\
+ArguAna & Counter-arguments & 8.7K & 1406 & own document removed \\
+Touch\'e-2020 & Argument retrieval & 383K & 49 & BM25 beats dense \\
+SciDocs & Citation prediction & 26K & 1000 & \\
+SciFact & Scientific claims & 5.2K & 300 & $\approx$1 relevant doc per query \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\paragraph{Collections.} Table~\ref{tab:data}: TREC DL 2019--2022~\cite{craswell2019dl,craswell2020dl,craswell2021dl,craswell2022dl} and seven BEIR collections~\cite{thakur2021beir}. DL19 (43 queries) is the only collection on which we tune with labels; all others are test collections.
+
+\paragraph{Components.} BM25 and RM3 via Pyserini 2.4~\cite{lin2021pyserini}; every BM25, BM25+RM3 and BGE run matches Pyserini's ``two-click'' reference runs to four decimals. Dense: BGE-base-en-v1.5 (main), BGE-large, gte-large-en-v1.5~\cite{li2023gte}, Stella-400M~\cite{zhang2025stella}, Qwen3-Embedding-4B~\cite{zhang2025qwen3emb}. Rerankers as in Section~\ref{sec:background}.
+
+\paragraph{Modes.} \emph{Pool mode}: candidates are the BM25 top-1000 (as in the released code). \emph{Full mode}: the expanded query re-queries the full MS MARCO v1 / BEIR dense index, as described in the paper. MS MARCO v2 has no open dense index, so DL21/22 are pool mode only.
+
+\paragraph{Fair baseline.} Besides Dense+CE and RRF+CE we add \emph{Dense+CE-blend}: Dense+CE with exactly AgreRank's final score blend. AgreRank without expansion and gate \emph{is} Dense+CE-blend, so this baseline isolates the effect of agreement.
+
+\paragraph{Compute.} BM25, RM3, FAISS flat search and all evaluation ran on a laptop (Apple silicon). Encoders, rerankers and LLMs ran on free Kaggle notebooks with two NVIDIA T4 GPUs (16\,GB each); for example, the modern-reranker study scored 536{,}371 query--passage pairs per reranker, and the calibration study (Section~\ref{sec:calib}) generated 2{,}800 synthetic queries and ran for 8.3 hours. Every Kaggle notebook was first run in a small dry-run mode before the full run.
+
+%% =====================================================================================================
+\section{Reproducing AgreRank}
+\label{sec:repro}
+
+\subsection{Effectiveness claims (C1, C5, C6)}
+\paragraph{The BM25 baseline.} The paper reports BM25 nDCG@10 of 0.254/0.132 on DL21/22; Pyserini's standard run with the same parameters gives 0.445/0.270. Recomputing BM25 with \texttt{rank\_bm25} inside the candidate pool, as the released code does, gives exactly 0.254/0.132. This recomputation also weakens BM25 on 8 of our 9 DL19/20 and BEIR collections (DL19 $-29\%$, DL20 $-23\%$). The weak BM25 depresses RRF and RRF+CE, the baselines that AgreRank is compared with in C1 and C5.
+
+\paragraph{Main comparison.} Table~\ref{tab:enc} shows DL19--22 for five open embedders. AgreRank+CE versus Dense+CE-blend is not significant in any of the 21 encoder--topic pools (mean $\Delta=+0.0015$). With Qwen3-Embedding-4B, AgreRank+CE reaches 0.618 on DL22, close to the paper's 0.627 with the closed text-embedding-3-large, but Dense+CE-blend reaches 0.625 with the same encoder. In full mode (BGE-base, index re-query) AgreRank+CE versus Dense+CE is $-0.5\%$/$-2.6\%$ on DL19/20 (n.s.).
+
+\begin{table}[t]
+\centering
+\caption{nDCG@10 on TREC DL, pool mode, MiniLM cross-encoder; 9 of 21 encoder$\times$topic pools shown, the last row covers all 21. D+CE-bl = Dense+CE with AgreRank's blend. No AgreRank+CE vs.\ D+CE-bl difference is significant.}
+\label{tab:enc}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+Topics & Encoder & Dense & D+CE & RRF+CE & D+CE-bl & AgreRank+CE \\
+\midrule
+DL19 & BGE-base & .699 & .755 & .756 & .729 & .730 \\
+DL19 & Qwen3-4B & .752 & .754 & .754 & .752 & .751 \\
+DL20 & BGE-base & .673 & .737 & .738 & .716 & .717 \\
+DL20 & gte-large & .723 & .738 & .739 & .746 & .746 \\
+DL21 & BGE-base & .627 & .683 & .683 & .652 & .655 \\
+DL21 & Qwen3-4B & .690 & .687 & .685 & .695 & .701 \\
+DL22 & BGE-base & .540 & .589 & .590 & .576 & .576 \\
+DL22 & Qwen3-4B & .585 & .588 & .591 & .625 & .618 \\
+DL22@500 & BGE-large & .534 & .562 & .562 & .555 & .549 \\
+\midrule
+\multicolumn{3}{l}{Mean over 21 pools (AgreRank+CE $-$ x)} & $-$.006 & $-$.007 & +.002 & \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Encoders (C5).} With BGE-large on DL22 at depth 500 the paper reports RRF+CE 0.505 and AgreRank 0.579 (+14.7\%); we obtain 0.562 and 0.549. Without the CE, AgreRank equals Dense within $\pm0.01$ in 19 of 21 pools. The parameters $\tau,\alpha,\beta$ indeed need no tuning, but because they barely change the ranking ($\le0.013$, n.s.).
+
+\paragraph{Internal consistency (C3, C6).} In the paper's own ablation, AgreRank without the CE (0.536) is below Dense alone (0.551), so the gain only appears at the CE stage. The per-query claim (C6) is explained by the released script: its baseline is RRF \emph{without} the cross-encoder (0.373$\to$0.627 is +68\%, matching the reported median gain of 69.8\%), whereas the caption says RRF+CE.
+
+\subsection{Mechanism claims (C2--C4)}
+\paragraph{Ablation (C3).} On DL19/20, removing consensus seeding, seed weighting, gating or expansion has no significant effect, with or without the CE and in full mode.
+
+\paragraph{Consensus region (C2).} On the authors' released diagnostic set (41 queries, 57 relevant chunks; the paper reports 100 queries), 93\% of relevant chunks fall in the consensus region (paper: 97\%). But the region averages 70 chunks per query with precision 0.020, the same as the dense top-70 (0.019): at matched size, agreement adds no precision. Half of the queries quote a paper title that also prefixes every chunk; removing titles lowers the share to 75\%.
+
+\paragraph{Noise (C4).} The paper's 10{,}000 distractors come from 23 templates about sports, weather and finance. Under both the released noise and a realistic noise of 10{,}000 SciDocs abstracts, every pipeline with a cross-encoder changes by at most 2\% MRR@10 (Table~\ref{tab:noise}); only systems without a CE degrade. AgreRank is below RRF+CE and Dense+CE in all conditions.
+
+\begin{table}[t]
+\centering
+\caption{C4 re-tested: MRR@10 on the 25 single-chunk diagnostic queries (BGE-base, MiniLM CE).}
+\label{tab:noise}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+System & Clean & +10k template distractors & +10k SciDocs abstracts \\
+\midrule
+BM25 & .418 & .208 ($-$50\%) & .353 ($-$16\%) \\
+RRF & .401 & .324 ($-$19\%) & .362 ($-$10\%) \\
+RRF+CE & .575 & .575 (0\%) & .574 (0\%) \\
+Dense+CE & .575 & .575 (0\%) & .574 (0\%) \\
+Dense+CE-blend & .507 & .507 (0\%) & .498 ($-$2\%) \\
+AgreRank+CE & .518 & .510 ($-$1\%) & .516 (0\%) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Generalization to BEIR}
+In pool mode (Table~\ref{tab:beir}), AgreRank+CE beats Dense+CE significantly on 6 of 7 BEIR collections, but against Dense+CE-blend all seven differences are n.s. The reason is visible in the table: the MiniLM CE alone is \emph{worse} than BGE alone on all seven collections (ArguAna 0.30 vs.\ 0.64), so any blend with the first-stage score helps~\cite{jacob2024drowning}. Without the CE, AgreRank gains only on TREC-COVID (+0.033).
+
+\begin{table}[t]
+\centering
+\caption{BEIR, pool mode (BM25 top-1000, BGE-base), MiniLM CE, nDCG@10.}
+\label{tab:beir}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Collection & BM25 & Dense & AgreRank & D+CE & D+CE-bl & AgreRank+CE \\
+\midrule
+TREC-COVID & .595 & .808 & .841 & .754 & .816 & .831 \\
+NFCorpus & .322 & .364 & .363 & .329 & .350 & .352 \\
+FiQA & .236 & .406 & .402 & .368 & .384 & .384 \\
+ArguAna & .397 & .640 & .640 & .303 & .434 & .435 \\
+Touch\'e-2020 & .442 & .265 & .258 & .260 & .272 & .276 \\
+SciDocs & .149 & .216 & .216 & .169 & .184 & .184 \\
+SciFact & .679 & .746 & .741 & .688 & .713 & .711 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Summary of the reproduction.} \emph{Reproduced:} the effectiveness level, the stability with respect to $\tau,\alpha,\beta$, and a high consensus share on the paper's own data. \emph{Not reproduced:} the attribution of the gain to agreement (C1, C3), the informativeness of the consensus region (C2), the noise advantage (C4), the encoder comparison (C5) and the per-query analysis (C6). The common causes are a weakened BM25 baseline, a score blend applied only to the proposed method, a small diagnostic set and template distractors that any cross-encoder rejects.
+
+%% =====================================================================================================
+\section{Extension 1: Agreement as a Feedback Signal (Proposal RQ1--RQ3)}
+\label{sec:prf}
+Our proposal asked whether agreement can make pseudo-relevance feedback safer for \emph{both} retrievers:
+\textbf{RQ1} Is the agreement set a more precise feedback set than a single retriever's top documents?
+\textbf{RQ2} Can the amount of agreement set the feedback strength of each query?
+\textbf{RQ3} Does agreement-aware feedback beat fixed feedback and fusion baselines on nDCG@10?
+We used full-corpus BM25 and BGE runs on DL19/20 and the 7 BEIR sets, and an RM3 implementation that accepts arbitrary feedback documents and reproduces Pyserini's BM25+RM3 run exactly (0.5216 on DL19, identical top-10 for every query).
+
+\paragraph{RQ1: feedback precision.} The strict intersection of the BM25 and dense top-10 is often empty (3--32\% of queries) and, compared with the top-$m$ of a single list of the \emph{same size}, it is never significantly more precise (Table~\ref{tab:fbprec}). It is significantly less precise than dense on ArguAna.
+
+\begin{table}[t]
+\centering
+\caption{RQ1. Size-matched feedback precision at $k=10$. Empty = share of queries with an empty intersection; $m$ = mean intersection size; P = precision. \sig\ Holm $p<0.05$ vs.\ the intersection.}
+\label{tab:fbprec}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Collection & Empty & $m$ & P(BM25$\cap$Dense) & BM25@$m$ & Dense@$m$ & RRF@$m$ \\
+\midrule
+DL19 & .14 & 3.2 & .663 & .518 & .722 & .666 \\
+DL20 & .15 & 3.7 & .651 & .532 & .677 & .691 \\
+TREC-COVID & .32 & 2.2 & .956 & .814\sig & .919 & .956 \\
+NFCorpus & .10 & 3.6 & .487 & .437\sig & .470 & .486 \\
+FiQA & .19 & 2.4 & .291 & .200\sig & .313 & .293 \\
+ArguAna & .03 & 4.7 & .162 & .116\sig & .189\sig & .165\sig \\
+Touch\'e-2020 & .16 & 3.0 & .495 & .552 & .325\sig & .498 \\
+SciDocs & .10 & 3.4 & .184 & .144\sig & .198 & .184 \\
+SciFact & .03 & 3.7 & .296 & .275\sig & .282 & .297 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Agreement predicts difficulty.} BM25--dense overlap among the top-20 predicts the precision of the feedback set with mean Kendall $\tau=0.27$ over nine collections, against 0.15 for the standard NQC predictor~\cite{shtok2012nqc} and 0.14 for the dense top-1 score. This is a positive finding that extends the classic use of system agreement for query difficulty~\cite{aslam2007hardness}.
+
+\paragraph{RQ2: feedback strength.} Using that predictor to set the RM3 weight $\lambda$ per query (feedback from BM25, dense or RRF) does not beat the best fixed weight under 5-fold cross-validation (Table~\ref{tab:fbstr}), although choosing the best $\lambda$ per query with labels (oracle) would add 0.06--0.13. Moreover, BGE alone beats every BM25 PRF variant on 8 of 9 collections.
+
+\begin{table}[t]
+\centering
+\caption{RQ2. Per-query RM3 feedback strength, nDCG@10, 5-fold cross-validation. Const = best fixed setting; Overlap@20 and NQC set $\lambda$ per query; Oracle = best $\lambda$ per query (upper bound). No predictor differs significantly from Const.}
+\label{tab:fbstr}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Collection & BM25 & Dense & Const & Overlap@20 & NQC & Oracle \\
+\midrule
+DL19 & .506 & .702 & .666 & .666 & .662 & .725 \\
+DL20 & .480 & .677 & .615 & .599 & .616 & .727 \\
+TREC-COVID & .595 & .781 & .715 & .717 & .716 & .849 \\
+NFCorpus & .338 & .385 & .378 & .381 & .377 & .456 \\
+FiQA & .236 & .406 & .250 & .254 & .250 & .347 \\
+ArguAna & .397 & .636 & .397 & .397 & .397 & .484 \\
+Touch\'e-2020 & .442 & .257 & .467 & .459 & .462 & .584 \\
+SciDocs & .149 & .217 & .178 & .176 & .177 & .242 \\
+SciFact & .679 & .741 & .707 & .715 & .706 & .794 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{RQ3: reranker weight and verified feedback.} (a) Setting the reranker weight $\gamma$ of Eq.~\ref{eq:fusion} per query from agreement, CE confidence or CE--retriever agreement gives no gain over the best fixed $\gamma$ (5-fold CV, $\Delta$ between $-0.004$ and $+0.003$). (b) We replaced agreement by the most precise signal available, the cross-encoder itself: seeds are the CE top-3 of the dense top-200, the Rocchio query re-queries the full corpus, and a second CE pass scores the union. CE seeds are the most precise (DL19: 0.92 vs.\ 0.76 for agreement seeds), yet every feedback variant adds only +0.003 to +0.004 over simply reranking the dense top-300 with the same CE budget (Table~\ref{tab:ceprf}).
+
+\begin{table}[t]
+\centering
+\caption{RQ3(b). CE-verified feedback with full-corpus re-query (BGE-base, MiniLM CE), nDCG@10. D+CE@300 reranks the dense top-300, the same CE budget as the feedback arms. Seed sources: dense top-3, AgreRank seeds, CE top-3, CE top-3 within the BM25 top-200. \sig\ Holm $p<0.05$ vs.\ D+CE@300.}
+\label{tab:ceprf}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Collection & Dense & D+CE@300 & Dense & Agree. & CE & CE$\cap$BM25 \\
+\midrule
+DL20 & .677 & .740 & .744 & .742 & .745 & .745 \\
+TREC-COVID & .780 & .762 & .773 & .772 & .768 & .772 \\
+NFCorpus & .385 & .321 & .323 & .322 & .322 & .322 \\
+FiQA & .406 & .374 & .375 & .375 & .375 & .375 \\
+ArguAna & .638 & .293 & .301\sig & .301\sig & .298\sig & .297\sig \\
+Touch\'e-2020 & .257 & .260 & .262 & .264 & .261 & .261 \\
+SciDocs & .217 & .172 & .173\sig & .173 & .172 & .172 \\
+SciFact & .741 & .685 & .687 & .689 & .687 & .689 \\
+\midrule
+Mean $\Delta$ & & & +.0037 & +.0040 & +.0027 & +.0032 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Answer to RQ1--RQ3.} No. Agreement is informative about \emph{difficulty} but does not select more precise feedback (RQ1), cannot set per-query feedback strength (RQ2), and agreement-aware feedback does not beat fixed baselines (RQ3).
+
+%% =====================================================================================================
+\section{Extension 2: Modern Rerankers, Approximate Indexes and an LLM Cascade}
+\label{sec:ext}
+
+\paragraph{Modern rerankers.} Table~\ref{tab:rr} repeats the comparison with three modern rerankers (depth 100, fusion tuned on DL19). With every reranker, AgreRank is never significantly better than Dense under the same fusion; with the Qwen3 rerankers the two are indistinguishable. The benefit of \emph{any} blend shrinks as the reranker improves (tuned fusion minus reranker-only: MiniLM +0.034, bge-reranker +0.022, Qwen3-0.6B +0.019, Qwen3-4B +0.006), so AgreRank's gain is best read as a correction for a weak cross-encoder. The reranker matters far more than agreement: 0.515 $\to$ 0.645 mean nDCG@10.
+
+\begin{table}[t]
+\centering
+\caption{Mean nDCG@10 over the 10 non-tuning collections (DL20--22, 7 BEIR; Qwen3-4B$^*$: 7 collections). Paper = AgreRank with $\gamma=0.5$; RR = reranker only on dense top-100; tuned = DL19-tuned fusion.}
+\label{tab:rr}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Reranker & Paper & RR only & Dense tuned & Agree.\ tuned \\
+\midrule
+MiniLM (33M) & .515 & .496 & .530 & .523 \\
+bge-rer.-v2-m3 & .554 & .532 & .554 & .549 \\
+Qwen3-Rer.-0.6B & .564 & .553 & .572 & .572 \\
+Qwen3-Rer.-4B$^*$ & .645 & .640 & .646 & .648 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Approximate indexes.} The paper re-queries an unnamed ``ANN index''. We ran the full-corpus pipeline with exact search and with FAISS HNSW, IVF, IVF-SQ8 and IVF-PQ indexes. On BEIR, HNSW and IVF match exact search within 0.001--0.003 nDCG@10 (IVF-SQ8 at a quarter of the memory); product quantization loses 0.02--0.06 for Dense, which exact re-scoring of its top-200 recovers at 1/32--1/64 of the memory. No approximate index changes the conclusions. With exact search, AgreRank+CE is significantly better than Dense+CE-blend only on TREC-COVID (+0.042), the collection with by far the most precise agreement seeds (Section~\ref{sec:bottleneck}).
+
+\paragraph{Fast/slow cascade.} If agreement cannot improve rankings directly, can it decide \emph{where} to spend an expensive LLM? We put RankZephyr-7B on the top-20 of our best fast pipeline (BGE $\to$ Qwen3-Reranker-0.6B, fused). The LLM improves significantly on DL20--22 and reaches 0.638 on DL22, above the 0.627 reported for AgreRank with a closed encoder, using open models only (Table~\ref{tab:s2}). It hurts on ArguAna, whose task (find the counter-argument) a generic relevance prompt does not express. We then sent only a share of queries to the LLM, chosen by label-free predictors (agreement, reranker confidence, score spread). Every predictor tracks random selection, while an oracle would reach the full LLM gain with 10--30\% of the queries (Figure~\ref{fig:cascade}).
+
+\begin{table*}[t]
+\centering
+\caption{System 1 (BGE-base $\to$ Qwen3-Reranker-0.6B) vs.\ System 2 (RankZephyr-7B on the System-1 top-20), nDCG@10. \sig\ Holm $p<0.05$ over 11 collections.}
+\label{tab:s2}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccccccc}
+\toprule
+ & DL19 & DL20 & DL21 & DL22 & COVID & NFC & FiQA & ArguAna & Touch\'e & SciDocs & SciFact \\
+\midrule
+System 1 & .732 & .713 & .679 & .583 & .873 & .399 & .450 & .711 & .300 & .230 & .782 \\
+System 2 & .753 & .771\sig & .724\sig & .638\sig & .904 & .400 & .450 & .590\sig & .325 & .221\sig & .782 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/cascade.pdf}
+\caption{Fast/slow cascade: mean nDCG@10 when a share of queries chosen by a label-free predictor is reranked by RankZephyr. All predictors overlap the random line; the oracle (escalate by realized gain) shows the headroom. (a) ten test collections; (b) the collections with a significant LLM gain.}
+\label{fig:cascade}
+\end{figure*}
+
+%% =====================================================================================================
+\section{Bottleneck Analysis: Why the Agreement Ideas Failed}
+\label{sec:bottleneck}
+Looking across all experiments, five bottlenecks explain the negative results:
+\begin{enumerate}
+\item \textbf{Expansion only pays off when the seeds are precise.} AgreRank's gain over Dense+CE-blend (full corpus, exact search) follows the precision of its seeds: TREC-COVID (precision 0.83) +0.042 ($p=0.0003$); DL19 (0.76) +0.010; DL20 (0.61) +0.007; the six other BEIR sets (0.06--0.28) between $-0.003$ and $+0.000$ (Spearman $\rho=0.59$, $n=9$). Most BEIR collections have about one relevant document per query, so there is nothing to expand towards.
+\item \textbf{The metric is limited by ordering, not recall.} Expansion targets recall, but documents found by the re-query almost never enter the reranker's top-10 (at most +0.004, Table~\ref{tab:ceprf}).
+\item \textbf{Per-query label-free decisions are too weak.} Four separate tests (feedback strength, reranker weight, verified feedback, LLM escalation) show large oracle headroom (+0.04 to +0.13) but predictors with Kendall $\tau$ of only 0.2--0.3. Predicting a query's difficulty is not the same as predicting the \emph{gain} of a step.
+\item \textbf{Tuning on 43 queries does not transfer.} One configuration tuned on DL19 is applied to every collection. It picks the MiniLM cross-encoder, which is good on web search but collapses on ArguAna (0.437 vs.\ 0.638 for dense alone).
+\item \textbf{The reranker dominates.} Replacing MiniLM by better rerankers moves the mean from 0.515 to 0.645, while no agreement component changes it by more than 0.01.
+\end{enumerate}
+Bottlenecks 3 and 4 point to the same remedy. Large failures happen at the level of a \emph{collection} (a reranker that is wrong for a whole domain), and per-collection tuning with labels gained about 0.04 in our earlier experiments. The question is how to tune per collection without labels. Section~\ref{sec:calib} answers it.
+
+%% =====================================================================================================
+\section{Our Method: Label-Free Per-Collection Calibration with Synthetic Queries}
+\label{sec:calib}
+
+\subsection{Idea}
+A real deployment has a document collection and a stream of real queries, but no relevance judgments. We create judgments artificially: an LLM reads a sampled document and writes a query that the document answers. The source document becomes the (only) known relevant document of that synthetic query. We then evaluate every candidate reranking configuration on these synthetic queries and pick the best one for this collection. No human relevance label is used at any point.
+
+\subsection{Method}
+\paragraph{Configuration space.} The pipeline is: BGE-base dense retrieval (exact, full corpus, top-100) $\to$ reranker $\to$ z-score fusion (Eq.~\ref{eq:fusion}) on the top-$M$. A configuration is $c=(\text{reranker},M,\gamma)$ with reranker $\in\{$MiniLM-L12, Qwen3-Reranker-0.6B$\}$, $M\in\{10,20,50,100\}$, $\gamma\in\{0.1,0.2,\dots,1.0\}$, plus ``no reranking'': 81 configurations in total.
+
+\paragraph{Synthetic queries.} For each corpus we sample 200 documents (at least 20 words). Qwen2.5-7B-Instruct~\cite{qwen2025qwen25} writes, with greedy decoding, one query per document in each of two styles, and sees four real (unlabelled) queries of the collection as style examples, which makes the queries look like the collection's own (claims for SciFact, arguments for ArguAna, questions for FiQA):
+\begin{itemize}
+\item \emph{std}: ``write a query that this document answers'';
+\item \emph{hard}: ``write the query of a user who has not seen this document, in their own words, avoiding its distinctive terms''.
+\end{itemize}
+We added the \emph{hard} style after a small dry run, in which \emph{std} queries were trivially easy: dense search put the source document at rank 1 for 12 of 12 queries, because the LLM copied the document's words. On such queries no reranker can look useful, and selection would wrongly choose ``no reranking''.
+
+\paragraph{Selection.} Each synthetic query is run through the same pipeline as a real query. For every configuration $c$ we compute the mean reciprocal rank of the source document in the top-10 (RR@10) and select
+\begin{equation}
+c^{*}=\arg\max_{c}\ \frac{1}{|Q_{syn}|}\sum_{q\in Q_{syn}}\mathrm{RR@10}\big(q,\,c\big),
+\end{equation}
+with ties going to the simpler configuration. We also tested two variants: a \emph{one-standard-error rule} (choose the simplest configuration within one paired standard error of the best), and \emph{difficulty matching}, which re-weights synthetic queries so that the distribution of their dense top-1 score matches that of the real queries (this uses only retrieval scores, no labels).
+
+\paragraph{Evaluation protocol.} The selected configuration is applied to the real test queries of the collection and evaluated with the real qrels. DL19 and DL20 share the MS MARCO corpus, hence the same synthetic set. Baselines: dense only; MiniLM only (the paper's reranker, $\gamma=1$); \emph{tuned on DL19}, the single configuration that is best on DL19 with labels, used everywhere (our earlier protocol); \emph{fixed Qwen}, Qwen3-Reranker-0.6B with $\gamma=0.7$, the best fixed pipeline from Section~\ref{sec:ext}; and an \emph{oracle} that picks the best configuration per collection using the test labels (an upper bound, not a method). Note that the fixed-Qwen baseline benefits from hindsight: we chose Qwen3-0.6B as our main reranker after seeing its results on all collections.
+
+\subsection{Results}
+
+\begin{table*}[t]
+\centering
+\caption{Calibration results, nDCG@10 on the real test queries. \emph{Ours} = configuration selected on hard synthetic queries; its selection is shown as (reranker, $M$, $\gamma$). \sig\ Holm $p<0.05$ of Ours vs.\ the DL19-tuned configuration (Holm over 9 collections). DL19 is the labelled tuning set and is excluded from the mean.}
+\label{tab:calib}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccl}
+\toprule
+Collection & Dense & MiniLM only & Tuned on DL19 & Fixed Qwen & \textbf{Ours} & Oracle & Ours selected \\
+\midrule
+DL19 (tuning) & .702 & .752 & .768 & .740 & .765 & .768 & MiniLM, 100, .9 \\
+\midrule
+DL20 & .677 & .744 & .746 & .713 & \textbf{.750} & .753 & MiniLM, 100, .9 \\
+TREC-COVID & .780 & .789 & .821 & .864 & \textbf{.887}\sig & .889 & Qwen, 100, .9 \\
+Touch\'e-2020 & .257 & .263 & .272 & .298 & \textbf{.300} & .300 & Qwen, 100, .8 \\
+SciFact & .741 & .691 & .727 & .783 & \textbf{.782}\sig & .783 & Qwen, 20, .9 \\
+NFCorpus & .385 & .337 & .366 & .415 & \textbf{.409}\sig & .415 & Qwen, 20, .9 \\
+FiQA & .406 & .381 & .413 & .458 & \textbf{.462}\sig & .462 & Qwen, 100, .8 \\
+SciDocs & .217 & .177 & .201 & .233 & \textbf{.220}\sig & .233 & Qwen, 50, 1.0 \\
+ArguAna & .638 & .326 & .437 & .714 & \textbf{.715}\sig & .715 & Qwen, 100, .8 \\
+\midrule
+\textbf{Mean (8 test)} & .513 & .464 & .498 & .560 & \textbf{.565} & .569 & \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/phase5.pdf}
+\caption{nDCG@10 per test collection. Our label-free selection (dark blue) is close to the label-based oracle (orange) everywhere, while the configuration tuned on DL19 (dark grey) fails on most BEIR collections.}
+\label{fig:calib}
+\end{figure*}
+
+\begin{table}[t]
+\centering
+\caption{All metrics, mean over the 8 test collections (binary relevance $\ge2$ on DL, $\ge1$ on BEIR). Recall@100 is identical for all reranking systems (they re-order the same dense top-100).}
+\label{tab:allmetrics}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+System & nDCG@10 & MRR@10 & Recall@10 & MAP@100 \\
+\midrule
+Dense only & .513 & .608 & .400 & .334 \\
+MiniLM only & .464 & .562 & .341 & .290 \\
+Tuned on DL19 & .498 & .601 & .375 & .315 \\
+Fixed Qwen & .560 & .662 & \textbf{.431} & \textbf{.368} \\
+\textbf{Ours (no labels)} & \textbf{.565} & \textbf{.670} & .430 & .367 \\
+Oracle & .569 & .673 & .433 & .368 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Main result.} Table~\ref{tab:calib}, Table~\ref{tab:allmetrics} and Figure~\ref{fig:calib} show the result:
+\begin{itemize}
+\item \textbf{Ours vs.\ dense retrieval:} +0.052 nDCG@10 on average, better on all 8 test collections and significantly on 7.
+\item \textbf{Ours vs.\ tuning on DL19 with labels:} +0.067 on average, better on all 8 and significant on 6. The DL19-tuned configuration chooses MiniLM, which collapses outside web search; our method picks MiniLM on MS MARCO and Qwen on all BEIR collections, i.e.\ the right reranker for each domain, without labels (ArguAna: +0.277).
+\item \textbf{Ours vs.\ the oracle:} within 0.004 on average, and within 0.003 of the oracle on 6 of 8 collections.
+\item \textbf{Ours vs.\ the fixed Qwen pipeline:} +0.006 on average (5 of 8 collections better; significant gains on DL20 +0.037 and TREC-COVID +0.023, a significant loss on SciDocs $-0.013$). This baseline was chosen with hindsight and leaves only 0.009 of headroom to the oracle, so a near-tie is the expected outcome; the point is that our method reaches the same level \emph{without} hindsight or labels.
+\end{itemize}
+The gains hold for every metric (Table~\ref{tab:allmetrics}): MRR@10 0.670 vs.\ 0.601 for the DL19-tuned setting.
+
+\paragraph{Which synthetic queries work?} Table~\ref{tab:variants} compares the variants. Easy (\emph{std}) queries are the worst: they over-reward configurations that trust dense retrieval (DL20 regret 0.054, SciFact 0.045). \emph{Hard} queries, or both styles together, are within 0.004--0.006 of the oracle. The one-standard-error rule is too conservative with 200 queries (it falls back to simpler configurations that are worse), and difficulty matching does not help on average (on TREC-COVID it selects a weak configuration, regret 0.080).
+
+\begin{table}[t]
+\centering
+\caption{Selection variants: mean nDCG@10 over the 8 test collections and mean regret (oracle $-$ selected).}
+\label{tab:variants}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+Synthetic queries / selection rule & Mean nDCG@10 & Mean regret \\
+\midrule
+std, best mean & .547 & .022 \\
+std, 1-SE rule & .547 & .022 \\
+\textbf{hard, best mean} & \textbf{.565} & \textbf{.004} \\
+hard, 1-SE rule & .549 & .020 \\
+both, best mean & .563 & .006 \\
+both, 1-SE rule & .553 & .016 \\
+hard + difficulty matching & .556 & .013 \\
+both + difficulty matching & .564 & .005 \\
+\midrule
+Oracle & .569 & 0 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{How good a proxy are synthetic queries?} Over all 81 configurations, the Spearman correlation between a configuration's synthetic RR@10 and its real nDCG@10 is 0.5--0.85 on most collections with hard queries. It is weak on SciDocs (0.03--0.24), where the task is citation prediction and a single source document is a poor model of relevance; this is also where our method loses to the fixed pipeline.
+
+\subsection{Related work and limitations}
+Synthetic queries generated by LLMs are widely used to \emph{train} retrievers (InPars~\cite{bonifacio2022inpars}, Promptagator~\cite{dai2023promptagator}). The closest work to ours uses LLM-generated pseudo-queries to \emph{rank dense retrievers} for a new collection without labels (LARMOR~\cite{khramtsova2024larmor}; see also~\cite{khramtsova2023selecting}). Our method differs in what it selects: the second stage (reranker, rerank depth and fusion weight), evaluated against a label-based oracle and against the common ``tune on one labelled collection'' protocol. A full novelty check against this line of work is still pending. Limitations: (1) one generation run with one LLM; the stability of the selection under resampled synthetic queries and smaller budgets (50, 100) is not yet measured; (2) we compared eight variants and did not fix a primary one in advance, so we report all of them (Table~\ref{tab:variants}); (3) the candidate set has two rerankers, which limits the headroom (oracle 0.569 vs.\ fixed Qwen 0.560); the method should matter more with more choices (e.g.\ bge-reranker, Qwen3-4B, the RankZephyr escalation).
+
+%% =====================================================================================================
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{Lessons for evaluation.} (1) Run baselines at their standard effectiveness, e.g.\ with toolkits' reference runs; a weakened BM25 alone created most of AgreRank's reported gain. (2) Give every system the same final-stage fusion. (3) Compare candidate-selection methods at matched set size and matched reranking budget. (4) Use realistic distractors for noise tests. (5) Tuning on one small labelled collection and applying the result everywhere is risky: it was the single largest source of loss in our experiments (Table~\ref{tab:calib}).
+
+\paragraph{What agreement is good for.} Agreement between BM25 and dense retrieval is the best label-free predictor of query difficulty that we tested, and it helps expansion in the rare collections where the consensus documents are precise (TREC-COVID). But as a per-query decision rule it fails, and the reason is general: what a pipeline needs is a predictor of the \emph{gain} of a step, not of the difficulty of a query.
+
+\paragraph{Threats to validity.} DL21/22 are evaluated in pool mode only (no open dense index for MS MARCO v2). DL19 has only 43 queries. RankZephyr sees one window of 20 truncated passages. The released diagnostic set has 41 of the paper's 100 queries. We could not use the paper's closed text-embedding-3-large encoder.
+
+%% =====================================================================================================
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+We reproduced AgreRank on 11 collections with open components. Its effectiveness level is reachable, but its gains over a fair baseline are not caused by agreement: they come from a weakened BM25 baseline and a score blend that corrects a weak cross-encoder. Our proposed extension, agreement-aware pseudo-relevance feedback for both retrievers, did not improve rankings in any of four designs, although agreement is a useful predictor of query difficulty. A bottleneck analysis showed that per-query label-free decisions are too weak while per-collection decisions have real headroom. Our new method exploits this: it calibrates the reranking stage of each collection on LLM-generated synthetic queries, without relevance labels, and reaches 0.565 mean nDCG@10 against 0.498 for the usual labelled tuning protocol and 0.569 for a label-based oracle.
+
+\paragraph{Future work.} (1) Robustness of the selection: resampled synthetic queries, a second LLM, smaller query budgets. (2) A larger configuration space: more rerankers, the LLM-escalation share and query expansion on/off, where per-collection choice should matter more. (3) A full comparison with LARMOR-style retriever selection. (4) Learned predictors of the \emph{gain} of a pipeline step for per-query decisions.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\appendix
+\section{Code Repository and Reproduction}
+\label{app:repo}
+Repository: \url{\repourl}
+
+\begin{itemize}
+\item \texttt{src/agreprf/} --- the library: \texttt{agrerank.py} (AgreRank, paper and code variants), \texttt{rm3.py} (RM3 with arbitrary feedback documents), \texttt{ceprf.py} (CE-verified feedback), \texttt{densesearch.py} (exact FAISS search and BGE encoding), \texttt{ann.py} (approximate indexes), \texttt{calib.py} (Section~\ref{sec:calib}: configurations, fusion, selection).
+\item \texttt{tests/} --- unit tests (\texttt{pytest}); 51 tests.
+\item \texttt{scripts/} --- one script per experiment phase; each writes a table to \texttt{results/}.
+\item \texttt{kaggle/} --- the GPU notebooks (encoders, rerankers, LLMs, synthetic-query generation) and the scripts that build their input datasets.
+\item \texttt{results/} --- every result table of this report as Markdown and JSON, including per-query scores.
+\item \texttt{LAB\_NOTEBOOK.md} --- the dated record of every experiment, decision and failure.
+\end{itemize}
+
+\noindent Mapping from report sections to result files: Section~\ref{sec:repro} \texttt{phase1c\_*}, \texttt{phase1e\_summary.md}, \texttt{phase3\_diag\_*}; Section~\ref{sec:prf} \texttt{phase2a\_*}, \texttt{phase2b\_m4.md}, \texttt{phase2c\_*}, \texttt{phase2d\_ceprf.md}; Section~\ref{sec:ext} \texttt{phase3a\_rerankers.md}, \texttt{phase3c\_cascade.md}, \texttt{phase4\_ann.md}; Section~\ref{sec:calib} \texttt{phase5\_calib.md}, \texttt{phase5\_metrics.md}.
+
+\end{document}
